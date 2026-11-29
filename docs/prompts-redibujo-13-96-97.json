@@ -1,0 +1,173 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "start": 96,
+  "end": 97,
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "styleAndCharacterReference": "Capítulo 12",
+  "sourcePdf": "E:/2_Parkison_y_Medio/cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "scope": "Nuevo dibujo desde el PDF. Las transcripciones y la paginación del pasaje coinciden con la edición previa.",
+  "pages": [
+    {
+      "page": 96,
+      "original": "paginas/c13-p096.webp",
+      "image": "paginas/c13-p096-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        660
+      ],
+      "summary": "Pansy precisa lo ocurrido durante la fiesta y el baño en el mar. La conversación permanece en la terraza; Hermione pregunta si Allegra le gustaba.",
+      "panels": [
+        {
+          "scene": "Pansy explica con calma mirando a Hermione. Plano medio de ambas con la misma postura frente a la balaustrada. Únicamente presente y ropa puesta.",
+          "dialogue": [
+            "Pansy: Nos besamos varias veces durante aquella fiesta. Después, un grupo decidió entrar al mar y fuimos con ellos. Eso es lo que quiso decir cuando comentó que no era la primera vez que la veía mojada."
+          ]
+        },
+        {
+          "scene": "Hermione vuelve el rostro hacia Pansy y contesta levantando apenas una ceja.",
+          "dialogue": [
+            "Hermione: Parece una forma bastante particular de recordar que nadaron juntas."
+          ]
+        },
+        {
+          "scene": "Detalle de la MANO IZQUIERDA de Hermione apoyada con naturalidad en la piedra y de la MUÑECA IZQUIERDA de Pansy junto a ella. Dos manos distintas, cada una unida claramente a su antebrazo. Un solo anillo, bien visible en anular de Hermione; una sola pulsera fina de Pansy sin anillos. Silencio."
+        },
+        {
+          "scene": "Primer plano de Pansy con gesto límpido, mandíbula natural angular, bob negro corto, pinza izquierda, ojos verdes. Responde a Hermione.",
+          "dialogue": [
+            "Pansy: Allegra se quitó el bañador antes de entrar al agua. Yo conservé el mío puesto."
+          ]
+        },
+        {
+          "scene": "Las dos aparecen vestidas. Hermione a la izquierda formula la pregunta y Pansy a la derecha contesta sin vacilación. Dos globos de tamaño distinto con colas precisas.",
+          "dialogue": [
+            "Hermione: ¿Ella estaba desnuda?",
+            "Pansy: Sí. Nos habíamos besado antes de entrar al mar, pero no pasó nada más. Volvimos a verla durante el resto de las vacaciones y no repetimos nada de aquella noche."
+          ]
+        },
+        {
+          "scene": "Hermione pregunta mirándola directamente, un solo globo pequeño. Pecas y ojos marrones.",
+          "dialogue": [
+            "Hermione: ¿Te gustaba?"
+          ]
+        },
+        {
+          "scene": "Primer plano silencioso de Pansy sosteniendo su mirada, pelo negro, ojos verdes, pinza izquierda, sin aretes."
+        }
+      ],
+      "actualPanelCount": 7,
+      "transcript": "Capítulo 13 · 96\n\nPansy precisa lo ocurrido durante la fiesta y el baño en el mar. La conversación permanece en la terraza; Hermione pregunta si Allegra le gustaba.\nPansy: Nos besamos varias veces durante aquella fiesta. Después, un grupo decidió entrar al mar y fuimos con ellos. Eso es lo que quiso decir cuando comentó que no era la primera vez que la veía mojada.\nHermione: Parece una forma bastante particular de recordar que nadaron juntas.\nPansy: Allegra se quitó el bañador antes de entrar al agua. Yo conservé el mío puesto.\nHermione: ¿Ella estaba desnuda?\nPansy: Sí. Nos habíamos besado antes de entrar al mar, pero no pasó nada más. Volvimos a verla durante el resto de las vacaciones y no repetimos nada de aquella noche.\nHermione: ¿Te gustaba?",
+      "review": "PDF660 cotejado. Seis globos íntegros, incluidos signos de interrogación y acentos. En la viñeta 3, ambas manos son izquierdas. La manga negra corresponde a Pansy y conserva sus tres dijes H R P, sin anillo. La mano pecosa de Hermione lleva su anillo de halo en el anular. Se conservaron los rostros, el vestuario y el entorno.",
+      "reviewDate": "2026-11-28",
+      "sha256": "af30a3ce100fbf663251220c477836c067ef036222052d12127ae9f490f970db",
+      "masterSha256": "722ef95bdb97161b00746d263b3f57b24567b5b1470d5bd481698050327d07b5",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p096-redibujo12-v2.png",
+      "selectedAttempt": "c13_p096_redibujo12_v2.json",
+      "ocrMissingCandidates": [
+        "gustaba"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p096_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p095-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p094-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/canon-joyas-manos-2026-11-16.png"
+          ],
+          "prompt": "Use case: illustration-story. Produce one complete 1024×1536 Spanish illustrated comic. Print exactly “Capítulo 13 · 96” once in black serif upper-left on the ivory top strip. Exactamente siete viñetas rectangulares con márgenes blancos. Fila 1 panorámica, fila 2 tríptico con plano de manos central más estrecho, fila 3 panorámica con dos globos separados, fila 4 dos viñetas. Tamaño holgado para imprimir cada globo completo con tildes.. Use complete narrow ivory gutters and black edges, warm Chapter-12 painterly linework with linen texture and individually recognizable natural faces. Dialogue must match each Spanish word, accent, punctuation, order and attribution; dark legible text, tails clearly attached to each indicated speaker.\nImage 1: referencia principal de rostros adultos exactos, vestuario y continuidad inmediata de terraza, una sola balaustrada según punto de vista\nImage 2: misma terraza, fachada, romero, puertas y materiales\nImage 3: referencia anatómica y de continuidad solo para plano de manos: cada mujer lleva su única joya de mano en la izquierda\nPDF660. Presente de la conversación de dos mujeres adultas vestidas en la terraza superior de la villa en Amalfi. Una única balaustrada clásica blanca por ángulo, piso de piedra marfil, romero en barro, puertas dobles claras abiertas y cortinas crema. Solo se ven la terraza y estas dos mujeres adultas. Pansy camisa negra opaca con cuello y shorts crema, bob negro liso a la mandíbula, ojos verdes, pinza dorada a su izquierda y una única pulsera fina dorada clara con pequeños dijes H/R/P en muñeca izquierda, derecha desnuda, ningún anillo. Hermione tiene ojos marrones, pecas, moño alto de rizos castaños húmedos, bañador oliva opaco con pareo entero crema, único zafiro al cuello y anillo único de halo claro en anular izquierdo.\nLos diálogos solo aluden verbalmente a recuerdos. Todas las imágenes muestran exclusivamente la conversación actual y sus prendas opacas; no hay recuerdos visuales. Igualar y distinguir rasgos con las referencias, manifestar calma sin hostilidad. Mantener límites de las viñetas y exactitud tipográfica en español.\n\nPanel 1. Pansy explica con calma mirando a Hermione. Plano medio de ambas con la misma postura frente a la balaustrada. Únicamente presente y ropa puesta. Spanish balloons in order, exact wording: Pansy says “Nos besamos varias veces durante aquella fiesta. Después, un grupo decidió entrar al mar y fuimos con ellos. Eso es lo que quiso decir cuando comentó que no era la primera vez que la veía mojada.”\n\nPanel 2. Hermione vuelve el rostro hacia Pansy y contesta levantando apenas una ceja. Spanish balloons in order, exact wording: Hermione says “Parece una forma bastante particular de recordar que nadaron juntas.”\n\nPanel 3. Detalle de la MANO IZQUIERDA de Hermione apoyada con naturalidad en la piedra y de la MUÑECA IZQUIERDA de Pansy junto a ella. Dos manos distintas, cada una unida claramente a su antebrazo. Un solo anillo, bien visible en anular de Hermione; una sola pulsera fina de Pansy sin anillos. Silencio. No text.\n\nPanel 4. Primer plano de Pansy con gesto límpido, mandíbula natural angular, bob negro corto, pinza izquierda, ojos verdes. Responde a Hermione. Spanish balloons in order, exact wording: Pansy says “Allegra se quitó el bañador antes de entrar al agua. Yo conservé el mío puesto.”\n\nPanel 5. Las dos aparecen vestidas. Hermione a la izquierda formula la pregunta y Pansy a la derecha contesta sin vacilación. Dos globos de tamaño distinto con colas precisas. Spanish balloons in order, exact wording: Hermione says “¿Ella estaba desnuda?” Pansy says “Sí. Nos habíamos besado antes de entrar al mar, pero no pasó nada más. Volvimos a verla durante el resto de las vacaciones y no repetimos nada de aquella noche.”\n\nPanel 6. Hermione pregunta mirándola directamente, un solo globo pequeño. Pecas y ojos marrones. Spanish balloons in order, exact wording: Hermione says “¿Te gustaba?”\n\nPanel 7. Primer plano silencioso de Pansy sosteniendo su mirada, pelo negro, ojos verdes, pinza izquierda, sin aretes. No text.\nNo other words, labels, marks or captions.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-d27b90eb-185a-44fe-9e27-4dad2c5d6d0d.png"
+        },
+        {
+          "name": "c13_p096_redibujo12_v2-error.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-d27b90eb-185a-44fe-9e27-4dad2c5d6d0d.png"
+          ],
+          "prompt": "Modificar únicamente el dibujo en la viñeta central silenciosa de la segunda fila. Cambia la mano de manga negra que lleva la pulsera (derecha de la viñeta) por una MANO IZQUIERDA anatómicamente correcta. Ambas manos están en el mismo lado de la balaustrada, palmas hacia abajo, las yemas apuntando al borde inferior: ambos pulgares hacia el LADO IZQUIERDO DE LA IMAGEN, el de la mujer de manga negra orientado hacia el espacio libre entre manos. Coloca la mano de manga negra ligeramente más a la derecha para dar sitio a su pulgar. Cinco dedos naturales de longitudes humanas, unidos a su propia muñeca. Una sola pulsera fina clara de tres dijes H R P en muñeca izquierda de Pansy, sin anillos. A la izquierda de la viñeta, conserva exactamente la mano de piel con pecas que ya tiene un anillo de halo claro en el anular izquierdo. Mantén toda la página 96 de esta primera referencia incluso el texto español exacto con signos, paneles, rostros, puesta de escena, dos balones del mismo plano y color. No añadas diálogo en primer plano de manos y no modifiques ninguna otra viñeta.",
+          "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1795462201,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":null,\\\"resets_in_seconds\\\":63320}}\")"
+        },
+        {
+          "name": "c13_p096_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/continuacion-2026-11-08/borradores/c13-p096-redibujo12-v1.png"
+          ],
+          "prompt": "Modificar únicamente el dibujo en la viñeta central silenciosa de la segunda fila. Cambia la mano de manga negra que lleva la pulsera (derecha de la viñeta) por una MANO IZQUIERDA anatómicamente correcta. Ambas manos están en el mismo lado de la balaustrada, palmas hacia abajo, las yemas apuntando al borde inferior: ambos pulgares hacia el LADO IZQUIERDO DE LA IMAGEN, el de la mujer de manga negra orientado hacia el espacio libre entre manos. Coloca la mano de manga negra ligeramente más a la derecha para dar sitio a su pulgar. Cinco dedos naturales de longitudes humanas, unidos a su propia muñeca. Una sola pulsera fina clara de tres dijes H R P en muñeca izquierda de Pansy, sin anillos. A la izquierda de la viñeta, conserva exactamente la mano de piel con pecas que ya tiene un anillo de halo claro en el anular izquierdo. Mantén toda la página 96 de esta primera referencia incluso el texto español exacto con signos, paneles, rostros, puesta de escena, dos balones del mismo plano y color. No añadas diálogo en primer plano de manos y no modifiques ninguna otra viñeta.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-45e781d7-dcd4-4810-af60-a333ff2cf10d.png"
+        }
+      ]
+    },
+    {
+      "page": 97,
+      "original": "paginas/c13-p097.webp",
+      "image": "paginas/c13-p097-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        660,
+        661
+      ],
+      "summary": "Pansy responde qué sintió por Allegra y aclara lo que sabe de Blaise y Valentina. Hermione escucha y apenas insinúa una sonrisa.",
+      "panels": [
+        {
+          "scene": "Pansy responde con sinceridad, clara modestia sin sonrisa. Plano medio lateral de ambas, la cola del único globo apunta al rostro de Pansy a la derecha.",
+          "dialogue": [
+            "Pansy: Me parecía atractiva y yo estaba soltera. No llegué a conocerla lo suficiente para sentir algo más."
+          ]
+        },
+        {
+          "scene": "Hermione asiente y mira el horizonte durante una pausa, Pansy espera. Plano de ambas en perfil tres cuartos, sin texto, no se toman de las manos."
+        },
+        {
+          "scene": "Primer plano de Hermione que vuelve la mirada a su amiga y pregunta, globo único.",
+          "dialogue": [
+            "Hermione: ¿Y Blaise con Valentina?"
+          ]
+        },
+        {
+          "scene": "Plano medio, Pansy responde con las tres frases íntegras en un globo amplio con cola a la derecha. Hermione a la izquierda escucha. Las figuras presentadas son únicamente ellas en este momento.",
+          "dialogue": [
+            "Pansy: Sé menos de lo que todo el mundo parece asumir. Desaparecieron durante una parte de la fiesta y él nunca se mostró especialmente interesado en ofrecer detalles. Lo que haya ocurrido entre ellos tendrá que contártelo Blaise."
+          ]
+        },
+        {
+          "scene": "Primer plano de Hermione que responde con serenidad, pecas, ojos castaños. Un globo.",
+          "dialogue": [
+            "Hermione: No pienso preguntarle."
+          ]
+        },
+        {
+          "scene": "Contraplano Pansy en su rostro exacto, responde con tono seco y un leve rastro de humor. Un globo.",
+          "dialogue": [
+            "Pansy: Yo tampoco te recomiendo hacerlo. Ya tiene suficientes problemas."
+          ]
+        },
+        {
+          "scene": "Vemos a las dos y su distancia espontánea mientras Hermione baja los ojos, casi sonríe y vuelve al gesto reservado, Pansy espera. No texto, indumentaria y joyas correctas."
+        }
+      ],
+      "actualPanelCount": 7,
+      "transcript": "Capítulo 13 · 97\n\nPansy responde qué sintió por Allegra y aclara lo que sabe de Blaise y Valentina. Hermione escucha y apenas insinúa una sonrisa.\nPansy: Me parecía atractiva y yo estaba soltera. No llegué a conocerla lo suficiente para sentir algo más.\nHermione: ¿Y Blaise con Valentina?\nPansy: Sé menos de lo que todo el mundo parece asumir. Desaparecieron durante una parte de la fiesta y él nunca se mostró especialmente interesado en ofrecer detalles. Lo que haya ocurrido entre ellos tendrá que contártelo Blaise.\nHermione: No pienso preguntarle.\nPansy: Yo tampoco te recomiendo hacerlo. Ya tiene suficientes problemas.",
+      "review": "PDF660–661 cotejado. Cinco globos completos con tildes y dos viñetas silenciosas. Hermione asiente, pregunta por Blaise y apenas sonríe al final. Mantiene ojos castaños, pecas, moño y zafiro. Pansy conserva bob negro, ojos verdes, pinza y pulsera a su izquierda. La terraza mantiene piedra clara, cortinas, romero y costa con barandilla única. Aprobada, en espera de la página 96 para publicación consecutiva.",
+      "reviewDate": "2026-11-22",
+      "sha256": "235fd00ea2420439fa70a939d1c26a3f9a5bffa6f48e8399f0bf3913308e1020",
+      "masterSha256": "c7bb159d10364c6bc16b8b69edc14cf458438f05336cf209e1e71e3afa6f0827",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p097-redibujo12-v1.png",
+      "selectedAttempt": "c13_p097_redibujo12_v1.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p097_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p095-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p094-redibujo12-v3.png"
+          ],
+          "prompt": "Use case: illustration-story. Produce one complete 1024×1536 Spanish illustrated comic. Print exactly “Capítulo 13 · 97” once in black serif upper-left on the ivory top strip. Siete viñetas como la página original, fila 1 panorámica, fila 2 60/40, fila 3 panorámica espaciosa para el párrafo, fila 4 dos retratos iguales, fila 5 panorámica final más baja sin texto. Tipografía negra serif grande y bien partida, dos viñetas sin globos.. Use complete narrow ivory gutters and black edges, warm Chapter-12 painterly linework with linen texture and individually recognizable natural faces. Dialogue must match each Spanish word, accent, punctuation, order and attribution; dark legible text, tails clearly attached to each indicated speaker.\nImage 1: rasgos de Pansy y Hermione, relación de alturas, luces y color del redibujo del capítulo 12, vestuario y terraza\nImage 2: misma terraza fija y mar, aspecto del romero, fachada de piedra marfil con puertas dobles de madera clara y visillos crema, una sola baranda blanca por ángulo\nPDF660–661. Dos mujeres adultas vestidas conversan quietas contra la única balaustrada blanca de su terraza privada del último piso de la villa amalfitana. Azulejo/piedra marfil clara y soleada, una maceta de romero en terracota al costado, cortinas color crema, aguas mediterráneas azul profundo y pequeños veleros en la vista panorámica o lateral. Pansy mandíbula angular, bob negro liso al mentón, ojos verdes, pinza dorada izquierda, gafas rectangulares estrechas bajas, camisa negra opaca con cuello, shorts crema, única pulsera fina clara H R P en muñeca izquierda, ningún anillo ni aretes. Hermione ojos castaños pecas moño alto de rizos castaño, también gafas rectangulares pequeñas y bajas, bañador oliva mate con pareo crema, único zafiro oval al cuello, anillo claro de halo solo en anular izquierdo; mano derecha y orejas sin joyas.\nFichas canónicas, estilo y rostros de las referencias, sin exageración de rasgos. Planos variados geográficamente posibles: hacia puertas la fachada atrás y baranda en primer plano, hacia mar una sola baranda al fondo, lateral muestra apenas el costado. No hay otras personas ni recuerdos dibujados.\n\nPanel 1. Pansy responde con sinceridad, clara modestia sin sonrisa. Plano medio lateral de ambas, la cola del único globo apunta al rostro de Pansy a la derecha. Spanish balloons in order, exact wording: Pansy says “Me parecía atractiva y yo estaba soltera. No llegué a conocerla lo suficiente para sentir algo más.”\n\nPanel 2. Hermione asiente y mira el horizonte durante una pausa, Pansy espera. Plano de ambas en perfil tres cuartos, sin texto, no se toman de las manos. No text.\n\nPanel 3. Primer plano de Hermione que vuelve la mirada a su amiga y pregunta, globo único. Spanish balloons in order, exact wording: Hermione says “¿Y Blaise con Valentina?”\n\nPanel 4. Plano medio, Pansy responde con las tres frases íntegras en un globo amplio con cola a la derecha. Hermione a la izquierda escucha. Las figuras presentadas son únicamente ellas en este momento. Spanish balloons in order, exact wording: Pansy says “Sé menos de lo que todo el mundo parece asumir. Desaparecieron durante una parte de la fiesta y él nunca se mostró especialmente interesado en ofrecer detalles. Lo que haya ocurrido entre ellos tendrá que contártelo Blaise.”\n\nPanel 5. Primer plano de Hermione que responde con serenidad, pecas, ojos castaños. Un globo. Spanish balloons in order, exact wording: Hermione says “No pienso preguntarle.”\n\nPanel 6. Contraplano Pansy en su rostro exacto, responde con tono seco y un leve rastro de humor. Un globo. Spanish balloons in order, exact wording: Pansy says “Yo tampoco te recomiendo hacerlo. Ya tiene suficientes problemas.”\n\nPanel 7. Vemos a las dos y su distancia espontánea mientras Hermione baja los ojos, casi sonríe y vuelve al gesto reservado, Pansy espera. No texto, indumentaria y joyas correctas. No text.\nNo other words, labels, marks or captions.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-2f15dfca-7f24-47fa-ba60-764686291363.png"
+        }
+      ]
+    }
+  ]
+}
