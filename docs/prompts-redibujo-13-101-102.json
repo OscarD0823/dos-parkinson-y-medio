@@ -1,0 +1,217 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "start": 101,
+  "end": 102,
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "styleAndCharacterReference": "Capítulo 12",
+  "sourcePdf": "E:/2_Parkison_y_Medio/cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "scope": "Nuevo dibujo desde el PDF. Las transcripciones y la paginación del pasaje coinciden con la edición previa.",
+  "pages": [
+    {
+      "page": 101,
+      "original": "paginas/c13-p101.webp",
+      "image": "paginas/c13-p101-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        662,
+        663
+      ],
+      "summary": "Pansy busca cómo continuar su explicación. Antes de encontrar las palabras, las manos y la cabeza de Blaise aparecen sobre la balaustrada.",
+      "panels": [
+        {
+          "scene": "Hermione a la izquierda y Pansy a la derecha sentadas en el mismo sillón de 100, con un cojín libre entre ellas. Pansy responde con un globo breve y exacto, manos sobre su propio regazo, izquierda con pulsera.",
+          "dialogue": [
+            "Pansy: Lo sé."
+          ],
+          "sourceFragments": [
+            "Lo sé."
+          ]
+        },
+        {
+          "scene": "Pausa. Hermione levanta los ojos al cielo, el viento mueve el visillo crema hacia dentro. Plano de ambas aún sentadas; ningún globo ni rótulo extra."
+        },
+        {
+          "scene": "Pansy en primer plano de hombros, expresión sincera, voz baja. Un globo con la frase completa.",
+          "dialogue": [
+            "Pansy: Solo necesito encontrar las palabras que no suenen como una defensa."
+          ],
+          "sourceFragments": [
+            "Solo necesito encontrar las palabras que no suenen como una defensa"
+          ]
+        },
+        {
+          "scene": "Hermione gira hacia Pansy y responde, sin moverse del sillón. Un globo breve. Pecas, zafiro, moño, ojos marrones.",
+          "dialogue": [
+            "Hermione: Entonces encuéntralas."
+          ],
+          "sourceFragments": [
+            "Entonces encuéntralas."
+          ]
+        },
+        {
+          "scene": "Aparecen dos manos humanas distintas por fuera de la baranda mientras se asoman la frente y rizos negros muy cortos de Blaise. Hermione y Pansy se giran hacia él aún sentadas, ambas del lado de adentro. Maceta de romero inmóvil. Silencio."
+        },
+        {
+          "scene": "Pansy gira del todo su cabeza y pregunta hacia Blaise aún agarrado, puede verse solo arco de su cabeza fuera de borde. Un globo con cola hacia Pansy.",
+          "dialogue": [
+            "Pansy: ¿Qué estás haciendo?"
+          ],
+          "sourceFragments": [
+            "¿Qué estás haciendo?"
+          ]
+        },
+        {
+          "scene": "Blaise apoya sus dos antebrazos sobre la piedra, se ve su camisa de lino marfil y expresión incómoda. Piel oscura y corte en rizos apretados negros muy cortos, jamás rastas, gafas bajas. Se encuentra por fuera de la baranda. Globo de Blaise íntegro.",
+          "dialogue": [
+            "Blaise: No parece el momento adecuado para hacer preguntas."
+          ],
+          "sourceFragments": [
+            "No parece el momento adecuado para hacer preguntas."
+          ]
+        },
+        {
+          "scene": "Vista lateral silenciosa de Blaise a media altura con los antebrazos claramente unidos al torso, intenta levantarse un hombro. No ha pasado la pierna ni ha tocado la maceta. Las dos mujeres se quedan en el sillón, sus rostros distintos. Nadie adicional."
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 101\n\nPansy busca cómo continuar su explicación. Antes de encontrar las palabras, las manos y la cabeza de Blaise aparecen sobre la balaustrada.\nPansy: Lo sé.\nPansy: Solo necesito encontrar las palabras que no suenen como una defensa.\nHermione: Entonces encuéntralas.\nPansy: ¿Qué estás haciendo?\nBlaise: No parece el momento adecuado para hacer preguntas.",
+      "review": "PDF662–663 cotejado. Seis escenas de preparación y llegada antes de que Blaise cruce la baranda. Las cinco frases se conservaron completas, con tildes y colas correctas. Blaise tiene el pelo corto y permanece fuera de la terraza hasta el final. Continúan el mismo sillón, romero y joyas izquierdas. Confrontada con el diseño de 12-02.",
+      "reviewDate": "2026-11-28",
+      "sha256": "6f1ca2c12be510d73b38d48997bc773fd5a70c0439760e0a9958096d56c1d0bf",
+      "masterSha256": "d8d5c190d5deaf8066e4e6486d74c3516e07e3faa9d9a08e62ec637b1ca3f3d4",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p101-redibujo12-v2.png",
+      "selectedAttempt": "c13_p101_redibujo12_v2.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p101_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p100-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p099-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 101». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: composición principal, mismos personajes, sillón oscuro de dos plazas con almohadones crema, terraza y romero. Esa página precede inmediatamente a esta.\nImagen 2: usar Blaise tez oscura y rizos negros cortos, camisa malfil clara, gafas bajas; no trasladar al jardín esta escena.\nImagen 3: fuente de diseño del capítulo anterior: Blaise arriba a la derecha, Pansy abajo, Hermione arriba a la izquierda. Mantener idénticas facciones, texturas y gesto; respetar ropa y situación de las primeras imágenes.\n\nESCENA. PDF662–663. Tarde mediterránea y luz natural en la misma terraza alta de Amalfi. Un único sofá exterior oscuro de hierro forjado con cojines crema, piso claro, una sola baranda de piedra marfil con balaustres clásicos, toldo y visillos color crema, maceta original de terracota con romero a la derecha, lejos costa y veleros pequeños. Hermione de pecas, ojos marrones y moño de rizos castaños, bañador oliva opaco y pareo crema cubriendo sus rodillas recogidas. Gafas rectangulares bajas, zafiro al cuello, un solo halo claro en anular izquierdo. Pansy de mandíbula angular de 12-02, ojos verdes, bob negro liso hasta la mandíbula, pinza dorada a su izquierda, gafas bajas, camisa negra de lino opaca, shorts crema, única pulsera fina H/R/P en muñeca izquierda, todos sus dedos lisos. Blaise adulto de piel oscura, cejas gruesas y cortísimos rizos apretados negros, gafas rectangulares bajas, camisa de lino marfil. Rizos con silueta redonda pegada al cuero cabelludo, patillas recortadas.\n\nMAQUETACIÓN. Ocho viñetas. Filas 1 y 2 cada una panorámica, fila 3 dos retratos, fila 4 dos planos medios, fila 5 dos planos de la baranda. Cinco globos íntegros. Puntos de vista espacialmente coherentes; cada persona solo una vez en cada viñeta.\n\nVIÑETA 1. Hermione a la izquierda y Pansy a la derecha sentadas en el mismo sillón de 100, con un cojín libre entre ellas. Pansy responde con un globo breve y exacto, manos sobre su propio regazo, izquierda con pulsera.\nPansy dice «Lo sé.»\n\nVIÑETA 2. Pausa. Hermione levanta los ojos al cielo, el viento mueve el visillo crema hacia dentro. Plano de ambas aún sentadas; ningún globo ni rótulo extra.\n\n\nVIÑETA 3. Pansy en primer plano de hombros, expresión sincera, voz baja. Un globo con la frase completa.\nPansy dice «Solo necesito encontrar las palabras que no suenen como una defensa.»\n\nVIÑETA 4. Hermione gira hacia Pansy y responde, sin moverse del sillón. Un globo breve. Pecas, zafiro, moño, ojos marrones.\nHermione dice «Entonces encuéntralas.»\n\nVIÑETA 5. Aparecen dos manos humanas distintas por fuera de la baranda mientras se asoman la frente y rizos negros muy cortos de Blaise. Hermione y Pansy se giran hacia él aún sentadas, ambas del lado de adentro. Maceta de romero inmóvil. Silencio.\n\n\nVIÑETA 6. Pansy gira del todo su cabeza y pregunta hacia Blaise aún agarrado, puede verse solo arco de su cabeza fuera de borde. Un globo con cola hacia Pansy.\nPansy dice «¿Qué estás haciendo?»\n\nVIÑETA 7. Blaise apoya sus dos antebrazos sobre la piedra, se ve su camisa de lino marfil y expresión incómoda. Piel oscura y corte en rizos apretados negros muy cortos, jamás rastas, gafas bajas. Se encuentra por fuera de la baranda. Globo de Blaise íntegro.\nBlaise dice «No parece el momento adecuado para hacer preguntas.»\n\nVIÑETA 8. Vista lateral silenciosa de Blaise a media altura con los antebrazos claramente unidos al torso, intenta levantarse un hombro. No ha pasado la pierna ni ha tocado la maceta. Las dos mujeres se quedan en el sillón, sus rostros distintos. Nadie adicional.\n\n\nTinta delicada, proporciones naturales, diseño de cejas y narices y texturas de la referencia de capítulo 12. Todos los objetos reflejan el lugar actual. La acción se cuenta con expresión y encuadre, sin explicaciones impresas ni instrucciones.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-0156c68c-3718-4178-8b5d-c78034db79d0.png"
+        },
+        {
+          "name": "c13_p101_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-0156c68c-3718-4178-8b5d-c78034db79d0.png"
+          ],
+          "prompt": "Conservar toda la página 101 (ocho viñetas, cinco globos exactos con tildes y los personajes idénticos). Corrige únicamente la viñeta sin texto inferior derecha. En ese plano aún no se ha subido a la terraza. Vista desde adentro: Hermione y Pansy quedan sentadas a la izquierda (solo hombros o perfil), mirando al extremo derecho. Blaise aparece al otro lado, por fuera de la balaustrada; su pecho queda parcialmente oculta detrás del capitel horizontal de la balaustrada blanca en primer plano. Se ven la cabeza con rizos negros muy cortos y un hombro bajo camisa clara levantado, sus dos antebrazos unidos a su torso y las manos de dedos naturales en el borde de piedra, presión leve. Ninguna pierna ni calzado se ve todavía. No mostrar el cuerpo completo de Blaise adentro junto al sillón. Ancla la maceta de romero a la derecha sin moverla. Es la misma baranda y postura de la penúltima viñeta vista desde un costado. Nada impreso en la última viñeta. Mantén los dibujos y textos del resto de la página intactos.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-c42e8480-6140-4535-8dc4-0386dea779a7.png"
+        }
+      ]
+    },
+    {
+      "page": 102,
+      "original": "paginas/c13-p102.webp",
+      "image": "paginas/c13-p102-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        663
+      ],
+      "summary": "Pansy detiene el impulso de Hermione de ayudar a Blaise. Él alcanza la terraza y evita que una maceta caiga, antes de intentar marcharse hacia la habitación de Daphne.",
+      "panels": [
+        {
+          "scene": "Hermione comienza a levantarse del extremo izquierdo del sillón. Pansy permanece sentada, extiende su mano derecha desnuda con gesto suave al antebrazo izquierdo de Hermione para detenerla. La pulsera fina izquierda queda visible sobre su propio regazo. Globo solo de Pansy.",
+          "dialogue": [
+            "Pansy: Espera. Quiero saber hasta dónde llega esta estupidez."
+          ],
+          "sourceFragments": [
+            "Espera. Quiero saber hasta dónde llega esta estupidez."
+          ]
+        },
+        {
+          "scene": "Blaise todavía fuera de la baranda agarra la piedra con dos manos y protesta con un globo. Puede verse solo su torso alto, hombros, antebrazos y cabeza con rizos cortísimos, sin piernas.",
+          "dialogue": [
+            "Blaise: Podrías mostrar un poco de solidaridad."
+          ],
+          "sourceFragments": [
+            "Podrías mostrar un poco de solidaridad"
+          ]
+        },
+        {
+          "scene": "Viñeta silenciosa del torpe remate del ascenso. Una pierna ha pasado por encima del capitel de la balaustrada, la otra acaba de rozar el tiesto de romero a la derecha. Blaise con una mano detiene la inclinación del mismo tiesto antes que caiga y la otra apoya naturalmente sobre piedra. Un pie por cada pierna, solo dos zapatos, nada roto o flotando. Sin instrucciones, solo momento visual cómico."
+        },
+        {
+          "scene": "Blaise ya de pie del lado interior sobre el piso claro, dos zapatos en suelo, carraspea y toma aire. Maceta de romero a la derecha enderezada. Hermione de pie al lado izquierdo de su sillón y Pansy sigue sentada, solo tres adultos. Sin palabras."
+        },
+        {
+          "scene": "Primer plano de Hermione sorprendida y serena. Exacto un globo breve.",
+          "dialogue": [
+            "Hermione: Acabas de trepar la pared de la villa."
+          ],
+          "sourceFragments": [
+            "Acabas de trepar la pared de la villa."
+          ],
+          "attributionNote": "El PDF no nombra al emisor de esta frase. Se atribuye a Hermione por el contexto de sorpresa, entre las réplicas de Pansy y la respuesta de Blaise."
+        },
+        {
+          "scene": "Blaise ya en el piso señala hacia otras puertas de la misma fachada para explicar. Al fondo se entiende el paso del mismo balcón hacia Daphne y la baranda continua sin atravesar el suelo. Hermione de pie, Pansy sentada. Un globo de Blaise.",
+          "dialogue": [
+            "Blaise: Daphne se niega a abrirme y estos balcones están comunicados."
+          ],
+          "sourceFragments": [
+            "Daphne se niega a abrirme y estos balcones están comunicados."
+          ]
+        },
+        {
+          "scene": "Pansy le advierte con su nombre, ojos verdes bajo las gafas, bob y pinza izquierda exactos, manos fuera de plano.",
+          "dialogue": [
+            "Pansy: Blaise."
+          ],
+          "sourceFragments": [
+            "Blaise"
+          ]
+        },
+        {
+          "scene": "Blaise resopla y vuele a estirar una mano abierta para disculparse con ambas, globo entero con las dos frases. Corte de rizos muy cortos como referencia.",
+          "dialogue": [
+            "Blaise: Por favor, continúen. No permitan que mi presencia arruine el momento."
+          ],
+          "sourceFragments": [
+            "Por favor, continúen",
+            "No permitan que mi presencia arruine el momento."
+          ]
+        },
+        {
+          "scene": "Blaise gira y se aleja dos pasos hacia las puertas comunicadas al fondo derecho. Hermione vuelve a sentarse con su pareo y rodillas recogidas, Pansy no cambia de sitio y ambas lo ven marcharse. Cerca queda la maceta original intacta. No imprimir diálogo."
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 102\n\nPansy detiene el impulso de Hermione de ayudar a Blaise. Él alcanza la terraza y evita que una maceta caiga, antes de intentar marcharse hacia la habitación de Daphne.\nPansy: Espera. Quiero saber hasta dónde llega esta estupidez.\nBlaise: Podrías mostrar un poco de solidaridad.\nHermione: Acabas de trepar la pared de la villa.\nBlaise: Daphne se niega a abrirme y estos balcones están comunicados.\nPansy: Blaise.\nBlaise: Por favor, continúen. No permitan que mi presencia arruine el momento.",
+      "review": "PDF663 cotejado. Seis globos íntegros, incluidas las dos frases de «Por favor, continúen». La mano derecha desnuda de Pansy detiene a Hermione. Blaise termina el ascenso, detiene la maceta de romero y toma aire antes de marchar. Rizos cortos, camisa clara, pantalón marino y mocasines crema coherentes con 99 y 101. Mismo sillón, baranda y paso entre puertas.",
+      "reviewDate": "2026-11-28",
+      "sha256": "6d35b373a0d24040c9893e330ca5b070834d3e6442a69c55bdff6a9d822675e4",
+      "masterSha256": "3b83900882d55b5cf82025c5ba4a870f9e761ea7add6ae6de463dda73632457e",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p102-redibujo12-v1.png",
+      "selectedAttempt": "c13_p102_redibujo12_v1.json",
+      "ocrMissingCandidates": [
+        "blaise",
+        "favor",
+        "continuen",
+        "permitan",
+        "presencia",
+        "arruine",
+        "momento"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p102_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-0156c68c-3718-4178-8b5d-c78034db79d0.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p100-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 102». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: material de continuidad de la 101: usa solo el personaje de Blaise de la viñeta inferior izquierda, con dos antebrazos por fuera de la baranda, y la pareja sentada de las primeras viñetas; ignora posición de Blaise en último panel\nImagen 2: terraza exacta, sillón oscuro y cojines crema, romero, mar, toldo y rostros\nImagen 3: diseño de Blaise arriba a la derecha y de Pansy abajo. Rizos cortísimos del adulto oscuro y facciones, no la ropa de tren. Acabado digital de capítulo 12.\n\nESCENA. PDF663. Misma terraza de piedra marfil alta con un único sofá de dos plazas con volutas de hierro oscuro y cojines crema, toldo marfil, fachada larga hacia Daphne con varias puertas de madera clara, baranda clásica, romero de terracota a la derecha en el mismo punto y mar mediterráneo detrás. Sol de tarde. Hermione adulta de pecas y moño castaño rizado, ojos marrones, gafas bajas, bañador oliva opaco y pareo liso crema que cubre la cintura y piernas. Un zafiro al cuello y un halo claro solo en su anular izquierdo. Pansy adulta de ojos verdes, rostro anguloso, bob negro liso corto a mandíbula, pinza dorada en su lado izquierdo, gafas negras rectangulares, camisa negra de lino opaca y shorts crema. Única pulsera fina H/R/P en izquierda, sin anillos ni pendientes. Blaise adulto de piel oscura, rizos naturales negros apretados cortísimos, gafas rectangulares bajas, lino marfil, pantalón marino y mocasines crema. Misma cara, cabello y ropa que las dos referencias consecutivas.\n\nMAQUETACIÓN. Nueve viñetas en 4 filas de alturas semejantes: 1/2 en 60/40; 3/4 en 46/54; 5/6 en 33/67; 7/8/9 en 25/31/44. Tres silencios sin globos en paneles 3, 4 y 9, seis globos exactos con signos y tildes.\n\nVIÑETA 1. Hermione comienza a levantarse del extremo izquierdo del sillón. Pansy permanece sentada, extiende su mano derecha desnuda con gesto suave al antebrazo izquierdo de Hermione para detenerla. La pulsera fina izquierda queda visible sobre su propio regazo. Globo solo de Pansy.\nPansy dice «Espera. Quiero saber hasta dónde llega esta estupidez.»\n\nVIÑETA 2. Blaise todavía fuera de la baranda agarra la piedra con dos manos y protesta con un globo. Puede verse solo su torso alto, hombros, antebrazos y cabeza con rizos cortísimos, sin piernas.\nBlaise dice «Podrías mostrar un poco de solidaridad.»\n\nVIÑETA 3. Viñeta silenciosa del torpe remate del ascenso. Una pierna ha pasado por encima del capitel de la balaustrada, la otra acaba de rozar el tiesto de romero a la derecha. Blaise con una mano detiene la inclinación del mismo tiesto antes que caiga y la otra apoya naturalmente sobre piedra. Un pie por cada pierna, solo dos zapatos, nada roto o flotando. Sin instrucciones, solo momento visual cómico.\n\n\nVIÑETA 4. Blaise ya de pie del lado interior sobre el piso claro, dos zapatos en suelo, carraspea y toma aire. Maceta de romero a la derecha enderezada. Hermione de pie al lado izquierdo de su sillón y Pansy sigue sentada, solo tres adultos. Sin palabras.\n\n\nVIÑETA 5. Primer plano de Hermione sorprendida y serena. Exacto un globo breve.\nHermione dice «Acabas de trepar la pared de la villa.»\n\nVIÑETA 6. Blaise ya en el piso señala hacia otras puertas de la misma fachada para explicar. Al fondo se entiende el paso del mismo balcón hacia Daphne y la baranda continua sin atravesar el suelo. Hermione de pie, Pansy sentada. Un globo de Blaise.\nBlaise dice «Daphne se niega a abrirme y estos balcones están comunicados.»\n\nVIÑETA 7. Pansy le advierte con su nombre, ojos verdes bajo las gafas, bob y pinza izquierda exactos, manos fuera de plano.\nPansy dice «Blaise.»\n\nVIÑETA 8. Blaise resopla y vuele a estirar una mano abierta para disculparse con ambas, globo entero con las dos frases. Corte de rizos muy cortos como referencia.\nBlaise dice «Por favor, continúen. No permitan que mi presencia arruine el momento.»\n\nVIÑETA 9. Blaise gira y se aleja dos pasos hacia las puertas comunicadas al fondo derecho. Hermione vuelve a sentarse con su pareo y rodillas recogidas, Pansy no cambia de sitio y ambas lo ven marcharse. Cerca queda la maceta original intacta. No imprimir diálogo.\n\n\nNo agregar hojas al cabello de Blaise ni joyas ni rastas. Su pie se ve razonablemente proporcionado en cada postura. El punto de vista mantiene la altura de la baranda respecto al verdadero suelo. Mantener el mismo acabado del capítulo 12 y los tres rostros identificables.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-635a4327-315e-4184-80eb-7bfe3e664977.png"
+        }
+      ]
+    }
+  ]
+}
