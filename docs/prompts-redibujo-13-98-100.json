@@ -1,0 +1,329 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "start": 98,
+  "end": 100,
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "styleAndCharacterReference": "Capítulo 12",
+  "sourcePdf": "E:/2_Parkison_y_Medio/cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "scope": "Nuevo dibujo desde el PDF. Las transcripciones y la paginación del pasaje coinciden con la edición previa.",
+  "pages": [
+    {
+      "page": 98,
+      "original": "paginas/c13-p098.webp",
+      "image": "paginas/c13-p098-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        661
+      ],
+      "summary": "Hermione explica por qué le molestó el encuentro en la cala. Pansy admite que no supo reaccionar; Blaise interrumpe desde el jardín.",
+      "panels": [
+        {
+          "scene": "Conversación seria y tranquila. Plano medio de Hermione izquierda y Pansy derecha en la balaustrada, un globo amplio de Hermione que contenga sus tres frases enteras.",
+          "dialogue": [
+            "Hermione: No te estoy interrogando por lo que hiciste antes de estar conmigo. Necesitaba entender qué estaba ocurriendo en la cala. Allegra llegó hablando de Portofino como si compartiera contigo algo que todos conocían menos yo."
+          ],
+          "sourceFragments": [
+            "No te estoy interrogando por lo que hiciste antes de estar conmigo",
+            "Necesitaba entender qué estaba ocurriendo en la cala. Allegra llegó hablando de Portofino como si compartiera contigo algo que todos conocían menos yo."
+          ]
+        },
+        {
+          "scene": "Primer plano de Pansy que admite la falta, un globo con cola hacia Pansy, pelo a la mandíbula y pinza a su izquierda.",
+          "dialogue": [
+            "Pansy: Debí habértelo contado en cuanto la reconocí."
+          ],
+          "sourceFragments": [
+            "Debí habértelo contado en cuanto la reconocí."
+          ]
+        },
+        {
+          "scene": "Hermione, primer plano de tres cuartos, responde con sobriedad.",
+          "dialogue": [
+            "Hermione: Al menos debiste decir algo."
+          ],
+          "sourceFragments": [
+            "Al menos debiste decir algo."
+          ]
+        },
+        {
+          "scene": "Pansy baja la mirada hacia sus manos apoyadas naturalmente en piedra. Izquierda pulsera fina, derecha desnuda. Un globo corto.",
+          "dialogue": [
+            "Pansy: No supe reaccionar."
+          ],
+          "sourceFragments": [
+            "No supe reaccionar."
+          ]
+        },
+        {
+          "scene": "Hermione responde sin levantar la voz. Pansy escucha en el lateral derecho.",
+          "dialogue": [
+            "Hermione: Eso fue evidente."
+          ],
+          "sourceFragments": [
+            "Eso fue evidente."
+          ]
+        },
+        {
+          "scene": "Pansy sube los ojos verdes y contesta, expresión seria, un globo corto.",
+          "dialogue": [
+            "Pansy: No es una excusa."
+          ],
+          "sourceFragments": [
+            "No es una excusa."
+          ]
+        },
+        {
+          "scene": "Pausa sin globo. Un visillo ondula hacia el interior de las puertas y un velero pequeño se aleja frente a la costa. Pansy espera sin tocar a Hermione."
+        },
+        {
+          "scene": "Las adultas se inclinan apenas sobre la balaustrada, permanecen de pie del lado interior. Voz de Blaise desde fuera de cuadro abajo, una sola llamada bilingüe íntegra en un globo, cola hacia el jardín, lejos de ambas bocas.",
+          "dialogue": [
+            "Blaise: ¡Daphne! ¡Amore mio, apri la finestra! (¡Daphne! ¡Amor mío, abre la ventana!)"
+          ],
+          "sourceFragments": [
+            "¡Daphne! ¡Amore mio, apri la finestra! (¡Daphne! ¡Amor mío, abre la ventana!)"
+          ]
+        },
+        {
+          "scene": "Vista desde arriba por detrás de las cabezas de Hermione y Pansy. Blaise varias plantas por debajo en el jardín de limoneros y piedra, manos huecas a los lados de la boca, tamaño pequeño apropiado a la distancia. Vemos su camisa clara y su pelo negro en rizos muy cortos. Sin texto."
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 98\n\nHermione explica por qué le molestó el encuentro en la cala. Pansy admite que no supo reaccionar; Blaise interrumpe desde el jardín.\nHermione: No te estoy interrogando por lo que hiciste antes de estar conmigo. Necesitaba entender qué estaba ocurriendo en la cala. Allegra llegó hablando de Portofino como si compartiera contigo algo que todos conocían menos yo.\nPansy: Debí habértelo contado en cuanto la reconocí.\nHermione: Al menos debiste decir algo.\nPansy: No supe reaccionar.\nHermione: Eso fue evidente.\nPansy: No es una excusa.\nBlaise: ¡Daphne! ¡Amore mio, apri la finestra! (¡Daphne! ¡Amor mío, abre la ventana!)",
+      "review": "PDF661 cotejado. Siete globos, incluido el italiano «mio» y el español «mío» con sus signos y traducción completa. Pansy tiene su bob angular, ojos verdes, pinza y pulsera izquierda. Hermione conserva pecas, rizos, zafiro y el anillo izquierdo. El jardín queda varios pisos abajo. Blaise mantiene los rizos negros muy cortos, tez oscura y camisa clara del texto. Comparada con 12-85 y 12-02 para el acabado y los rasgos.",
+      "reviewDate": "2026-11-28",
+      "sha256": "283d00964d8024c9d1ac7333403aafc497a7dc7903db0232c72c43160dc21dd2",
+      "masterSha256": "0a3dde71ec89c4545d7073033701de57b9e003f7159930016e1dcbef03749608",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p098-redibujo12-v1.png",
+      "selectedAttempt": "c13_p098_redibujo12_v1.json",
+      "ocrMissingCandidates": [
+        "debiste",
+        "decir",
+        "reaccionar",
+        "daphne",
+        "amore"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p098_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p097-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p096-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/fichas-capitulos-01-12/blaise-vistas-y-vestuario-v1.png"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 98». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: identidad adulta de Hermione y Pansy y terraza exacta, hora y vestuario de la escena\nImagen 2: mantener joyas izquierdas, cara y ángulos de la villa, no copiar textos\nImagen 3: solo rasgos, tono de piel y rizos muy cortos de Blaise; vestir camisa marfil y pantalón marino de esta escena\n\nESCENA. PDF661. Dos mujeres adultas vestidas en terraza privada superior de villa de Amalfi, piedra marfil, mar azul y costa lejana, puerta doble clara, visillos crema y maceta de romero. Una sola balaustrada clásica de piedra por plano, con piso entre personajes y muro. Pansy de mandíbula angular, piel clara, ojos verdes, bob negro liso hasta el mentón, pinza dorada en su izquierda, gafas negras rectangulares bajas, camisa negra de lino opaca y shorts crema. Solo pulsera de cadena fina H R P en muñeca izquierda, todas las manos sin anillo. Hermione de ojos castaños y pecas, moño alto de rizos castaños, gafas negras rectangulares bajas, bañador oliva opaco y pareo crema; un zafiro oval azul al cuello y un único halo claro en su anular izquierdo. En el jardín varios pisos por debajo, un hombre adulto Blaise de piel oscura, rizos apretados negros muy cortos, gafas negras estrechas, camisa lino marfil, pantalones azul marino y mocasines crema.\n\nMAQUETACIÓN. Nueve viñetas con gutters blancos. Fila 1 panorámica amplia. Fila 2 tres retratos. Fila 3 dos conversaciones. Fila 4 dos viñetas, primero exterior en silencio y después ambas mirando hacia abajo. Fila 5 panorámica de jardín vista en picado alto, sin diálogo impreso.\n\nVIÑETA 1. Conversación seria y tranquila. Plano medio de Hermione izquierda y Pansy derecha en la balaustrada, un globo amplio de Hermione que contenga sus tres frases enteras.\nHermione dice «No te estoy interrogando por lo que hiciste antes de estar conmigo. Necesitaba entender qué estaba ocurriendo en la cala. Allegra llegó hablando de Portofino como si compartiera contigo algo que todos conocían menos yo.»\n\nVIÑETA 2. Primer plano de Pansy que admite la falta, un globo con cola hacia Pansy, pelo a la mandíbula y pinza a su izquierda.\nPansy dice «Debí habértelo contado en cuanto la reconocí.»\n\nVIÑETA 3. Hermione, primer plano de tres cuartos, responde con sobriedad.\nHermione dice «Al menos debiste decir algo.»\n\nVIÑETA 4. Pansy baja la mirada hacia sus manos apoyadas naturalmente en piedra. Izquierda pulsera fina, derecha desnuda. Un globo corto.\nPansy dice «No supe reaccionar.»\n\nVIÑETA 5. Hermione responde sin levantar la voz. Pansy escucha en el lateral derecho.\nHermione dice «Eso fue evidente.»\n\nVIÑETA 6. Pansy sube los ojos verdes y contesta, expresión seria, un globo corto.\nPansy dice «No es una excusa.»\n\nVIÑETA 7. Pausa sin globo. Un visillo ondula hacia el interior de las puertas y un velero pequeño se aleja frente a la costa. Pansy espera sin tocar a Hermione.\n\n\nVIÑETA 8. Las adultas se inclinan apenas sobre la balaustrada, permanecen de pie del lado interior. Voz de Blaise desde fuera de cuadro abajo, una sola llamada bilingüe íntegra en un globo, cola hacia el jardín, lejos de ambas bocas.\nBlaise dice «¡Daphne! ¡Amore mio, apri la finestra! (¡Daphne! ¡Amor mío, abre la ventana!)»\n\nVIÑETA 9. Vista desde arriba por detrás de las cabezas de Hermione y Pansy. Blaise varias plantas por debajo en el jardín de limoneros y piedra, manos huecas a los lados de la boca, tamaño pequeño apropiado a la distancia. Vemos su camisa clara y su pelo negro en rizos muy cortos. Sin texto.\n\n\nItaliano «mio» sin acento, español «mío» con tilde. Reproducir los dos pares de exclamaciones en ambos idiomas. No dibujar ni evocar visualmente la fiesta, la cala ni otras personas. En el cambio de perspectiva, mantener la cara visible de la misma balaustrada y los antebrazos bien unidos a sus dueñas.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-df15f892-7eae-48f1-ad0f-119ca540287c.png"
+        }
+      ]
+    },
+    {
+      "page": 99,
+      "original": "paginas/c13-p099.webp",
+      "image": "paginas/c13-p099-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        661,
+        662
+      ],
+      "summary": "Blaise pide a Daphne que abra la ventana y culpa a Lorenzo por la broma. Hermione decide apartarse de la barandilla y dejarle privacidad con el jardín.",
+      "panels": [
+        {
+          "scene": "Picado de Blaise exactamente como al final de 98, de pie en el camino pavimentado con manos alrededor de su boca; ambas exclamaciones en un globo.",
+          "dialogue": [
+            "Blaise: ¡No puedes dejarme aquí toda la tarde! ¡Mi madre puede verme!"
+          ],
+          "sourceFragments": [
+            "¡No puedes dejarme aquí toda la tarde! ¡Mi madre puede verme!"
+          ]
+        },
+        {
+          "scene": "Daphne abre la ventana alta desde dentro, leve inclinación entre postigos de madera abierta; ojos azules miran abajo con gesto firme, primer plano de cabeza y hombros. Globo corto único.",
+          "dialogue": [
+            "Daphne: Ese es tu problema."
+          ],
+          "sourceFragments": [
+            "Ese es tu problema"
+          ]
+        },
+        {
+          "scene": "Blaise en el mismo jardín extiende sus manos abiertas de cinco dedos de manera natural, mirando claramente hacia arriba. No trata de subir. Globo con una exclamación.",
+          "dialogue": [
+            "Blaise: ¡Solo necesito cinco minutos!"
+          ],
+          "sourceFragments": [
+            "¡Solo necesito cinco minutos!"
+          ]
+        },
+        {
+          "scene": "La misma Daphne desde la misma ventana contesta. Imagen actual de cabeza y hombros y prenda turquesa opaca, único parlamento entero en un globo holgado.",
+          "dialogue": [
+            "Daphne: Ya utilizaste diez intentando explicar por qué una mujer casi desnuda te llamó su novio."
+          ],
+          "sourceFragments": [
+            "Ya utilizaste diez intentando explicar por qué una mujer casi desnuda te llamó su novio."
+          ]
+        },
+        {
+          "scene": "Blaise protesta mirando a la misma ventana fuera de cuadro y arriba. Plano medio, rizos muy cortos y piel oscura. Globo con ambas exclamaciones.",
+          "dialogue": [
+            "Blaise: ¡Fue Lorenzo quien lo dijo! ¡Y estaba bromeando!"
+          ],
+          "sourceFragments": [
+            "¡Fue Lorenzo quien lo dijo! ¡Y estaba bromeando!"
+          ]
+        },
+        {
+          "scene": "Daphne cierra sus postigos en la fachada de piedra clara. Encuadre cerrado a la altura alta de la ventana enfatiza el gesto. Ninguna figura en el alféizar, sin letras ni globo."
+        },
+        {
+          "scene": "Solo Blaise abajo, se queda quieto y vuelve a llamar con un globo pequeño. El ángulo y fondo de jardín lo muestran al pie de la fachada, la ventana sigue muy arriba, fuera de cuadro.",
+          "dialogue": [
+            "Blaise: ¡Daphne!"
+          ],
+          "sourceFragments": [
+            "¡Daphne!"
+          ]
+        },
+        {
+          "scene": "Regreso a la terraza alta, Hermione gira desde la balaustrada mirando hacia Pansy con cierta ironía, Pansy contiene una sonrisa. Iluminación natural del capítulo, visillo crema, romero y, algo más al fondo, sillón bajo de hierro forjado oscuro con almohadones claros. Un solo globo con cola hacia Hermione.",
+          "dialogue": [
+            "Hermione: Creo que Blaise merece un poco de privacidad con el jardín."
+          ],
+          "sourceFragments": [
+            "Creo que Blaise merece un poco de privacidad con el jardín."
+          ]
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 99\n\nBlaise pide a Daphne que abra la ventana y culpa a Lorenzo por la broma. Hermione decide apartarse de la barandilla y dejarle privacidad con el jardín.\nBlaise: ¡No puedes dejarme aquí toda la tarde! ¡Mi madre puede verme!\nDaphne: Ese es tu problema.\nBlaise: ¡Solo necesito cinco minutos!\nDaphne: Ya utilizaste diez intentando explicar por qué una mujer casi desnuda te llamó su novio.\nBlaise: ¡Fue Lorenzo quien lo dijo! ¡Y estaba bromeando!\nBlaise: ¡Daphne!\nHermione: Creo que Blaise merece un poco de privacidad con el jardín.",
+      "review": "PDF661–662 cotejado. Siete globos íntegros. Blaise viste lino claro y tiene tez oscura y rizos cortos definidos como en 12-02 en los cuatro planos del jardín. Daphne conserva sus ojos azules, ondas mojadas, turquesa y colgante dorado en la misma ventana alta. El plano final conserva la terraza, el sillón y las joyas de cada personaje; los dedos de Pansy están lisos.",
+      "reviewDate": "2026-11-28",
+      "sha256": "8a00241223557332ba7788bb5f35e74c45a13cb9e4923c475e043c73d29fbbfd",
+      "masterSha256": "812c46eb8d2ab3afb0d68b754e458c23ee0cbba328f00ef3f9bee44ee79be441",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p099-redibujo12-v2.png",
+      "selectedAttempt": "c13_p099_redibujo12_v2.json",
+      "ocrMissingCandidates": [
+        "daphne"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p099_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p098-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p099.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 99». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismo jardín, mosaico de piedra, altura de la villa, atuendo actual y rizos cortos de Blaise en la última viñeta\nImagen 2: diseños del capítulo anterior, Daphne y Blaise en la viñeta superior derecha y acabado editorial de toda la página; no usar atuendos de invierno ni estación\nImagen 3: solo distribución de ocho viñetas, ubicación de la ventana, vestuario actual de Daphne y orden de planos; reemplazar los mechones largos de Blaise por los rizos muy cortos de las primeras referencias\n\nESCENA. Exterior de la villa de Amalfi, misma tarde cálida con luz natural y texturas de piedra. Jardín lateral muchos pisos por debajo de la terraza superior, camino de piedra clara, limoneros maduros, jardineras de mampostería y cortas escaleras sin pasamanos. Ventana de Daphne separada por dos habitaciones de la terraza superior, marco de madera clara, postigos de persiana y visillo marfil. Blaise es adulto, de piel oscura, nariz y cejas de la referencia, rizos naturales negros MUY CORTOS definidos como en el capítulo 12, gafas rectangulares bajas, camisa marfil de lino, pantalón azul marino y mocasines crema. Daphne es adulta de ojos azules vivos, rostro suave de rasgos reconocibles, cabello rubio dorado con ondas largas húmedas, una pieza opaca turquesa y pareo turquesa con discreto colgante dorado redondo. Continúa Pansy de bob negro angular, pinza de oro izquierda, ojos verdes, gafas negras, camisa negra de lino, shorts crema y pulsera fina H/R/P exclusivamente izquierda. Hermione de moño castaño rizado, pecas, ojos marrones, gafas negras bajas, bañador oliva opaco y pareo sencillo crema, zafiro y un único anillo de halo izquierdo.\n\nMAQUETACIÓN. Ocho viñetas, cuatro filas de dos. Alternan jardín y ventana hasta cerrarla. Última fila jardín a la izquierda en 40% y terraza a la derecha en 60%. Gobos claros de español serif. Viñeta de la ventana cerrada sin diálogo.\n\nVIÑETA 1. Picado de Blaise exactamente como al final de 98, de pie en el camino pavimentado con manos alrededor de su boca; ambas exclamaciones en un globo.\nBlaise dice «¡No puedes dejarme aquí toda la tarde! ¡Mi madre puede verme!»\n\nVIÑETA 2. Daphne abre la ventana alta desde dentro, leve inclinación entre postigos de madera abierta; ojos azules miran abajo con gesto firme, primer plano de cabeza y hombros. Globo corto único.\nDaphne dice «Ese es tu problema.»\n\nVIÑETA 3. Blaise en el mismo jardín extiende sus manos abiertas de cinco dedos de manera natural, mirando claramente hacia arriba. No trata de subir. Globo con una exclamación.\nBlaise dice «¡Solo necesito cinco minutos!»\n\nVIÑETA 4. La misma Daphne desde la misma ventana contesta. Imagen actual de cabeza y hombros y prenda turquesa opaca, único parlamento entero en un globo holgado.\nDaphne dice «Ya utilizaste diez intentando explicar por qué una mujer casi desnuda te llamó su novio.»\n\nVIÑETA 5. Blaise protesta mirando a la misma ventana fuera de cuadro y arriba. Plano medio, rizos muy cortos y piel oscura. Globo con ambas exclamaciones.\nBlaise dice «¡Fue Lorenzo quien lo dijo! ¡Y estaba bromeando!»\n\nVIÑETA 6. Daphne cierra sus postigos en la fachada de piedra clara. Encuadre cerrado a la altura alta de la ventana enfatiza el gesto. Ninguna figura en el alféizar, sin letras ni globo.\n\n\nVIÑETA 7. Solo Blaise abajo, se queda quieto y vuelve a llamar con un globo pequeño. El ángulo y fondo de jardín lo muestran al pie de la fachada, la ventana sigue muy arriba, fuera de cuadro.\nBlaise dice «¡Daphne!»\n\nVIÑETA 8. Regreso a la terraza alta, Hermione gira desde la balaustrada mirando hacia Pansy con cierta ironía, Pansy contiene una sonrisa. Iluminación natural del capítulo, visillo crema, romero y, algo más al fondo, sillón bajo de hierro forjado oscuro con almohadones claros. Un solo globo con cola hacia Hermione.\nHermione dice «Creo que Blaise merece un poco de privacidad con el jardín.»\n\nEl color y la pintura de piel y cabello deben estar a la altura del 12-02, con facciones distintas. Respeta separación entre jardín y ventana. El diálogo resume un recuerdo, las viñetas ocurren en el presente exclusivamente.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f12a7269-933d-4127-8f80-c0a3a445f2e1.png"
+        },
+        {
+          "name": "c13_p099_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f12a7269-933d-4127-8f80-c0a3a445f2e1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p098-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Editar la página completa 99 de la primera imagen. Cambia el retrato de Blaise en las viñetas 1, 3, 5 y 7: es el mismo adulto que aparece en la última viñeta de la segunda imagen. Tiene piel oscura, mandíbula suave pero definida y peinado muy corto de pequeños rizos apretados negros, una silueta redonda pegada a la cabeza con lados recortados como el hombre de la esquina superior derecha de la tercera imagen del capítulo 12. Ningún mechón sobresale o cuelga, ni rastas ni trenzas. Mantén gafas rectangulares negras, camisa marfil, pantalón azul marino y mocasines crema. Daphne conserva su propio rostro dulce y reconocible de la misma viñeta de capítulo 12, con ojos azules, pelo rubio largo mojado y turquesa de continuidad, pulir suavemente expresión. En la viñeta 8 Pansy, la mujer de camisa negra, conserva el brazalete de izquierda y la pinza, retira cualquier aro metálico de sus dedos sin moverle la mano. Conservar completa en su posición la única sortija de Hermione a la izquierda, el pareo y el zafiro. Los siete globos y sus tildes deben quedar exactamente como ahora. Misma distribución de ocho viñetas, baldosas y jardín, cierre de ventana, colores y ritmo. Sin agregar objetos ni texto.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-cd18b0a3-2c5b-4195-baec-a834779a23c6.png"
+        }
+      ]
+    },
+    {
+      "page": 100,
+      "original": "paginas/c13-p100.webp",
+      "image": "paginas/c13-p100-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        662
+      ],
+      "summary": "Hermione y Pansy se sientan en el sillón exterior. Tras bromear sobre Blaise, Pansy reconoce que explicar Portofino no justifica su reacción en la cala.",
+      "panels": [
+        {
+          "scene": "Plano amplio. Hermione se sienta en el extremo izquierdo y recoge ambas rodillas sobre el asiento bajo el pareo, sin cambiar de prenda. Pansy ocupa el extremo derecho con distancia de un cojín permaneciendo atenta. Manos sobre su propio regazo. Silencio visual."
+        },
+        {
+          "scene": "Hermione apoya la cabeza en el respaldo y supera apenas el marco de las gafas con la mirada marrón. Un globo corto.",
+          "dialogue": [
+            "Hermione: No parece que Daphne vaya a abrirle pronto."
+          ],
+          "sourceFragments": [
+            "No parece que Daphne vaya a abrirle pronto."
+          ]
+        },
+        {
+          "scene": "Pansy responde, retrato de hombros, ojos verdes, mandíbula afinada angular, no anillos. Un globo de frase completa.",
+          "dialogue": [
+            "Pansy: Cuando Daphne toma una decisión, Blaise suele necesitar algo más convincente que gritar desde un jardín."
+          ],
+          "sourceFragments": [
+            "Cuando Daphne toma una decisión, Blaise suele necesitar algo más convincente que gritar desde un jardín."
+          ]
+        },
+        {
+          "scene": "Primer plano de Hermione, mira a Pansy y hace su observación sin levantarse.",
+          "dialogue": [
+            "Hermione: Espero que no intente subir por la pared."
+          ],
+          "sourceFragments": [
+            "Espero que no intente subir por la pared."
+          ]
+        },
+        {
+          "scene": "Pansy responde con humor seco, baja apenas la mirada. Globo con ambas frases completas, hombros y cabeza, manos fuera del encuadre.",
+          "dialogue": [
+            "Pansy: Tiene experiencia entrando por ventanas, pero no pienso recordárselo. Ya estoy haciendo un trabajo bastante pobre con mi propia relación."
+          ],
+          "sourceFragments": [
+            "Tiene experiencia entrando por ventanas, pero no pienso recordárselo. Ya estoy haciendo un trabajo bastante pobre con mi propia relación."
+          ]
+        },
+        {
+          "scene": "Plano de ambas con espacio entre ellas. Hermione gira la cara y se le queda una sonrisa pequeña, Pansy mantiene sus propias manos sobre sus piernas, silencio."
+        },
+        {
+          "scene": "Retrato de hombros de Pansy, bob negro recto y pinza izquierda, voz más sincera. Globo con dos frases completas. No dibujar el pasado.",
+          "dialogue": [
+            "Pansy: Contarte lo que ocurrió en Portofino era la parte sencilla. No voy a inventar una explicación para justificar cómo reaccioné hoy."
+          ],
+          "sourceFragments": [
+            "Contarte lo que ocurrió en Portofino era la parte sencilla. No voy a inventar una explicación para justificar cómo reaccioné hoy."
+          ]
+        },
+        {
+          "scene": "Hermione responde calmada con un globo completo. Mantiene su postura y el sillón, zafiro y pecas visibles.",
+          "dialogue": [
+            "Hermione: Me daría cuenta si lo hicieras."
+          ],
+          "sourceFragments": [
+            "Me daría cuenta si lo hicieras."
+          ]
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 100\n\nHermione y Pansy se sientan en el sillón exterior. Tras bromear sobre Blaise, Pansy reconoce que explicar Portofino no justifica su reacción en la cala.\nHermione: No parece que Daphne vaya a abrirle pronto.\nPansy: Cuando Daphne toma una decisión, Blaise suele necesitar algo más convincente que gritar desde un jardín.\nHermione: Espero que no intente subir por la pared.\nPansy: Tiene experiencia entrando por ventanas, pero no pienso recordárselo. Ya estoy haciendo un trabajo bastante pobre con mi propia relación.\nPansy: Contarte lo que ocurrió en Portofino era la parte sencilla. No voy a inventar una explicación para justificar cómo reaccioné hoy.\nHermione: Me daría cuenta si lo hicieras.",
+      "review": "PDF662 cotejado. Seis globos completos y dos viñetas silenciosas. Hermione recoge las piernas bajo el pareo crema y lleva el halo en el anular izquierdo. Pansy mantiene su pulsera izquierda y los dedos lisos. El sillón único de hierro con cojines crema y la distancia entre ambas siguen el plano preparado. Rostros y acabado comparados con 12-85.",
+      "reviewDate": "2026-11-28",
+      "sha256": "07f1a37360f763c15ea2ccdac147854c52fe5a74cf721d0204c8f0b7cef79030",
+      "masterSha256": "5c22698b664369ffc725760a671bdc1c41c5ca47b8b071e245b6ba5f1d694ce4",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p100-redibujo12-v1.png",
+      "selectedAttempt": "c13_p100_redibujo12_v1.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p100_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p097-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p100.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 100». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismos rostros, poses naturales, vestuario, joyas izquierdas y atmósfera actual en la terraza\nImagen 2: estilo del capítulo anterior, forma adulta del rostro y pecas y rizos de Hermione, bob angular y mirada verde de Pansy. Acabado de texturas y sombras, no utilizar prendas ni interior navideño\nImagen 3: solo geometría del sillón, puesta en escena y ocho viñetas actuales; rehacer dibujo con identidades de las primeras dos imágenes\n\nESCENA. PDF662. Misma terraza superior de piedra marfil con baranda clásica blanca única, doble puerta clara y cortinas color crema al interior. Bajo el toldo crema hay un único sillón exterior de dos plazas de hierro forjado oscuro con brazos de volutas, cojines lisos anchos color crema. El mar y los veleros quedan detrás de la balaustrada hacia el mar. Una maceta de romero sobre suelo junto a la baranda a la derecha. Hermione, adulta, reconocible por sus pecas, moño de rizos castaños y ojos marrones, lleva su bañador oliva opaco, pareo crema cerrado que cubre ambas piernas recogidas, zafiro al cuello y único anillo claro de halo en anular izquierdo, gafas rectangulares negras bajas. Pansy adulta de bob negro lacio a mandíbula, ojos verdes, pinza dorada izquierda, gafas bajas, camisa negra de cuello opaca y shorts crema. Pulsera delgada H/R/P en muñeca izquierda, derecha desnuda, todos los dedos lisos. Sin otras personas visibles.\n\nMAQUETACIÓN. Exactamente ocho viñetas: fila 1 panorámica silenciosa de ambas sentadas, fila 2 dos retratos, fila 3 dos retratos, fila 4 panorámica baja de una sonrisa sin texto, fila 5 dos retratos. Mantener la holgura en los seis globos.\n\nVIÑETA 1. Plano amplio. Hermione se sienta en el extremo izquierdo y recoge ambas rodillas sobre el asiento bajo el pareo, sin cambiar de prenda. Pansy ocupa el extremo derecho con distancia de un cojín permaneciendo atenta. Manos sobre su propio regazo. Silencio visual.\n\n\nVIÑETA 2. Hermione apoya la cabeza en el respaldo y supera apenas el marco de las gafas con la mirada marrón. Un globo corto.\nHermione dice «No parece que Daphne vaya a abrirle pronto.»\n\nVIÑETA 3. Pansy responde, retrato de hombros, ojos verdes, mandíbula afinada angular, no anillos. Un globo de frase completa.\nPansy dice «Cuando Daphne toma una decisión, Blaise suele necesitar algo más convincente que gritar desde un jardín.»\n\nVIÑETA 4. Primer plano de Hermione, mira a Pansy y hace su observación sin levantarse.\nHermione dice «Espero que no intente subir por la pared.»\n\nVIÑETA 5. Pansy responde con humor seco, baja apenas la mirada. Globo con ambas frases completas, hombros y cabeza, manos fuera del encuadre.\nPansy dice «Tiene experiencia entrando por ventanas, pero no pienso recordárselo. Ya estoy haciendo un trabajo bastante pobre con mi propia relación.»\n\nVIÑETA 6. Plano de ambas con espacio entre ellas. Hermione gira la cara y se le queda una sonrisa pequeña, Pansy mantiene sus propias manos sobre sus piernas, silencio.\n\n\nVIÑETA 7. Retrato de hombros de Pansy, bob negro recto y pinza izquierda, voz más sincera. Globo con dos frases completas. No dibujar el pasado.\nPansy dice «Contarte lo que ocurrió en Portofino era la parte sencilla. No voy a inventar una explicación para justificar cómo reaccioné hoy.»\n\nVIÑETA 8. Hermione responde calmada con un globo completo. Mantiene su postura y el sillón, zafiro y pecas visibles.\nHermione dice «Me daría cuenta si lo hicieras.»\n\nMismo acabado suave y expresivo del capítulo 12, textura en tejido y líneas de cabello, conservando la luz cálida propia de Amalfi. No poner joyas en los dedos de Pansy. Mantener un solo sillón. Durante todo este diálogo, Blaise sigue varios pisos abajo, fuera de todas estas viñetas.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-73fb0fc3-91a6-4be1-8ab8-30c90d016ba6.png"
+        }
+      ]
+    }
+  ]
+}
