@@ -1,0 +1,450 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "start": 117,
+  "end": 120,
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "styleAndCharacterReference": "Capítulo 12",
+  "sourcePdf": "E:/2_Parkison_y_Medio/cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "scope": "Nuevo dibujo desde el PDF. Las transcripciones y la paginación del pasaje coinciden con la edición previa.",
+  "pages": [
+    {
+      "page": 117,
+      "original": "paginas/c13-p117.webp",
+      "image": "paginas/c13-p117-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        671,
+        672
+      ],
+      "summary": "Pansy explica por qué no quiere perder a Hermione ni la persona que es junto a ella. Se reconcilian con un beso y reparan en la sal y la arena de la tarde.",
+      "panels": [
+        {
+          "scene": "Plano ancho de ambas a la altura de hombros. Pansy continúa desde el final de 116; deja a Hermione al lado izquierdo y a ella al derecho. Un único globo muy amplio desde Pansy con las seis oraciones completas del guion. El texto debe mantenerse legible, sin tapar las caras ni abreviar. Expresión sincera y tierna de Pansy, Hermione escucha.",
+          "dialogue": [
+            "Pansy: Blaise tenía razón en una cosa. Soy mejor desde que estoy contigo. No porque hayas tenido que arreglarme ni porque no supiera quién era antes de ti. Simplemente existe una versión de mí que solo aparece cuando estoy a tu lado. Me gusta esa mujer, Hermione. No quiero perderla y tampoco quiero perderte a ti por haberme quedado paralizada frente a una parte de mi pasado que dejó de importar mucho antes de que hoy saliera nadando hacia nosotros."
+          ],
+          "sourceFragments": [
+            "Blaise tenía razón en una cosa",
+            "Soy mejor desde que estoy contigo. No porque hayas tenido que arreglarme ni porque no supiera quién era antes de ti. Simplemente existe una versión de mí que solo aparece cuando estoy a tu lado. Me gusta esa mujer, Hermione. No quiero perderla y tampoco quiero perderte a ti por haberme quedado paralizada frente a una parte de mi pasado que dejó de importar mucho antes de que hoy saliera nadando hacia nosotros."
+          ]
+        },
+        {
+          "scene": "Las dos miran entre sí, sin moverse del sillón, Pansy pronuncia dos frases completas. Un globo de Pansy. Cuidar color de ojos y formas de rostro.",
+          "dialogue": [
+            "Pansy: Te amo. Y siento haberte dejado sola cuando debí ser la primera en decirlo."
+          ],
+          "sourceFragments": [
+            "Te amo. Y siento haberte dejado sola cuando debí ser la primera en decirlo."
+          ]
+        },
+        {
+          "scene": "Viñeta de reconciliación, se dan un beso breve de pareja adulta, las dos conservan su ropa y gafas, cabezas ligeramente inclinadas en ángulos naturales y monturas sin atravesarse. Primer plano de rostros y hombros, nada sexual. No globo."
+        },
+        {
+          "scene": "Se separan apenas y quedan frente a frente con sonrisas suaves, frentes cerca y ojos casi cerrados. Mantener ambas siluetas claras, mismo banco y luz. Silencio."
+        },
+        {
+          "scene": "Primer plano medio de Hermione que murmura con un globo, pecas, iris castaño, gafas y zafiro si entra en plano. La cola del globo sale hacia ella a izquierda.",
+          "dialogue": [
+            "Hermione: Sabes a mar."
+          ],
+          "sourceFragments": [
+            "Sabes a mar"
+          ]
+        },
+        {
+          "scene": "Pansy responde con un globo exacto y una media sonrisa. Pelo negro a barbilla, ojos almendrados verdes, pinza izquierda y gafas rectangulares.",
+          "dialogue": [
+            "Pansy: Pasamos toda la tarde dentro de él."
+          ],
+          "sourceFragments": [
+            "Pasamos toda la tarde dentro de él."
+          ]
+        },
+        {
+          "scene": "Hermione baja la mirada al cuello de la misma camisa negra arrugada de Pansy, donde hay sal tenue, mira también el borde inferior de camisa con pocos granos de arena. Globo de Hermione, no mano nueva.",
+          "dialogue": [
+            "Hermione: Todavía tienes arena en la camisa."
+          ],
+          "sourceFragments": [
+            "Todavía tienes arena en la camisa."
+          ]
+        },
+        {
+          "scene": "Pansy mira un instante al cuello de su camisa arrugada y vuelve el rostro a Hermione con una sonrisa. Globo de Pansy exacto. Sin mostrar otras acciones ni cuerpo descubierto.",
+          "dialogue": [
+            "Pansy: Tú también y no precisamente en la ropa, Granger."
+          ],
+          "sourceFragments": [
+            "Tú también y no precisamente en la ropa, Granger."
+          ]
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 117\n\nPansy explica por qué no quiere perder a Hermione ni la persona que es junto a ella. Se reconcilian con un beso y reparan en la sal y la arena de la tarde.\nPansy: Blaise tenía razón en una cosa. Soy mejor desde que estoy contigo. No porque hayas tenido que arreglarme ni porque no supiera quién era antes de ti. Simplemente existe una versión de mí que solo aparece cuando estoy a tu lado. Me gusta esa mujer, Hermione. No quiero perderla y tampoco quiero perderte a ti por haberme quedado paralizada frente a una parte de mi pasado que dejó de importar mucho antes de que hoy saliera nadando hacia nosotros.\nPansy: Te amo. Y siento haberte dejado sola cuando debí ser la primera en decirlo.\nHermione: Sabes a mar.\nPansy: Pasamos toda la tarde dentro de él.\nHermione: Todavía tienes arena en la camisa.\nPansy: Tú también y no precisamente en la ropa, Granger.",
+      "review": "PDF671–672 cotejado. Seis globos íntegros, incluido el primer discurso, y dos pausas de reconciliación. Continúa la misma terraza y la luz de fin de tarde, mismos gestos, joyas y prendas. Pansy mantiene bob angular y ojos verdes y Hermione sus pecas, moño y zafiro. Marcas de sal visibles en el cuello de la camisa negra, anatomía y patillas correctas.",
+      "reviewDate": "2026-11-28",
+      "sha256": "33808b08d39cbcd4e9575b786e25b260f59d7673573b1d24b540bdda11b2c7b1",
+      "masterSha256": "8bb7679bfdbfb9e0c128f7c573fe0ac00cb0fac3db99961826ee1fb9afad0136",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p117-redibujo12-v1.png",
+      "selectedAttempt": "c13_p117_redibujo12_v1.json",
+      "ocrMissingCandidates": [
+        "arreglarme",
+        "sabes",
+        "pasamos",
+        "tarde",
+        "dentro"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p117_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p116-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 117». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: estado inmediatamente anterior: mismos rostros, ropa, lugar y cielo de fin de tarde. Aplicar la geometría del sillón y cercanía.\nImagen 2: capítulo anterior: acabado digital, pecas y moño castaño de Hermione, óvalo afilado, ojos almendrados y bob negro de Pansy. Solo estilo e identidades, no escena navideña.\nImagen 3: perfil de Pansy en los últimos paneles y Hermione arriba izquierda; cara canónica y texturas, no vestuario de tren.\n\nESCENA. PDF671–672. Dos mujeres adultas en el mismo sillón exterior de volutas de hierro oscuro, cojines crema, terraza alta de Amalfi y luz del fin de la tarde. Contorno de costa, mar azul, velas pequeñas, nubes de melocotón muy suaves sin cambiar hora, maceta de romero en terracota a la derecha, visillo crema y UNA balaustrada clásica blanca. Hermione sentada a la izquierda, pecas definidas, ojos castaños, moño alto de rizos castaños con mechones que se secaron de forma irregular, gafas bajas negras rectangulares, bañador oliva opaco, pareo crema cubriendo las rodillas, collar único de zafiro y anillo único de halo claro en anular izquierdo. Pansy a la derecha, rostro muy reconocible con mandíbula angular estrecha, ojos almendrados verdes, bob negro liso a la barbilla y pasador dorado a su izquierda, gafas rectangulares negras bajas, camisa de lino negra con pequeñas marcas de sal cerca del cuello y arena en el borde inferior, shorts crema. Mano derecha desnuda, mano izquierda con cadena fina H R P, todos sus dedos lisos y orejas libres de adornos. Acabado del capítulo 12.\n\nMAQUETACIÓN. Ocho viñetas. Fila 1 panorámica alta para el discurso. Fila 2 dos (lo siento / beso en silencio). Fila 3 panorámica baja silenciosa. Fila 4 y 5 dos retratos. Seis globos exactos y dos viñetas sin texto. Espaciado de letra profesional negro serif.\n\nVIÑETA 1. Plano ancho de ambas a la altura de hombros. Pansy continúa desde el final de 116; deja a Hermione al lado izquierdo y a ella al derecho. Un único globo muy amplio desde Pansy con las seis oraciones completas del guion. El texto debe mantenerse legible, sin tapar las caras ni abreviar. Expresión sincera y tierna de Pansy, Hermione escucha.\nPansy dice «Blaise tenía razón en una cosa. Soy mejor desde que estoy contigo. No porque hayas tenido que arreglarme ni porque no supiera quién era antes de ti. Simplemente existe una versión de mí que solo aparece cuando estoy a tu lado. Me gusta esa mujer, Hermione. No quiero perderla y tampoco quiero perderte a ti por haberme quedado paralizada frente a una parte de mi pasado que dejó de importar mucho antes de que hoy saliera nadando hacia nosotros.»\n\nVIÑETA 2. Las dos miran entre sí, sin moverse del sillón, Pansy pronuncia dos frases completas. Un globo de Pansy. Cuidar color de ojos y formas de rostro.\nPansy dice «Te amo. Y siento haberte dejado sola cuando debí ser la primera en decirlo.»\n\nVIÑETA 3. Viñeta de reconciliación, se dan un beso breve de pareja adulta, las dos conservan su ropa y gafas, cabezas ligeramente inclinadas en ángulos naturales y monturas sin atravesarse. Primer plano de rostros y hombros, nada sexual. No globo.\n\n\nVIÑETA 4. Se separan apenas y quedan frente a frente con sonrisas suaves, frentes cerca y ojos casi cerrados. Mantener ambas siluetas claras, mismo banco y luz. Silencio.\n\n\nVIÑETA 5. Primer plano medio de Hermione que murmura con un globo, pecas, iris castaño, gafas y zafiro si entra en plano. La cola del globo sale hacia ella a izquierda.\nHermione dice «Sabes a mar.»\n\nVIÑETA 6. Pansy responde con un globo exacto y una media sonrisa. Pelo negro a barbilla, ojos almendrados verdes, pinza izquierda y gafas rectangulares.\nPansy dice «Pasamos toda la tarde dentro de él.»\n\nVIÑETA 7. Hermione baja la mirada al cuello de la misma camisa negra arrugada de Pansy, donde hay sal tenue, mira también el borde inferior de camisa con pocos granos de arena. Globo de Hermione, no mano nueva.\nHermione dice «Todavía tienes arena en la camisa.»\n\nVIÑETA 8. Pansy mira un instante al cuello de su camisa arrugada y vuelve el rostro a Hermione con una sonrisa. Globo de Pansy exacto. Sin mostrar otras acciones ni cuerpo descubierto.\nPansy dice «Tú también y no precisamente en la ropa, Granger.»\n\nConservar la acentuación y los puntos, narración afectiva sobria y no explícita, diseño, trazo, detalle de cabello de la referencia. La última frase alude a arena, no mostrar una acción a partir de ella.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-47f22278-7482-4ce5-a526-a6edc7c5e0cc.png"
+        }
+      ]
+    },
+    {
+      "page": 118,
+      "original": "paginas/c13-p118.webp",
+      "image": "paginas/c13-p118-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        672
+      ],
+      "summary": "Hermione propone lavarse la sal y la arena. Entran juntas a su habitación, cierran la puerta y pasan al baño de mármol frente al mar.",
+      "panels": [
+        {
+          "scene": "Primer plano entre ambas adultas sentadas, Hermione a izquierda retira con un dedo de la mano derecha un pequeño residuo de sal del cuello de camisa negra. Globo breve de Hermione, sin mover el vestuario.",
+          "dialogue": [
+            "Hermione: Necesitamos un baño."
+          ],
+          "sourceFragments": [
+            "Necesitamos un baño."
+          ]
+        },
+        {
+          "scene": "Pansy levanta lentamente su mirada verde almendrada y pregunta con dos signos. H de costado, pecas y gafas bajas, bob pegado a mandíbula oscura. Un globo, Pansy habla.",
+          "dialogue": [
+            "Pansy: ¿Necesitamos?"
+          ],
+          "sourceFragments": [
+            "Necesitamos"
+          ]
+        },
+        {
+          "scene": "Hermione se levanta del extremo izquierdo. Pareo crema anudado a cintura y bañador oliva opaco. Ofrece su mano anatómica IZQUIERDA con único halo en su anular, naturalmente abierta hacia Pansy. Globo breve de Hermione.",
+          "dialogue": [
+            "Hermione: No voy a repetirlo."
+          ],
+          "sourceFragments": [
+            "No voy a repetirlo."
+          ]
+        },
+        {
+          "scene": "Ambas caminan tomadas de sus manos interiores hacia las puertas de su dormitorio; Hermione a izquierda, brazo izquierdo nacido de hombro interior, toma con halo en anular la mano derecha desnuda de Pansy, y la muñeca izquierda de Pansy queda visible a su otro lado con pulsera. Exactamente dos personas y sus propios brazos, sin texto."
+        },
+        {
+          "scene": "Vista interior. Hermione gira el seguro de latón con su MANO DERECHA desnuda, el brazo derecho unido sin cruzar puerta o cuerpo. Si la otra pareja de manos sale, permanece unida bajo ella. No confundir puerta de Daphne. Ningún globo."
+        },
+        {
+          "scene": "Pansy levanta ceja, media sonrisa, globo exacto y cara de referencia. Fondo interior de dormitorio de cortinas y luz cálida, sin ropa nueva.",
+          "dialogue": [
+            "Pansy: Eso parece prometedor."
+          ],
+          "sourceFragments": [
+            "Eso parece prometedor."
+          ]
+        },
+        {
+          "scene": "Hermione explica con dos oraciones completas en un globo, empieza con «Blaise acaba de escalar tres pisos». Pecas, joya azul y ojos marrones claros, mismo moño. Cabeza y hombros.",
+          "dialogue": [
+            "Hermione: Blaise acaba de escalar tres pisos para que Daphne lo perdonara. No pienso subestimar hasta dónde puede llegar si ella decide echarlo nuevamente de la habitación."
+          ],
+          "sourceFragments": [
+            "Blaise acaba de escalar tres pisos para que Daphne lo perdonara. No pienso subestimar hasta dónde puede llegar si ella decide echarlo nuevamente de la habitación."
+          ]
+        },
+        {
+          "scene": "Pansy responde con la frase breve exacta, retrato mandíbula afilada angular, ojos verde almendra y pinza izquierda. Misma ropa, una ceja en calma, sin pendientes.",
+          "dialogue": [
+            "Pansy: Es una medida razonable."
+          ],
+          "sourceFragments": [
+            "Es una medida razonable."
+          ]
+        },
+        {
+          "scene": "Gran plano del baño de mármol, ventana amplia y visillos crema con mar al fondo, grifería fija arriba de la ducha, cristal transparente delimitando ducha y repisa con jabón de limón. Hermione vestida prueba agua con la palma derecha hacia arriba al borde del cristal, sus pies quedan fuera del chorro. Pansy vestida de camisa negra y shorts crema, al fondo junto a entrada del BAÑO por separado, no entre las puertas exteriores. Sin diálogo, ambas ropa seca, gafas y joyas constantes."
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 118\n\nHermione propone lavarse la sal y la arena. Entran juntas a su habitación, cierran la puerta y pasan al baño de mármol frente al mar.\nHermione: Necesitamos un baño.\nPansy: ¿Necesitamos?\nHermione: No voy a repetirlo.\nPansy: Eso parece prometedor.\nHermione: Blaise acaba de escalar tres pisos para que Daphne lo perdonara. No pienso subestimar hasta dónde puede llegar si ella decide echarlo nuevamente de la habitación.\nPansy: Es una medida razonable.",
+      "review": "PDF672 cotejado. Seis globos completos y tres pausas. Recuperados los ojos almendrados y mandíbula de Pansy de 13-02 v6, y las pecas y rizos claros de Hermione del capítulo 12. La secuencia mantiene mano que toma la otra, seguro de la puerta, dormitorio y baño de mármol con cristal, ventana, lavabo y repisa.",
+      "reviewDate": "2026-11-28",
+      "sha256": "dc434670c19371e702d8830333ccdf433a90fc1f904752e9a23afa041b472e9b",
+      "masterSha256": "21eebfc0dabd85fb25b2b0eb6b7fb31a5e4176a088288adcebedd56e2f9ac883",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p118-redibujo12-v2.png",
+      "selectedAttempt": "c13_p118_redibujo12_v2.json",
+      "ocrMissingCandidates": [
+        "necesitamos",
+        "repetirlo"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p118_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p116-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p118.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 118». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: estado inmediatamente anterior: mismos rostros, ropa, lugar y cielo de fin de tarde. Aplicar la geometría del sillón y cercanía.\nImagen 2: capítulo anterior: acabado digital, pecas y moño castaño de Hermione, óvalo afilado, ojos almendrados y bob negro de Pansy. Solo estilo e identidades, no escena navideña.\nImagen 3: perfil de Pansy en los últimos paneles y Hermione arriba izquierda; cara canónica y texturas, no vestuario de tren.\nImagen 4: solo distribución de viñetas y arquitectura ambiente dormitorio/baño y ubicación de cristal, ventana y lavabo, rehacer los rostros según primeras referencias, no repetir sus ojos redondos ni joyas extra\n\nESCENA. PDF671–672. Dos mujeres adultas en el mismo sillón exterior de volutas de hierro oscuro, cojines crema, terraza alta de Amalfi y luz del fin de la tarde. Contorno de costa, mar azul, velas pequeñas, nubes de melocotón muy suaves sin cambiar hora, maceta de romero en terracota a la derecha, visillo crema y UNA balaustrada clásica blanca. Hermione sentada a la izquierda, pecas definidas, ojos castaños, moño alto de rizos castaños con mechones que se secaron de forma irregular, gafas bajas negras rectangulares, bañador oliva opaco, pareo crema cubriendo las rodillas, collar único de zafiro y anillo único de halo claro en anular izquierdo. Pansy a la derecha, rostro muy reconocible con mandíbula angular estrecha, ojos almendrados verdes, bob negro liso a la barbilla y pasador dorado a su izquierda, gafas rectangulares negras bajas, camisa de lino negra con pequeñas marcas de sal cerca del cuello y arena en el borde inferior, shorts crema. Mano derecha desnuda, mano izquierda con cadena fina H R P, todos sus dedos lisos y orejas libres de adornos. Acabado del capítulo 12. Al entrar, se ve el dormitorio privado conectado inmediatamente a la terraza de 116. Cama clara a un costado y lámpara natural, doble puerta de madera y vidrio con visillo y cerradura de latón. A continuación, cuarto de baño de mármol claro con ventana amplia de madera y cortinas delgadas al mar, ducha separada solo por panel de cristal fijo, grifería de acero y repisa con botellas de aceite, champú y jabón de limón. Siguen vestidas como en la terraza, sin cambios. Es una escena cotidiana de conversación y de probar el agua con la mano.\n\nMAQUETACIÓN. Nueve viñetas. Fila 1 dos retratos, fila 2 tres (H de pie / mano al entrar / mano al cerrar pestillo), fila 3 tres retratos (Pansy / Hermione globo grande / Pansy), última fila una panorámica silenciosa que introduce baño naturalmente amplio. Seis globos y tres silencios, no rótulos extras.\n\nVIÑETA 1. Primer plano entre ambas adultas sentadas, Hermione a izquierda retira con un dedo de la mano derecha un pequeño residuo de sal del cuello de camisa negra. Globo breve de Hermione, sin mover el vestuario.\nHermione dice «Necesitamos un baño.»\n\nVIÑETA 2. Pansy levanta lentamente su mirada verde almendrada y pregunta con dos signos. H de costado, pecas y gafas bajas, bob pegado a mandíbula oscura. Un globo, Pansy habla.\nPansy dice «¿Necesitamos?»\n\nVIÑETA 3. Hermione se levanta del extremo izquierdo. Pareo crema anudado a cintura y bañador oliva opaco. Ofrece su mano anatómica IZQUIERDA con único halo en su anular, naturalmente abierta hacia Pansy. Globo breve de Hermione.\nHermione dice «No voy a repetirlo.»\n\nVIÑETA 4. Ambas caminan tomadas de sus manos interiores hacia las puertas de su dormitorio; Hermione a izquierda, brazo izquierdo nacido de hombro interior, toma con halo en anular la mano derecha desnuda de Pansy, y la muñeca izquierda de Pansy queda visible a su otro lado con pulsera. Exactamente dos personas y sus propios brazos, sin texto.\n\n\nVIÑETA 5. Vista interior. Hermione gira el seguro de latón con su MANO DERECHA desnuda, el brazo derecho unido sin cruzar puerta o cuerpo. Si la otra pareja de manos sale, permanece unida bajo ella. No confundir puerta de Daphne. Ningún globo.\n\n\nVIÑETA 6. Pansy levanta ceja, media sonrisa, globo exacto y cara de referencia. Fondo interior de dormitorio de cortinas y luz cálida, sin ropa nueva.\nPansy dice «Eso parece prometedor.»\n\nVIÑETA 7. Hermione explica con dos oraciones completas en un globo, empieza con «Blaise acaba de escalar tres pisos». Pecas, joya azul y ojos marrones claros, mismo moño. Cabeza y hombros.\nHermione dice «Blaise acaba de escalar tres pisos para que Daphne lo perdonara. No pienso subestimar hasta dónde puede llegar si ella decide echarlo nuevamente de la habitación.»\n\nVIÑETA 8. Pansy responde con la frase breve exacta, retrato mandíbula afilada angular, ojos verde almendra y pinza izquierda. Misma ropa, una ceja en calma, sin pendientes.\nPansy dice «Es una medida razonable.»\n\nVIÑETA 9. Gran plano del baño de mármol, ventana amplia y visillos crema con mar al fondo, grifería fija arriba de la ducha, cristal transparente delimitando ducha y repisa con jabón de limón. Hermione vestida prueba agua con la palma derecha hacia arriba al borde del cristal, sus pies quedan fuera del chorro. Pansy vestida de camisa negra y shorts crema, al fondo junto a entrada del BAÑO por separado, no entre las puertas exteriores. Sin diálogo, ambas ropa seca, gafas y joyas constantes.\n\n\nNo introducir otra lámpara o mueble que bloquee la puerta, cambiar de ambiente sin cambiar de rostro. La imagen del baño muestra únicamente la preparación cotidiana de comprobar temperatura con una mano, ambas vestidas. Usar el parecido del capítulo 12 y la mandíbula exacta para cada panel.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-4e1fd61e-2f73-4ebe-bf52-9d3be5166760.png"
+        },
+        {
+          "name": "c13_p118_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-4e1fd61e-2f73-4ebe-bf52-9d3be5166760.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p002-redibujo12-v6.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "prompt": "Refinar solo rostros en la página completa 118. Pansy, mujer de bob y camisa negros, debe verse igual que en la segunda imagen: afinar su mandíbula y mentón sin estrechar el cuello, disminuir volumen de mejillas e iris, ojos más almendrados verdes y cejas definidas con proporciones normales. Terminación del bob corto negro recto ligeramente asimétrico a la mandíbula, pinza dorada izquierda una sola, gafas negras rectangulares bajas como ahora. Hazlo especialmente en primeros planos 1, 2, 6 y 8 y coherente en los demás. Hermione, mujer de moño rizado castaño, conserva su diseño de la tercera imagen, pecas más visibles en mejillas y sobre el puente de la nariz, lóbulo desnudo en lugar de punto metálico, iris castaños y rizos castaños definidos. Conserva exactamente vestuario, joyas (anillo de Hermione y pulsera izquierda de Pansy), manos, postura, cerradura, nueve viñetas, seis globos exactos incluyendo tildes, dormitorio, baño y paleta. No retocar ninguna letra. La estructura y comportamiento de las personas se mantienen como en primera página.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9aebac83-f2c3-46a6-80f2-f33bf9a9fd47.png"
+        }
+      ]
+    },
+    {
+      "page": 119,
+      "original": "paginas/c13-p119.webp",
+      "image": "paginas/c13-p119-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        673
+      ],
+      "summary": "En el baño, Hermione y Pansy conversan sobre la camisa de playa. Hermione aparta la camisa negra de los hombros de Pansy y queda visible su bañador opaco. La deja en el lavabo en la página siguiente, como en el PDF.",
+      "panels": [
+        {
+          "scene": "Pansy cerca de la entrada habla de la camisa negra de lino, la prenda sobre su bañador está abotonada a medias. Solo retrato de hombros, globo entero de Pansy. Zafiro y rizos de Hermione pueden asomar frente a ella.",
+          "dialogue": [
+            "Pansy: Llevas mirando esta camisa desde que salí a la cubierta esta mañana."
+          ],
+          "sourceFragments": [
+            "Llevas mirando esta camisa desde que salí a la cubierta esta mañana."
+          ]
+        },
+        {
+          "scene": "Hermione devuelve una mirada amable y contesta con un globo. Se ve su moño, pecas definidas y bañador oliva opaco. Ventana y visillos crema de continuidad detrás.",
+          "dialogue": [
+            "Hermione: Y tú llevas aprovechando cada ráfaga de viento desde entonces."
+          ],
+          "sourceFragments": [
+            "Y tú llevas aprovechando cada ráfaga de viento desde entonces."
+          ]
+        },
+        {
+          "scene": "Pansy en retrato de hombros, en perfil ligeramente ladeado, mismo bob angular negro asimétrico, ojo almendrado menor y pinza izquierda de la referencia principal. Dice su frase completa. Sin gesto repetido.",
+          "dialogue": [
+            "Pansy: Me parecía una lástima desperdiciar el efecto."
+          ],
+          "sourceFragments": [
+            "Me parecía una lástima desperdiciar el efecto."
+          ]
+        },
+        {
+          "scene": "Viñeta muda. Hermione toca con dos dedos naturales de su mano derecha desnuda uno de los botones del lino sobre el bañador negro, mueve el botón suavemente como en el texto. Ambas de pie y vestidas, gesto mínimo, énfasis en rostros y lino y no en cuerpos. Nada impreso."
+        },
+        {
+          "scene": "Hermione sostiene su mirada y responde con palabra exacta y tilde. Primer plano de ojos marrones, pecas, moño y zafiro oval, no pendientes.",
+          "dialogue": [
+            "Hermione: Funcionó."
+          ],
+          "sourceFragments": [
+            "Funcionó."
+          ]
+        },
+        {
+          "scene": "Pansy en contrapicado leve pero natural, barbilla estrecha, boca y nariz exactas, gafas bajas, responde con una sola frase íntegra. Sigue con camisa hasta el último panel.",
+          "dialogue": [
+            "Pansy: Eso ha sonado peligrosamente parecido a un cumplido."
+          ],
+          "sourceFragments": [
+            "Eso ha sonado peligrosamente parecido a un cumplido"
+          ]
+        },
+        {
+          "scene": "Hermione replica suave, su único globo entero y sin otra prenda, ambiente mármol claro y brisa de visillo.",
+          "dialogue": [
+            "Hermione: No te acostumbres."
+          ],
+          "sourceFragments": [
+            "No te acostumbres."
+          ]
+        },
+        {
+          "scene": "Pansy, pequeña sonrisa ladeada, ojos verdes naturales y bob y pasador constantes, cierra el intercambio con su frase.",
+          "dialogue": [
+            "Pansy: Demasiado tarde."
+          ],
+          "sourceFragments": [
+            "Demasiado tarde."
+          ]
+        },
+        {
+          "scene": "Plano detalle silencioso de la camisa negra por encima de los antebrazos de Pansy junto al lavabo. Hermione aparta el lino de los hombros, Pansy lleva puesto su bañador negro opaco completo. Al costado grifo de acero y jabón, no poner la camisa en el lavabo todavía: va en la 120. Sin diálogo ni enfoque corporal."
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 119\n\nEn el baño, Hermione y Pansy comentan la camisa de playa y las miradas de la mañana. La camisa queda sobre el lavabo mientras continúan hablando.\nPansy: Llevas mirando esta camisa desde que salí a la cubierta esta mañana.\nHermione: Y tú llevas aprovechando cada ráfaga de viento desde entonces.\nPansy: Me parecía una lástima desperdiciar el efecto.\nHermione: Funcionó.\nPansy: Eso ha sonado peligrosamente parecido a un cumplido.\nHermione: No te acostumbres.\nPansy: Demasiado tarde.",
+      "review": "PDF673 cotejado. Siete globos íntegros y dos silencios. Pansy conserva ojos verdes almendrados, mandíbula angular y bob de 13-02 v6. Hermione conserva sus pecas, zafiro y pelo rizado. La camisa apartada de los hombros sigue sobre los brazos al final, y queda sobre el lavabo en 120 conforme al PDF. Rostros y acabado comparados con 12-85.",
+      "reviewDate": "2026-11-28",
+      "sha256": "2955781d275a2d8dbfd186c7dd0917e7dff6da52ea71226c385191e64a5fbe31",
+      "masterSha256": "7bb1c689e6c0325d0bba55976f7b970bd264f8f3d965072af2e8de21325b97cf",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p119-redibujo12-v2.png",
+      "selectedAttempt": "c13_p119_redibujo12_v2.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p119_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-4e1fd61e-2f73-4ebe-bf52-9d3be5166760.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p002-redibujo12-v6.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p117-redibujo12-v1.png"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 119». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: continuidad de ropa, gafas, peinados y escenario (solo arquitectura de última viñeta). No copiar el redondeo de rostro de las viñetas iniciales.\nImagen 2: referencia principal para rostro de Pansy, mandíbula estrecha angular natural, ojo verde almendrado, bob negro asimétrico a la mandíbula, pasador en la izquierda; no cambiar al atuendo de esa referencia.\nImagen 3: rostros y acabado del capítulo 12, pecas y volumen de rizos castaños de Hermione y bob de Pansy, usar para expresión y estilo sin trasladar ropa ni escena.\nImagen 4: mismos personajes, indumentaria y gafas rectangulares bajas un momento antes. Luz cálida continúa por ventana.\n\nESCENA. PDF673–674, escena cotidiana de diálogo entre dos mujeres adultas, vestidas, nunca mostrar recuerdos, solo tiempo presente. Baño de mármol marfil claro de la villa de Amalfi conectado al dormitorio, ventana de varios paños de madera clara con cortina fina crema de cara al mar, sol de fin de tarde, ducha corriente separada por un panel transparente fijo a la izquierda, repisa de aceites, jabón de limón y champús. Lavabo rectangular de piedra marfil con grifería curvada de acero, a la derecha, un vasito con lavanda y un limón junto al jabón. Mantener disposición de 118. Hermione piel con pecas visibles y cabello castaño en moño alto rizado con rizos sueltos, ojos marrones, gafas rectangulares negras bajas, orejas desnudas, único zafiro azul y único anillo de halo claro en anular izquierdo, bañador verde oliva opaco de una pieza y pareo crema anudado a cintura. Pansy cara angular estilizada y mentón claro de 13-02 v6, pupilas e iris verdes almendrados sin agrandar, nariz y cejas de referencia. Pelo NEGRO liso asimétrico que termina a la mandíbula, una pinza dorada anatómica izquierda, gafas bajas negras, orejas sin adornos, una sola cadena fina H R P en muñeca izquierda y todos sus dedos lisos. Lleva un bañador NEGRO OPACO de una pieza debajo de la camisa negra de lino y shorts crema de continuidad. No representar desnudez ni insinuar poses provocativas. Son retratos narrativos habituales, cambio de ropa exterior sobre prenda de baño permitido y natural.\n\nMAQUETACIÓN. Nueve viñetas en tres filas de tres, como la página original. Siete globos exactos. Paneles 4 y 9 silenciosos. Rostros y busto alto con pequeñas acciones de manos en lino. Evitar encontrar manos o prendas fuera de la escena.\n\nVIÑETA 1. Pansy cerca de la entrada habla de la camisa negra de lino, la prenda sobre su bañador está abotonada a medias. Solo retrato de hombros, globo entero de Pansy. Zafiro y rizos de Hermione pueden asomar frente a ella.\nPansy dice «Llevas mirando esta camisa desde que salí a la cubierta esta mañana.»\n\nVIÑETA 2. Hermione devuelve una mirada amable y contesta con un globo. Se ve su moño, pecas definidas y bañador oliva opaco. Ventana y visillos crema de continuidad detrás.\nHermione dice «Y tú llevas aprovechando cada ráfaga de viento desde entonces.»\n\nVIÑETA 3. Pansy en retrato de hombros, en perfil ligeramente ladeado, mismo bob angular negro asimétrico, ojo almendrado menor y pinza izquierda de la referencia principal. Dice su frase completa. Sin gesto repetido.\nPansy dice «Me parecía una lástima desperdiciar el efecto.»\n\nVIÑETA 4. Viñeta muda. Hermione toca con dos dedos naturales de su mano derecha desnuda uno de los botones del lino sobre el bañador negro, mueve el botón suavemente como en el texto. Ambas de pie y vestidas, gesto mínimo, énfasis en rostros y lino y no en cuerpos. Nada impreso.\n\n\nVIÑETA 5. Hermione sostiene su mirada y responde con palabra exacta y tilde. Primer plano de ojos marrones, pecas, moño y zafiro oval, no pendientes.\nHermione dice «Funcionó.»\n\nVIÑETA 6. Pansy en contrapicado leve pero natural, barbilla estrecha, boca y nariz exactas, gafas bajas, responde con una sola frase íntegra. Sigue con camisa hasta el último panel.\nPansy dice «Eso ha sonado peligrosamente parecido a un cumplido.»\n\nVIÑETA 7. Hermione replica suave, su único globo entero y sin otra prenda, ambiente mármol claro y brisa de visillo.\nHermione dice «No te acostumbres.»\n\nVIÑETA 8. Pansy, pequeña sonrisa ladeada, ojos verdes naturales y bob y pasador constantes, cierra el intercambio con su frase.\nPansy dice «Demasiado tarde.»\n\nVIÑETA 9. Plano detalle silencioso de la camisa negra por encima de los antebrazos de Pansy junto al lavabo. Hermione aparta el lino de los hombros, Pansy lleva puesto su bañador negro opaco completo. Al costado grifo de acero y jabón, no poner la camisa en el lavabo todavía: va en la 120. Sin diálogo ni enfoque corporal.\n\n\nLos ojos de Pansy son almendrados y la barbilla natural sin redondear como en 13-02 v6. Evitar mover el lavabo o inventar prendas, conservar las gafas bajas de ambas. Iluminación suave y difusa de capítulo 12 con el atardecer de Amalfi.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-ab185005-ee54-4c02-866c-341e4a5c4001.png"
+        },
+        {
+          "name": "c13_p119_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-ab185005-ee54-4c02-866c-341e4a5c4001.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9aebac83-f2c3-46a6-80f2-f33bf9a9fd47.png"
+          ],
+          "prompt": "Editar la página completa 119 conservando exactamente los globos castellanos, sus letras y cantidad y todas las viñetas. Retira solo los puntos circulares de metal/joya de los lóbulos visibles de Hermione, la mujer de pecas y moño alto. Su oreja debe verse natural, sin punto de arete, igual que en la segunda referencia. No borrar patilla o montura de gafas, no retocar su nariz, edad, lóbulo, reflejos naturales de piel ni pelo. Conserva colgante de zafiro y halo único en mano izquierda, si entra en cuadro. Mantener todo lo demás en exacto estado, incluida cara angular, iris verde, pinza y cabello de Pansy, sus manos y continuidad de la camisa negra, lavabo y ducha. No cambiar ninguna letra, tilde, signo de puntuación ni ningún otro detalle.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-05721c30-e35f-4a67-8731-758c14945429.png"
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "original": "paginas/c13-p120.webp",
+      "image": "paginas/c13-p120-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        673,
+        674
+      ],
+      "summary": "Hermione aclara que no quiere borrar el pasado de Pansy: le dolió tener que enfrentarse sola a Allegra. Pansy escucha y acepta que no tendrá que competir por ella.",
+      "panels": [
+        {
+          "scene": "Pansy con bañador negro opaco de una pieza, camisa negra ahora apartada de hombros y reunida a sus muñecas fuera de cuadro. Hermione con ropa oliva y crema toca solo su hombro alto con la DERECHA desnuda, manos naturales y collar azul. Plano alto. Pansy habla en globo exacto, escribe «sostuvó» con tilde tal como está en el PDF, no lo autocorrijas. No dibujar pasado.",
+          "dialogue": [
+            "Pansy: Allegra me sostuvó de ahí."
+          ],
+          "sourceFragments": [
+            "Allegra me sostuvó de ahí."
+          ]
+        },
+        {
+          "scene": "Hermione responde con una frase exacta de calma. Primer plano de ojos marrones, pecas, gafas bajas, zafiro y propio moño castaño; nada de pendiente.",
+          "dialogue": [
+            "Hermione: Lo sé."
+          ],
+          "sourceFragments": [
+            "Lo sé."
+          ]
+        },
+        {
+          "scene": "Panel silencioso. Hermione acaba de dejar la camisa negra de lino sobre el borde del lavabo rectangular marfil. Vista lateral de hombros o manos y grifo, los dos rostros pueden salir de tres cuartos. Pansy sigue con bañador negro de una pieza opaco y sus gafas, derecha lisa y cadena H R P izquierda. No texto."
+        },
+        {
+          "scene": "Pansy espera y formula una pregunta completa, ojos almendrados verdes, bob negro a mandíbula, pinza propia en izquierda, rostro anguloso. Su cabeza no se agranda ni cambia forma. No muestra el recuerdo.",
+          "dialogue": [
+            "Pansy: ¿Eso es lo que intentas borrar?"
+          ],
+          "sourceFragments": [
+            "Eso es lo que intentas borrar"
+          ]
+        },
+        {
+          "scene": "Hermione mira a Pansy y habla con claridad. Un globo muy amplio íntegro, tres frases exactas, cola a Hermione de pecas y moño a izquierda, Pansy escucha a derecha. Texto contiene relato verbal pero la imagen siempre muestra únicamente el diálogo actual entre mujeres adultas vestidas.",
+          "dialogue": [
+            "Hermione: No necesito borrar nada de lo que ocurrió antes de mí. Tampoco me molesta que la hayas besado o que hayas estado desnuda en el mismo mar que ella. Lo que me molestó fue tenerla enfrente, escucharla hablarte de esa manera y descubrir que tú no eras capaz de decir una sola cosa útil."
+          ],
+          "sourceFragments": [
+            "No necesito borrar nada de lo que ocurrió antes de mí. Tampoco me molesta que la hayas besado o que hayas estado desnuda en el mismo mar que ella. Lo que me molestó fue tenerla enfrente, escucharla hablarte de esa manera y descubrir que tú no eras capaz de decir una sola cosa útil."
+          ]
+        },
+        {
+          "scene": "Pansy reconoce el punto con un globo corto, barbilla angulosa, expresión atenta sin cambiar el peinado. Mismo baño.",
+          "dialogue": [
+            "Pansy: Tienes razón."
+          ],
+          "sourceFragments": [
+            "Tienes razón."
+          ]
+        },
+        {
+          "scene": "Hermione responde con firmeza en un globo claro. Castaño de sus ojos y mechones, pecas naturales, mismo zafiro y bañador oliva.",
+          "dialogue": [
+            "Hermione: No voy a competir por ti, Pansy."
+          ],
+          "sourceFragments": [
+            "No voy a competir por ti, Pansy."
+          ]
+        },
+        {
+          "scene": "Pansy responde con el último globo completo, forma de nariz, barbilla y mirada del 13-02 v6, aunque luz de ventana difusa. Mantiene gafas y pinza, y el bañador negro actual. No anticipar acciones ni palabras siguientes.",
+          "dialogue": [
+            "Pansy: Nunca tendrás que hacerlo."
+          ],
+          "sourceFragments": [
+            "Nunca tendrás que hacerlo."
+          ]
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 120\n\nHermione aclara que no quiere borrar el pasado de Pansy: le dolió tener que enfrentarse sola a Allegra. Pansy escucha y acepta que no tendrá que competir por ella.\nPansy: Allegra me sostuvó de ahí.\nHermione: Lo sé.\nPansy: ¿Eso es lo que intentas borrar?\nHermione: No necesito borrar nada de lo que ocurrió antes de mí. Tampoco me molesta que la hayas besado o que hayas estado desnuda en el mismo mar que ella. Lo que me molestó fue tenerla enfrente, escucharla hablarte de esa manera y descubrir que tú no eras capaz de decir una sola cosa útil.\nPansy: Tienes razón.\nHermione: No voy a competir por ti, Pansy.\nPansy: Nunca tendrás que hacerlo.",
+      "review": "PDF673–674 cotejado. Siete globos íntegros, incluida la grafía de «sostuvó» de la fuente y del lector. La camisa pasa ahora al lavabo. Primeros planos con mandíbula estrecha, ojos almendrados y bob de Pansy de 13-02 v6, y pecas, ojos castaños, moño y zafiro de Hermione del capítulo 12. Se conservaron el baño, ambos bañadores opacos y la secuencia.",
+      "reviewDate": "2026-11-28",
+      "sha256": "9218d70cc6fe90b56d1438016e21c94bbbd21e8dfe898730a0ba635de41a26c0",
+      "masterSha256": "730e14262aebf255bb06ad040017b74bd308a0dbeebfb1012784e966edbeee02",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p120-redibujo12-v2.png",
+      "selectedAttempt": "c13_p120_redibujo12_v2.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p120_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-4e1fd61e-2f73-4ebe-bf52-9d3be5166760.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p002-redibujo12-v6.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p117-redibujo12-v1.png"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 120». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: continuidad de ropa, gafas, peinados y escenario (solo arquitectura de última viñeta). No copiar el redondeo de rostro de las viñetas iniciales.\nImagen 2: referencia principal para rostro de Pansy, mandíbula estrecha angular natural, ojo verde almendrado, bob negro asimétrico a la mandíbula, pasador en la izquierda; no cambiar al atuendo de esa referencia.\nImagen 3: rostros y acabado del capítulo 12, pecas y volumen de rizos castaños de Hermione y bob de Pansy, usar para expresión y estilo sin trasladar ropa ni escena.\nImagen 4: mismos personajes, indumentaria y gafas rectangulares bajas un momento antes. Luz cálida continúa por ventana.\n\nESCENA. PDF673–674, escena cotidiana de diálogo entre dos mujeres adultas, vestidas, nunca mostrar recuerdos, solo tiempo presente. Baño de mármol marfil claro de la villa de Amalfi conectado al dormitorio, ventana de varios paños de madera clara con cortina fina crema de cara al mar, sol de fin de tarde, ducha corriente separada por un panel transparente fijo a la izquierda, repisa de aceites, jabón de limón y champús. Lavabo rectangular de piedra marfil con grifería curvada de acero, a la derecha, un vasito con lavanda y un limón junto al jabón. Mantener disposición de 118. Hermione piel con pecas visibles y cabello castaño en moño alto rizado con rizos sueltos, ojos marrones, gafas rectangulares negras bajas, orejas desnudas, único zafiro azul y único anillo de halo claro en anular izquierdo, bañador verde oliva opaco de una pieza y pareo crema anudado a cintura. Pansy cara angular estilizada y mentón claro de 13-02 v6, pupilas e iris verdes almendrados sin agrandar, nariz y cejas de referencia. Pelo NEGRO liso asimétrico que termina a la mandíbula, una pinza dorada anatómica izquierda, gafas bajas negras, orejas sin adornos, una sola cadena fina H R P en muñeca izquierda y todos sus dedos lisos. Lleva un bañador NEGRO OPACO de una pieza debajo de la camisa negra de lino y shorts crema de continuidad. No representar desnudez ni insinuar poses provocativas. Son retratos narrativos habituales, cambio de ropa exterior sobre prenda de baño permitido y natural.\n\nMAQUETACIÓN. Ocho viñetas. Fila 1 tres (44% / 24% / 32%). Fila 2 dos (30% / 70% para el discurso largo). Fila 3 tres. Siete globos completos, tercero solo silencio. Dejar el texto completo con buen margen y convivir con los rostros.\n\nVIÑETA 1. Pansy con bañador negro opaco de una pieza, camisa negra ahora apartada de hombros y reunida a sus muñecas fuera de cuadro. Hermione con ropa oliva y crema toca solo su hombro alto con la DERECHA desnuda, manos naturales y collar azul. Plano alto. Pansy habla en globo exacto, escribe «sostuvó» con tilde tal como está en el PDF, no lo autocorrijas. No dibujar pasado.\nPansy dice «Allegra me sostuvó de ahí.»\n\nVIÑETA 2. Hermione responde con una frase exacta de calma. Primer plano de ojos marrones, pecas, gafas bajas, zafiro y propio moño castaño; nada de pendiente.\nHermione dice «Lo sé.»\n\nVIÑETA 3. Panel silencioso. Hermione acaba de dejar la camisa negra de lino sobre el borde del lavabo rectangular marfil. Vista lateral de hombros o manos y grifo, los dos rostros pueden salir de tres cuartos. Pansy sigue con bañador negro de una pieza opaco y sus gafas, derecha lisa y cadena H R P izquierda. No texto.\n\n\nVIÑETA 4. Pansy espera y formula una pregunta completa, ojos almendrados verdes, bob negro a mandíbula, pinza propia en izquierda, rostro anguloso. Su cabeza no se agranda ni cambia forma. No muestra el recuerdo.\nPansy dice «¿Eso es lo que intentas borrar?»\n\nVIÑETA 5. Hermione mira a Pansy y habla con claridad. Un globo muy amplio íntegro, tres frases exactas, cola a Hermione de pecas y moño a izquierda, Pansy escucha a derecha. Texto contiene relato verbal pero la imagen siempre muestra únicamente el diálogo actual entre mujeres adultas vestidas.\nHermione dice «No necesito borrar nada de lo que ocurrió antes de mí. Tampoco me molesta que la hayas besado o que hayas estado desnuda en el mismo mar que ella. Lo que me molestó fue tenerla enfrente, escucharla hablarte de esa manera y descubrir que tú no eras capaz de decir una sola cosa útil.»\n\nVIÑETA 6. Pansy reconoce el punto con un globo corto, barbilla angulosa, expresión atenta sin cambiar el peinado. Mismo baño.\nPansy dice «Tienes razón.»\n\nVIÑETA 7. Hermione responde con firmeza en un globo claro. Castaño de sus ojos y mechones, pecas naturales, mismo zafiro y bañador oliva.\nHermione dice «No voy a competir por ti, Pansy.»\n\nVIÑETA 8. Pansy responde con el último globo completo, forma de nariz, barbilla y mirada del 13-02 v6, aunque luz de ventana difusa. Mantiene gafas y pinza, y el bañador negro actual. No anticipar acciones ni palabras siguientes.\nPansy dice «Nunca tendrás que hacerlo.»\n\nNada fuera de los diálogos y encabezado. Los rostros, sus alturas naturales y las prendas opacas se mantienen al girar. Conservar la frase literal con tilde solicitada y todos los demás signos. Exactitud del estilo del 12, evitar iris exagerados, cara redonda y cambio de escenario.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-455afe2b-0bae-427a-a47b-8e46dea18489.png"
+        },
+        {
+          "name": "c13_p120_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-455afe2b-0bae-427a-a47b-8e46dea18489.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9aebac83-f2c3-46a6-80f2-f33bf9a9fd47.png"
+          ],
+          "prompt": "Editar la página completa 120 conservando exactamente los globos castellanos, sus letras y cantidad y todas las viñetas. Retira solo los puntos circulares de metal/joya de los lóbulos visibles de Hermione, la mujer de pecas y moño alto. Su oreja debe verse natural, sin punto de arete, igual que en la segunda referencia. No borrar patilla o montura de gafas, no retocar su nariz, edad, lóbulo, reflejos naturales de piel ni pelo. Conserva colgante de zafiro y halo único en mano izquierda, si entra en cuadro. Mantener todo lo demás en exacto estado, incluida cara angular, iris verde, pinza y cabello de Pansy, sus manos y continuidad de la camisa negra, lavabo y ducha. No cambiar ninguna letra, tilde, signo de puntuación ni ningún otro detalle.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-54200073-a8a7-4d14-947e-8a96a88219e9.png"
+        }
+      ]
+    }
+  ]
+}
