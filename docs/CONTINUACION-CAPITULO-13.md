@@ -333,3 +333,14 @@ La extensión prevista es de unas **180 ilustraciones**, una estimación provisi
 | 120 | 673–674 | Hermione aclara que no quiere borrar el pasado de Pansy: le dolió tener que enfrentarse sola a Allegra. Pansy escucha y acepta que no tendrá que competir por ella. |
 
 [Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-117-120.json).
+
+## Páginas 121–124
+
+| Página | Fuente PDF | Escena |
+| --- | --- | --- |
+| 121 | 674 | Pansy afirma que ya había elegido a Hermione antes de ver a Allegra y promete mirarla de frente la próxima vez. Hermione toma su mano y acepta su promesa. |
+| 122 | 675–676 | Hermione recuerda que el beso de la cala era para Pansy. El intercambio da paso a nuevas bromas entre ellas. |
+| 123 | 677 | Hermione ayuda a retirar la sal del cabello de Pansy. Entre el jabón de limón y el ruido del agua, le recuerda que puede seguir cuidándola aunque esté molesta. |
+| 124 | 684 | Pansy pregunta si todavía está en problemas. Hermione aclara lo que espera de ella cuando vuelva a aparecer alguien de su pasado, y ambas se confirman su amor. |
+
+[Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-121-124.json).
