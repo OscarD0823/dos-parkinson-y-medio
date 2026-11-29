@@ -344,3 +344,14 @@ La extensión prevista es de unas **180 ilustraciones**, una estimación provisi
 | 124 | 684 | Pansy pregunta si todavía está en problemas. Hermione aclara lo que espera de ella cuando vuelva a aparecer alguien de su pasado, y ambas se confirman su amor. |
 
 [Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-121-124.json).
+
+## Páginas 125–128
+
+| Página | Fuente PDF | Escena |
+| --- | --- | --- |
+| 125 | 684–685 | Eirena llega al dormitorio con Robin y llama a sus madres. Pansy y Hermione responden desde dentro y bromean cuando los pasos se alejan. |
+| 126 | 685 | Hermione elige ropa limpia y le pasa a Pansy una camisa marfil y pantalones oscuros para bajar a buscar a Robin. |
+| 127 | 685–686 | En una sala privada, Robin esconde la cara con Eirena cuando Pansy intenta recuperarlo. Hermione y Eirena observan sus primeras disculpas. |
+| 128 | 686 | Pansy ensaya una disculpa con peces de luz. Robin se ríe desde el regazo de Eirena y trata de alcanzar una pequeña esfera verde. |
+
+[Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-125-128.json).

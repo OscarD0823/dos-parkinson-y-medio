@@ -1,0 +1,399 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "sourcePdf": "E:\\2_Parkison_y_Medio\\cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "illustratedBlock": [
+    125,
+    128
+  ],
+  "chapterComplete": false,
+  "pages": [
+    {
+      "page": 125,
+      "image": "paginas/c13-p125-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        684,
+        685
+      ],
+      "summary": "Eirena llega al dormitorio con Robin y llama a sus madres. Pansy y Hermione responden desde dentro y bromean cuando los pasos se alejan.",
+      "panels": [
+        {
+          "scene": "Mismo pasillo marfil de 124 y misma puerta de madera miel cerrada. Eirena aparece ante la puerta con Robin despierto en el brazo izquierdo, su palma izquierda y antebrazo sostienen pelvis y espalda del bebé. Su mano derecha da tres golpecitos suaves sin letras de efecto."
+        },
+        {
+          "scene": "Eirena habla con calma junto a la puerta. Vestido terracota, ojos verdes, recogido negro y pendientes azules anteriores. Sostiene al bebé en brazo izquierdo. Globo apunta solo a ella.",
+          "dialogue": [
+            "Eirena: Pansy, Hermione. Robin está buscando a sus madres."
+          ],
+          "sourceFragments": [
+            "Pansy, Hermione",
+            "Robin está buscando a sus madres."
+          ]
+        },
+        {
+          "scene": "Primer plano de Robin de rizos castaños y ojos verdes en brazos de Eirena, piel humana pecosa suave, mano del tamaño de un infante. Rise y llama a sus madres. Un globo de bebé.",
+          "dialogue": [
+            "Robin: ¡Ma-ma!"
+          ],
+          "sourceFragments": [
+            "¡Ma-ma!"
+          ]
+        },
+        {
+          "scene": "Puerta de madera cerrada vista del exterior. Respuesta de Pansy desde adentro. Un globo, ninguna figura.",
+          "dialogue": [
+            "Pansy: Ya vamos."
+          ],
+          "sourceFragments": [
+            "Ya vamos"
+          ]
+        },
+        {
+          "scene": "Eirena da su respuesta tranquila comenzando a alejarse por el pasillo hacia la escalera al fondo. Sigue sosteniendo al único Robin, con ambas manos de apoyo al caminar.",
+          "dialogue": [
+            "Eirena: Tómense el tiempo necesario para estar presentables."
+          ],
+          "sourceFragments": [
+            "Tómense el tiempo necesario para estar presentables"
+          ]
+        },
+        {
+          "scene": "Más lejos en el pasillo vuelve a oírse al bebé, sobre el hombro de Eirena, al final de la escalera. Globo pequeño volteado hacia el niño, piel natural y ojo verde. No añadir personaje.",
+          "dialogue": [
+            "Robin: ¡Ma-ma!"
+          ],
+          "sourceFragments": [
+            "volvió a gritar ma-ma"
+          ]
+        },
+        {
+          "scene": "Desde fuera del dormitorio, encuadre estrecho al marco de la puerta cerrada. Voces dentro. Dos globos en orden de arriba abajo, Pansy primero y Hermione luego.",
+          "dialogue": [
+            "Pansy: Empiezo a creer que lo hace a propósito.",
+            "Hermione: La mayor parte de las veces ni nos deja empezar."
+          ],
+          "sourceFragments": [
+            "Empiezo a creer que lo hace a propósito",
+            "La mayor parte de las veces ni nos deja empezar."
+          ]
+        },
+        {
+          "scene": "Plano tranquilo del tirador cerrado; un pequeño globo de Pansy desde dentro. Mismo pasillo y luz. Ningún interior visible.",
+          "dialogue": [
+            "Pansy: Punto para ti."
+          ],
+          "sourceFragments": [
+            "Punto para ti."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 125\n\nEirena llega al dormitorio con Robin y llama a sus madres. Pansy y Hermione responden desde dentro y bromean cuando los pasos se alejan.\nEirena: Pansy, Hermione. Robin está buscando a sus madres.\nRobin: ¡Ma-ma!\nPansy: Ya vamos.\nEirena: Tómense el tiempo necesario para estar presentables.\nRobin: ¡Ma-ma!\nPansy: Empiezo a creer que lo hace a propósito.\nHermione: La mayor parte de las veces ni nos deja empezar.\nPansy: Punto para ti.",
+      "actualPanelCount": 8,
+      "review": "PDF684–685 cotejado. Eirena llama desde el mismo pasillo y sostiene a Robin, que conserva pelo castaño, iris verde y manos humanas. La llamada se repite según la narración. Pansy y Hermione hablan desde dentro. Se conservaron los ocho globos, tildes, puerta y luz, comparación con 12-85 y 13-93 v2.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p125-redibujo12-v1.png",
+      "sha256": "5a5cc457a177faefb71757c4b1b26448c69c94316394501f7c0447575c72c1e5",
+      "masterSha256": "6de16b4cd5a4131f64a797b1cb90d1073d3cd442894786197c52b38a528e5c5b",
+      "ocrMissingCandidates": [
+        "pansy",
+        "hermione",
+        "robin",
+        "buscando",
+        "madres"
+      ],
+      "attempts": [
+        {
+          "selected": true,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 125». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: misma puerta sólida, pasillo y lámpara, escalera al fondo y luz, conservar respecto a la geometría\nImagen 2: Eirena adulta claramente madura con verde de ojos, recogido negro, vestido terracota/pendientes azules y bebé Robin en las viñetas de centro y última fila. Mantén solo identidades, tamaño naturalmente humano y prendas, deja la terraza fuera.\nImagen 3: facciones de Robin bebé, piel natural, rizos castaños y ojos verdes, distingue cuerpo de uno humano y mantas, acabado del capítulo 12\n\nESCENA. PDF684–685. Pasillo interior de la misma villa al anochecer, piso de mármol marfil, puerta sólida única cerrada de madera miel y latón, lámpara cálida, escalera de piedra al fondo y ventana pequeña nocturna azul. Solo Eirena, abuela adulta de unos cincuenta, piel clara con madurez alrededor de ojos verdes y rostro único, recogido negro con ondas y mechones, pendientes de piedra azul y vestido terracota del 93, un brazalete fino dorado. Robin es bebé humano, tamaño real pequeño en brazos, piel natural, carita con mejillas suaves, ojos verde vivos, rizos castaños, gorrito de capitán azul marino con pequeño ancla dorada y manta crema suelta. Tiene dedos y muñecas de piel visible, distinguibles del tejido. Eirena sostiene siempre la espalda, cabeza según la pose y base del cuerpo. No se ven Hermione ni Pansy, responden desde fuera de cuadro detrás de la puerta cerrada. Nadie más.\n\nMAQUETACIÓN. Exactamente ocho viñetas, cuatro filas de dos. Primera no se imprime ningún ruido. Una frase en 2, 3, 4, 5, 6 y 8, dos globos separados en 7 en orden de arriba abajo. Disposición amplia y texto negro serif legible.\n\nVIÑETA 1. Mismo pasillo marfil de 124 y misma puerta de madera miel cerrada. Eirena aparece ante la puerta con Robin despierto en el brazo izquierdo, su palma izquierda y antebrazo sostienen pelvis y espalda del bebé. Su mano derecha da tres golpecitos suaves sin letras de efecto.\n\n\nVIÑETA 2. Eirena habla con calma junto a la puerta. Vestido terracota, ojos verdes, recogido negro y pendientes azules anteriores. Sostiene al bebé en brazo izquierdo. Globo apunta solo a ella.\nEirena dice «Pansy, Hermione. Robin está buscando a sus madres.»\n\nVIÑETA 3. Primer plano de Robin de rizos castaños y ojos verdes en brazos de Eirena, piel humana pecosa suave, mano del tamaño de un infante. Rise y llama a sus madres. Un globo de bebé.\nRobin dice «¡Ma-ma!»\n\nVIÑETA 4. Puerta de madera cerrada vista del exterior. Respuesta de Pansy desde adentro. Un globo, ninguna figura.\nPansy dice «Ya vamos.»\n\nVIÑETA 5. Eirena da su respuesta tranquila comenzando a alejarse por el pasillo hacia la escalera al fondo. Sigue sosteniendo al único Robin, con ambas manos de apoyo al caminar.\nEirena dice «Tómense el tiempo necesario para estar presentables.»\n\nVIÑETA 6. Más lejos en el pasillo vuelve a oírse al bebé, sobre el hombro de Eirena, al final de la escalera. Globo pequeño volteado hacia el niño, piel natural y ojo verde. No añadir personaje.\nRobin dice «¡Ma-ma!»\n\nVIÑETA 7. Desde fuera del dormitorio, encuadre estrecho al marco de la puerta cerrada. Voces dentro. Dos globos en orden de arriba abajo, Pansy primero y Hermione luego.\nPansy dice «Empiezo a creer que lo hace a propósito.»\nHermione dice «La mayor parte de las veces ni nos deja empezar.»\n\nVIÑETA 8. Plano tranquilo del tirador cerrado; un pequeño globo de Pansy desde dentro. Mismo pasillo y luz. Ningún interior visible.\nPansy dice «Punto para ti.»\n\nAl bebé solo se le ve en brazos de su abuela. Mantener el mismo tamaño y vestido en todos los planos. La puerta no se abre. Las voces detrás del marco salen hacia fuera de cuadro, no se inventan pensamientos ni efectos impresos.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p124-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p093-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-e40ab26b-ec5b-4849-835f-1eca7742cb8d.png"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "image": "paginas/c13-p126-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        685
+      ],
+      "summary": "Hermione elige ropa limpia y le pasa a Pansy una camisa marfil y pantalones oscuros para bajar a buscar a Robin.",
+      "panels": [
+        {
+          "scene": "Plano detalle de armario de madera clara con colgadores, lino limpio y un sillón de respaldo crema. Una mano desnuda entra y elige prendas sin mostrar a nadie cambiándose."
+        },
+        {
+          "scene": "Bodegón de conjunto limpio de Hermione sobre el sillón: blusa de lino verde salvia poco saturado y pantalón de lino crema. Unas prendas quedan alineadas en el armario."
+        },
+        {
+          "scene": "Plano breve de manos de Hermione sacando del lado de Pansy camisa de lino marfil con cuello y pantalones cortos de lino oscuros. Su único aro claro solo en anular izquierdo si entra en cuadro. Elementos de latón y madera, sin texto."
+        },
+        {
+          "scene": "Plano de la camisa marfil y los shorts oscuros que pasan a las manos de Pansy. Una mano por brazo, pulsera fina en izquierda de Pansy. El globo pertenece a Hermione fuera de plano.",
+          "dialogue": [
+            "Hermione: Deja de mirar y vístete. Nuestro hijo nos está esperando."
+          ],
+          "sourceFragments": [
+            "Deja de mirar y vístete. Nuestro hijo nos está esperando."
+          ]
+        },
+        {
+          "scene": "Plano detalle del lino al extenderse en una superficie protegida del sillón. Hermione habla fuera de cuadro, una frase exacta. No mostrar cambio de ropa.",
+          "dialogue": [
+            "Hermione: Esa camisa te queda demasiado bien para dejarla guardada."
+          ],
+          "sourceFragments": [
+            "Esa camisa te queda demasiado bien para dejarla guardada"
+          ]
+        },
+        {
+          "scene": "Corte posterior a vestirse. Pansy de pie con camisa marfil limpia puesta, pantalones cortos de lino charcoal oscuro, una o dos solapas superiores abiertas sobre su propio cuerpo cubierto. Mira a Hermione y sonríe con humor. Globo de Pansy. Pelo negro corto todavía algo húmedo y pasador izquierda, ojos verdes; gafas retiradas en el interior.",
+          "dialogue": [
+            "Pansy: No prometo dejar de mirar, Granger."
+          ],
+          "sourceFragments": [
+            "No prometo dejar de mirar, Granger."
+          ]
+        },
+        {
+          "scene": "Hermione responde vestida de blusa salvia y pantalón crema, pelo castaño en moño húmedo de rizos, pecas y ojos marrones sin gafas de sol. Único zafiro y su anillo de halo izquierdo. Globo corto.",
+          "dialogue": [
+            "Hermione: Eso ya lo sé."
+          ],
+          "sourceFragments": [
+            "Eso ya lo sé."
+          ]
+        },
+        {
+          "scene": "Sección final del dormitorio, ambas completamente vestidas se preparan para salir hacia el pasillo a buscar a Robin. Pansy marfil y shorts oscuros, Hermione salvia y pantalón crema. Puerta, luces suaves del anochecer y lámpara discreta. Sin texto."
+        }
+      ],
+      "transcript": "Capítulo 13 · 126\n\nHermione elige ropa limpia y le pasa a Pansy una camisa marfil y pantalones oscuros para bajar a buscar a Robin.\nHermione: Deja de mirar y vístete. Nuestro hijo nos está esperando.\nHermione: Esa camisa te queda demasiado bien para dejarla guardada.\nPansy: No prometo dejar de mirar, Granger.\nHermione: Eso ya lo sé.",
+      "actualPanelCount": 8,
+      "review": "PDF685 cotejado. Cuatro diálogos íntegros, acciones de elegir y pasar ropa en detalle y las dos ya vestidas en el cierre. Fuente fija lino marfil y shorts oscuros de Pansy. Para el conjunto limpio de Hermione sin color indicado se eligieron salvia y crema. Sin gafas bajo techo al anochecer, con los mismos rostros del capítulo 12.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p126-redibujo12-v3.png",
+      "sha256": "2fc23826a0e626c0c06cefca64a5b0d3ec8162cc798c68b6873ad9c37aedefd0",
+      "masterSha256": "25a62782c3ed485c34107e48f0fa23cbbcb77c05d7f98a53f32ce1d40e5ae2a6",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 126». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: caras adultas e identidades actuales, H castaña de pecas y P angular de bob negro y ojos verdes. Usar rostro, no copiar gafas o baño\nImagen 2: geometría de dormitorio de transición, lámpara cálida y armario de madera, no copiar su ropa anterior\nImagen 3: referencia directa de capítulo 12 para acabado, proporciones, pecas, rizos, mandíbula y cabello, no escena ni ropa de Navidad\nImagen 4: modelo de mandíbula angular, ojos verdes almendrados y bob de Pansy, no trasladar ropa anterior\n\nESCENA. PDF685. Dormitorio privado de la villa al anochecer con armario de madera clara y brass oscuro y sillón bajo crema; una cama queda fuera de cuadro. Ventana de la terraza fuera de plano, lámpara suave y luz residual de tarde. Acciones de elegir prendas se cuentan mediante primeros planos de ropa y manos, sin cuerpos cambiándose. Una vez aparecen de rostro y cuerpo, ambas adultas completamente vestidas. Pansy se cambia a camisa puesta de lino color marfil y shorts oscuros de lino, abotonada salvo primeros botones como en el PDF, conserva rostro anguloso, ojos verdes, bob negro hasta mandíbula con volumen de cabello secado ligeramente húmedo, pinza dorada izquierda, una sola pulsera fina H R P izquierda, sin anillo. Hermione viste conjunto limpio de blusa de lino salvia suave abotonada y pantalón crema ligero, elección coherente con su paleta a falta de color descrito. Pecas, moño de rizos castaños algo húmedos, ojos castaños, zafiro y halo claro solo en dedo anular izquierdo. Ambas se han quitado las gafas de sol al anochecer bajo techo. Exactamente dos mujeres, ningún bebé aún. Ningún gesto privado visible.\n\nMAQUETACIÓN. Ocho viñetas en cuatro filas de dos. Cuatro globos exactos. Primeras tres viñetas y última sin texto. Las prendas siguen la continuidad y se muestran bien como textura de lino. No inventar rótulos.\n\nVIÑETA 1. Plano detalle de armario de madera clara con colgadores, lino limpio y un sillón de respaldo crema. Una mano desnuda entra y elige prendas sin mostrar a nadie cambiándose.\n\n\nVIÑETA 2. Bodegón de conjunto limpio de Hermione sobre el sillón: blusa de lino verde salvia poco saturado y pantalón de lino crema. Unas prendas quedan alineadas en el armario.\n\n\nVIÑETA 3. Plano breve de manos de Hermione sacando del lado de Pansy camisa de lino marfil con cuello y pantalones cortos de lino oscuros. Su único aro claro solo en anular izquierdo si entra en cuadro. Elementos de latón y madera, sin texto.\n\n\nVIÑETA 4. Plano de la camisa marfil y los shorts oscuros que pasan a las manos de Pansy. Una mano por brazo, pulsera fina en izquierda de Pansy. El globo pertenece a Hermione fuera de plano.\nHermione dice «Deja de mirar y vístete. Nuestro hijo nos está esperando.»\n\nVIÑETA 5. Plano detalle del lino al extenderse en una superficie protegida del sillón. Hermione habla fuera de cuadro, una frase exacta. No mostrar cambio de ropa.\nHermione dice «Esa camisa te queda demasiado bien para dejarla guardada.»\n\nVIÑETA 6. Corte posterior a vestirse. Pansy de pie con camisa marfil limpia puesta, pantalones cortos de lino charcoal oscuro, una o dos solapas superiores abiertas sobre su propio cuerpo cubierto. Mira a Hermione y sonríe con humor. Globo de Pansy. Pelo negro corto todavía algo húmedo y pasador izquierda, ojos verdes; gafas retiradas en el interior.\nPansy dice «No prometo dejar de mirar, Granger.»\n\nVIÑETA 7. Hermione responde vestida de blusa salvia y pantalón crema, pelo castaño en moño húmedo de rizos, pecas y ojos marrones sin gafas de sol. Único zafiro y su anillo de halo izquierdo. Globo corto.\nHermione dice «Eso ya lo sé.»\n\nVIÑETA 8. Sección final del dormitorio, ambas completamente vestidas se preparan para salir hacia el pasillo a buscar a Robin. Pansy marfil y shorts oscuros, Hermione salvia y pantalón crema. Puerta, luces suaves del anochecer y lámpara discreta. Sin texto.\n\n\nManos anatómicas, propósitos claros, conservar la proporción y personalidad individual de cada mujer del capítulo anterior. No dibujar persona parcialmente vestida. No imprimir separadores extra.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p120-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p118-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p002-redibujo12-v6.png"
+          ],
+          "generatedMaster": "exec-f574b6b6-e42a-46a4-a1ba-fc7e8b44a31b.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Editar toda la página 126 preservando ocho viñetas y cuatro diálogos íntegros, caras angulares, salvia, marfil, shorts, joyas y ambiente. En viñetas 1,3 y 4 solo recorta o retira visualmente las puntas de manga salvia que asoman frente a la cámara, para que se vean únicamente manos y antebrazos acabando fuera del cuadro mientras Hermione todavía está eligiendo ese conjunto. No mostrar ninguna otra parte de su cuerpo en esos primeros planos. Nunca borrar las prendas en percha, en sillón o entre manos. En viñeta 7 la mano que descansa bajo la barbilla de Hermione (pecas y moño) es su DERECHA desnuda, retirar de ella el anillo, dejar naturales mano y dedos. Su anillo único sigue siendo del anular izquierdo (la otra mano). Elimina solo posibles aretes de Pansy en sus retratos, mantiene bob negro, pasador izquierda, ojos verdes y única cadena fina a su muñeca izquierda. Mantén textos, ropa salvia y crema de Hermione ya vestida en 7 y 8 y toda composición exactas. Sin nuevos globos.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f574b6b6-e42a-46a4-a1ba-fc7e8b44a31b.png"
+          ],
+          "generatedMaster": "exec-fdd1b544-ed59-4fc5-b40a-63161b17e70b.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Retoca solo dos zonas diminutas de la página 126 conservando las ocho viñetas y cuatro globos con idénticas letras, tildes y colores. En viñeta 7 A LA IZQUIERDA al fondo inferior, Hermione de pecas y blusa salvia ya no apoya barbilla sobre ninguna mano. Quita esa mano del plano por completo; su cuerpo sigue en el mismo lugar, cabeza erguida en la misma expresión, brazo baja relajado por fuera del recorte. Se ve el cuello de la blusa, no se ve ninguna mano en esta viñeta. No tocar el anillo legítimo de su mano izquierda en viñeta 3. En viñeta sexta, la mujer de camisa marfil Pansy a derecha tiene un blanco pequeño en su lóbulo; cúbrelo por completo con un breve mechón de su pelo negro liso, bob original. Oreja queda atrás del pelo y no hay arete visible. Conserva exactamente rostros, prendas y escenas, las manos que pasan la ropa, toda la luz y los diálogos. Nada más cambia.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-fdd1b544-ed59-4fc5-b40a-63161b17e70b.png"
+          ],
+          "generatedMaster": "exec-19b1e07b-d5a0-4098-8658-26fd0e972989.png"
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "image": "paginas/c13-p127-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        685,
+        686
+      ],
+      "summary": "En una sala privada, Robin esconde la cara con Eirena cuando Pansy intenta recuperarlo. Hermione y Eirena observan sus primeras disculpas.",
+      "panels": [
+        {
+          "scene": "Panorámica inicial de sala privada al anochecer. Robin juega con un brazalete de oro de Eirena sentado en su regazo y ella sostiene espalda y base. Vista de Pansy y Hermione que entran. Cartela exacta de la fuente, no globo.",
+          "caption": "Robin perdonó a Pansy antes de que terminara esa noche, aunque ella tuvo que esforzarse un poco para conseguirlo.",
+          "sourceFragments": [
+            "Robin perdonó a Pansy antes de que terminara esa noche, aunque ella tuvo que esforzarse un poco para conseguirlo."
+          ]
+        },
+        {
+          "scene": "Pansy estira los brazos sin tocarlo y Robin mira primero y luego esconde la cara contra el pecho de su abuela, gesto infantil voluntario. Hermione se aguanta una sonrisa. Manos fuera de ropas, puntos humanos, no más infantes."
+        },
+        {
+          "scene": "Pansy baja manos y comenta. Queda de pie antes de agacharse. Un globo de Pansy, ojos verdes y expresión entre tristeza y humor.",
+          "dialogue": [
+            "Pansy: Sigue molesto conmigo."
+          ],
+          "sourceFragments": [
+            "Sigue molesto conmigo."
+          ]
+        },
+        {
+          "scene": "Eirena acaricia la espalda de Robin aún sentado en su regazo, un globo con sus dos frases. Mano humana de abuela sobre ropa, bebé no flotante.",
+          "dialogue": [
+            "Eirena: Lleva varios minutos mirando hacia la puerta. Creo que estaba esperando que bajaras para poder hacerlo."
+          ],
+          "sourceFragments": [
+            "Lleva varios minutos mirando hacia la puerta",
+            "Creo que estaba esperando que bajaras para poder hacerlo."
+          ]
+        },
+        {
+          "scene": "Pansy se agacha hasta quedar al nivel de los ojos de su hijo. Sus manos reposan cerca de sus rodillas, un globo de sus tres frases completas.",
+          "dialogue": [
+            "Pansy: Sé que estás enojado. Mamá también lo estaba y tenía razón. No voy a volver a hacerla enojar de esa forma."
+          ],
+          "sourceFragments": [
+            "Sé que estás enojado. Mamá también lo estaba y tenía razón. No voy a volver a hacerla enojar de esa forma."
+          ]
+        },
+        {
+          "scene": "Robin aparta apenas la cara para ver a Pansy con un ojo verde. Pansy sigue a su altura y le habla suavemente en un solo globo con ambas frases.",
+          "dialogue": [
+            "Pansy: Mamá ya me perdonó. Podrías mostrar un poco de solidaridad."
+          ],
+          "sourceFragments": [
+            "Mamá ya me perdonó",
+            "Podrías mostrar un poco de solidaridad."
+          ]
+        },
+        {
+          "scene": "Hermione interviene con un globo, de pie en un lado del sofá y mirada expresiva sin sarcasmo fuerte. Pecas y blusa salvia correctas.",
+          "dialogue": [
+            "Hermione: No utilices mi perdón como argumento."
+          ],
+          "sourceFragments": [
+            "No utilices mi perdón como argumento"
+          ]
+        },
+        {
+          "scene": "Pansy levanta la mirada hacia Hermione, sigue agachada ante Eirena y Robin. Un globo con la frase completa. Robin vuelve la cabeza hacia su abuela, queda en sus brazos.",
+          "dialogue": [
+            "Pansy: Estoy intentando recuperar a nuestro hijo."
+          ],
+          "sourceFragments": [
+            "Estoy intentando recuperar a nuestro hijo."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 127\n\nEn una sala privada, Robin esconde la cara con Eirena cuando Pansy intenta recuperarlo. Hermione y Eirena observan sus primeras disculpas.\nNarración: Robin perdonó a Pansy antes de que terminara esa noche, aunque ella tuvo que esforzarse un poco para conseguirlo.\nPansy: Sigue molesto conmigo.\nEirena: Lleva varios minutos mirando hacia la puerta. Creo que estaba esperando que bajaras para poder hacerlo.\nPansy: Sé que estás enojado. Mamá también lo estaba y tenía razón. No voy a volver a hacerla enojar de esa forma.\nPansy: Mamá ya me perdonó. Podrías mostrar un poco de solidaridad.\nHermione: No utilices mi perdón como argumento.\nPansy: Estoy intentando recuperar a nuestro hijo.",
+      "actualPanelCount": 8,
+      "review": "PDF685–686 cotejado. Una cartela de fuente y seis globos íntegros. En el arranque Robin toca el brazalete puesto en la muñeca de su abuela. En el segundo plano hay una sola composición, Robin se esconde y Pansy extiende los brazos. Se mantiene el mismo rostro, tamaño, manos humanas, ropa y apoyo del bebé.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p127-redibujo12-v2.png",
+      "sha256": "391b422a3521408433db0d28c15f00c5fc39b03c4a5eb0afe20f76007a1d04af",
+      "masterSha256": "c3a220652b4137e80ee8fa41f9104c937f34b13d640b272d080efebb6057ceb9",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 127». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: nuevos atuendos de Hermione y Pansy ya vestidas (últimos dos paneles), mismas caras y sin gafas. Pansy lino marfil shorts oscuros, Hermione salvia y crema.\nImagen 2: rasgos de Eirena madura y Robin bebé humano, sus prendas exactas y luz interior de anochecer\nImagen 3: Eirena y Robin, diseño y portador, usa solo sus referencias. No copiar a nadie más ni la terraza.\nImagen 4: diseño y textura del capítulo anterior; Robin humano con ojos verdes, cabello rizado castaño y del tamaño de bebé, no copiar el juguete ni la ropa de Navidad\n\nESCENA. PDF685–686. Noche tranquila en una sala privada pequeña de la villa de Amalfi. Mármol y piedra marfil, molduras simples, ventana a jardín profundo azul y cortinas crema, entrada detrás, sillón o sofá de nogal oscuro con cojines crema y dos almohadones azul mediterráneo, alfombra de lino arenoso con borde azul discreto, luz cálida de una lámpara de latón y lámpara de mesa, una copa sobre mesa baja de nogal junto a Eirena, mesa sin otros invitados. Eirena adulta de unos cincuenta años, ojos verdes, cara madura claramente distinta de su hija, pelo negro ondulado recogido, pendientes azules de gota, brazaletes dorados del texto y mismo vestido terracota aprobado. Robin es bebé pequeño humano, piel natural y proporción real de bebé, ojos verdes, rizos castaños, mismo gorrito de capitán azul marino de ancla dorada y ropa crema bajo la manta crema suelta que le deja libres manos y pies. Solo Eirena lo sostiene con regazo y apoyo de mano detrás de su espalda hasta 129. Pansy adulta de rostro anguloso, ojos verdes de almendra, bob negro estricto a mandíbula, pinza izquierda, lino marfil de cuello con botones altos abiertos, shorts oscuros. Derecha desnuda, una cadena fina de oro blanco H R P en muñeca izquierda, ningún anillo ni pendiente ni gafas. Hermione adulta de cara con pecas y rizos castaños recogidos, ojos marrones, blusa de lino salvia y pantalón crema, zafiro al cuello y un halo claro en anular izquierdo. Orejas y muñecas desnudas, sin gafas. Rostros y acabado narrativo de capítulo 12.\n\nMAQUETACIÓN. Ocho viñetas. Fila 1 una panorámica con cartela exacta de la fuente. Fila 2 dos (reacción y Pansy); fila 3 dos (Eirena y Pansy arrodillada); fila 4 tres (Robin, Hermione y Pansy). Una cartela, seis globos y una pausa sin texto.\n\nVIÑETA 1. Panorámica inicial de sala privada al anochecer. Robin juega con un brazalete de oro de Eirena sentado en su regazo y ella sostiene espalda y base. Vista de Pansy y Hermione que entran. Cartela exacta de la fuente, no globo.\nCartela exacta: «Robin perdonó a Pansy antes de que terminara esa noche, aunque ella tuvo que esforzarse un poco para conseguirlo.»\n\nVIÑETA 2. Pansy estira los brazos sin tocarlo y Robin mira primero y luego esconde la cara contra el pecho de su abuela, gesto infantil voluntario. Hermione se aguanta una sonrisa. Manos fuera de ropas, puntos humanos, no más infantes.\n\n\nVIÑETA 3. Pansy baja manos y comenta. Queda de pie antes de agacharse. Un globo de Pansy, ojos verdes y expresión entre tristeza y humor.\nPansy dice «Sigue molesto conmigo.»\n\nVIÑETA 4. Eirena acaricia la espalda de Robin aún sentado en su regazo, un globo con sus dos frases. Mano humana de abuela sobre ropa, bebé no flotante.\nEirena dice «Lleva varios minutos mirando hacia la puerta. Creo que estaba esperando que bajaras para poder hacerlo.»\n\nVIÑETA 5. Pansy se agacha hasta quedar al nivel de los ojos de su hijo. Sus manos reposan cerca de sus rodillas, un globo de sus tres frases completas.\nPansy dice «Sé que estás enojado. Mamá también lo estaba y tenía razón. No voy a volver a hacerla enojar de esa forma.»\n\nVIÑETA 6. Robin aparta apenas la cara para ver a Pansy con un ojo verde. Pansy sigue a su altura y le habla suavemente en un solo globo con ambas frases.\nPansy dice «Mamá ya me perdonó. Podrías mostrar un poco de solidaridad.»\n\nVIÑETA 7. Hermione interviene con un globo, de pie en un lado del sofá y mirada expresiva sin sarcasmo fuerte. Pecas y blusa salvia correctas.\nHermione dice «No utilices mi perdón como argumento.»\n\nVIÑETA 8. Pansy levanta la mirada hacia Hermione, sigue agachada ante Eirena y Robin. Un globo con la frase completa. Robin vuelve la cabeza hacia su abuela, queda en sus brazos.\nPansy dice «Estoy intentando recuperar a nuestro hijo.»\n\nLas manos del bebé son pequeñas y humanas, la manta es una prenda suelta, no confundir piel con tela. Eirena adulta mayor con proporción y gestos de referencia. No anticipar peces o varita, sigue en su regazo. Mantener lectura exacta y acabado del 12.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f574b6b6-e42a-46a4-a1ba-fc7e8b44a31b.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-e40ab26b-ec5b-4849-835f-1eca7742cb8d.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p093-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-4aabf3ef-ff45-49de-a96c-1185188db3d4.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Editar la página 127 completa, conservar las ocho viñetas y la cartela exacta y seis globos con acentos. Corregir en 1,2 y joyas pequeñas. En la panorámica 1, Robin no tiene un aro suelto en sus dos manos. Su regazo infantil sigue sentado y apoyado sobre Eirena. El niño toca con una sola mano pequeña y de piel el BORDE del brazalete firme de oro que lleva puesto Eirena en su muñeca, sin quitarle el brazalete. La otra mano del niño descansa en su manta crema, su rostro humano y torso siguen parecidos. En viñeta 2 (segunda fila ancha a izquierda), elimina todo el segmento repetido tipo inserto del lado derecho y dibuja UN SOLO plano continuo de Eirena a izquierda sentada con Robin que esconde la cara contra su pecho, Pansy de camisa marfil con brazos extendidos preparada a recogerlo enfrente, Hermione de salvia observando de pie detrás. Ningún duplicado de bebé o de Hermione, sin dibujo dentro de otro, sin globo en esa viñeta. En 5 y 8 reemplaza brazalete grande dorado en la izquierda de Pansy por cadena fina clara de oro blanco H R P, nada como reloj. Mantener brazaletes dorados propios de Eirena. Preservar caras, Pansy bob angular, adornos correctos, vestuario, textos, posiciones, división de viñetas y ambiente, no cambiar la dirección de los diálogos.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-4aabf3ef-ff45-49de-a96c-1185188db3d4.png"
+          ],
+          "generatedMaster": "exec-35a87f0b-4f49-474d-a1e2-90497907c32a.png"
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "image": "paginas/c13-p128-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        686
+      ],
+      "summary": "Pansy ensaya una disculpa con peces de luz. Robin se ríe desde el regazo de Eirena y trata de alcanzar una pequeña esfera verde.",
+      "panels": [
+        {
+          "scene": "Robin se acomoda otra vez contra Eirena, con piernas y espalda apoyadas. Ella comenta con un globo pequeño. Pansy se queda de cuclillas enfrente.",
+          "dialogue": [
+            "Eirena: No parece interesado en tus explicaciones."
+          ],
+          "sourceFragments": [
+            "No parece interesado en tus explicaciones"
+          ]
+        },
+        {
+          "scene": "Pansy saca su varita del bolsillo oscuro con su mano derecha desnuda. Hermione a su lado alza una ceja y pregunta, su globo con dos signos.",
+          "dialogue": [
+            "Hermione: ¿Vas a sobornarlo?"
+          ],
+          "sourceFragments": [
+            "¿Vas a sobornarlo?"
+          ]
+        },
+        {
+          "scene": "Pansy le responde con un solo globo. Varita clara y delgada en su mano anatómica derecha lisa, la izquierda con cadena H R P reposa en su rodilla.",
+          "dialogue": [
+            "Pansy: Voy a presentarle una disculpa que esté dispuesto a escuchar."
+          ],
+          "sourceFragments": [
+            "Voy a presentarle una disculpa que esté dispuesto a escuchar."
+          ]
+        },
+        {
+          "scene": "Viñeta panorámica de los primeros peces diminutos luminosos naciendo sobre la alfombra, luces elegantes con formas claras de peces, varios, sin relámpagos. Pansy de cuclillas, Eirena sentada sostiene a Robin, Hermione de pie observa. Todo en la misma habitación, no añadir personajes."
+        },
+        {
+          "scene": "Altura de ojos del bebé. Los peces nadan en el aire alrededor de las piernas de Eirena y luego giran más arriba sin tapar los rostros. Robin los sigue con ojos verdes y mano pequeña visible, sigue sentado en su regazo."
+        },
+        {
+          "scene": "Primer plano humano de Robin en brazos de su abuela. Un pez diminuto luminoso roza la punta de su nariz, gesto de risa infantil, lóbulo, piel y rizos naturales. Sin globo."
+        },
+        {
+          "scene": "Varita de madera en mano derecha de Pansy. Un único pez gira alrededor de la mano de Robin, los dedos libres del niño intentan alcanzarlo. Dos manos distintas, adulto y bebé, bien unidas a su cuerpo, con apoyo de Eirena visible."
+        },
+        {
+          "scene": "La luz del pez se convierte en una pequeña esfera verde brillante sin forma de animal y salta entre los dedos de Robin. Robin riendo, Eirena sujeta torso y regazo. Pansy sonríe y no lo carga todavía. Sin texto."
+        }
+      ],
+      "transcript": "Capítulo 13 · 128\n\nPansy ensaya una disculpa con peces de luz. Robin se ríe desde el regazo de Eirena y trata de alcanzar una pequeña esfera verde.\nEirena: No parece interesado en tus explicaciones.\nHermione: ¿Vas a sobornarlo?\nPansy: Voy a presentarle una disculpa que esté dispuesto a escuchar.",
+      "actualPanelCount": 8,
+      "review": "PDF686 cotejado. Tres globos completos y cinco planos silenciosos del hechizo. Pansy usa su derecha desnuda para la varita, izquierda con cadena fina. Eirena sostiene siempre a Robin, sus manos, piel, pies y ojos son humanos. El pez pasa a esfera verde en el último plano. Misma sala y prendas.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p128-redibujo12-v2.png",
+      "sha256": "0ce83f13106b8769de36209ce137504e72241cab0849fb234a7c82054ca93d81",
+      "masterSha256": "1b3d71e8dfedc75009489a6ea57975ab5d8731c16190ffeb87285186d533829e",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 128». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: nuevos atuendos de Hermione y Pansy ya vestidas (últimos dos paneles), mismas caras y sin gafas. Pansy lino marfil shorts oscuros, Hermione salvia y crema.\nImagen 2: rasgos de Eirena madura y Robin bebé humano, sus prendas exactas y luz interior de anochecer\nImagen 3: Eirena y Robin, diseño y portador, usa solo sus referencias. No copiar a nadie más ni la terraza.\nImagen 4: diseño y textura del capítulo anterior; Robin humano con ojos verdes, cabello rizado castaño y del tamaño de bebé, no copiar el juguete ni la ropa de Navidad\n\nESCENA. PDF685–686. Noche tranquila en una sala privada pequeña de la villa de Amalfi. Mármol y piedra marfil, molduras simples, ventana a jardín profundo azul y cortinas crema, entrada detrás, sillón o sofá de nogal oscuro con cojines crema y dos almohadones azul mediterráneo, alfombra de lino arenoso con borde azul discreto, luz cálida de una lámpara de latón y lámpara de mesa, una copa sobre mesa baja de nogal junto a Eirena, mesa sin otros invitados. Eirena adulta de unos cincuenta años, ojos verdes, cara madura claramente distinta de su hija, pelo negro ondulado recogido, pendientes azules de gota, brazaletes dorados del texto y mismo vestido terracota aprobado. Robin es bebé pequeño humano, piel natural y proporción real de bebé, ojos verdes, rizos castaños, mismo gorrito de capitán azul marino de ancla dorada y ropa crema bajo la manta crema suelta que le deja libres manos y pies. Solo Eirena lo sostiene con regazo y apoyo de mano detrás de su espalda hasta 129. Pansy adulta de rostro anguloso, ojos verdes de almendra, bob negro estricto a mandíbula, pinza izquierda, lino marfil de cuello con botones altos abiertos, shorts oscuros. Derecha desnuda, una cadena fina de oro blanco H R P en muñeca izquierda, ningún anillo ni pendiente ni gafas. Hermione adulta de cara con pecas y rizos castaños recogidos, ojos marrones, blusa de lino salvia y pantalón crema, zafiro al cuello y un halo claro en anular izquierdo. Orejas y muñecas desnudas, sin gafas. Rostros y acabado narrativo de capítulo 12.\n\nMAQUETACIÓN. Ocho viñetas. Fila 1 tres retratos o planos medios (Eirena, Hermione, Pansy). Fila 2 panorámica cinematográfica. Filas 3 y 4 dos viñetas cada una. Exactamente tres globos iniciales y cinco viñetas silenciosas, sin efectos impresos.\n\nVIÑETA 1. Robin se acomoda otra vez contra Eirena, con piernas y espalda apoyadas. Ella comenta con un globo pequeño. Pansy se queda de cuclillas enfrente.\nEirena dice «No parece interesado en tus explicaciones.»\n\nVIÑETA 2. Pansy saca su varita del bolsillo oscuro con su mano derecha desnuda. Hermione a su lado alza una ceja y pregunta, su globo con dos signos.\nHermione dice «¿Vas a sobornarlo?»\n\nVIÑETA 3. Pansy le responde con un solo globo. Varita clara y delgada en su mano anatómica derecha lisa, la izquierda con cadena H R P reposa en su rodilla.\nPansy dice «Voy a presentarle una disculpa que esté dispuesto a escuchar.»\n\nVIÑETA 4. Viñeta panorámica de los primeros peces diminutos luminosos naciendo sobre la alfombra, luces elegantes con formas claras de peces, varios, sin relámpagos. Pansy de cuclillas, Eirena sentada sostiene a Robin, Hermione de pie observa. Todo en la misma habitación, no añadir personajes.\n\n\nVIÑETA 5. Altura de ojos del bebé. Los peces nadan en el aire alrededor de las piernas de Eirena y luego giran más arriba sin tapar los rostros. Robin los sigue con ojos verdes y mano pequeña visible, sigue sentado en su regazo.\n\n\nVIÑETA 6. Primer plano humano de Robin en brazos de su abuela. Un pez diminuto luminoso roza la punta de su nariz, gesto de risa infantil, lóbulo, piel y rizos naturales. Sin globo.\n\n\nVIÑETA 7. Varita de madera en mano derecha de Pansy. Un único pez gira alrededor de la mano de Robin, los dedos libres del niño intentan alcanzarlo. Dos manos distintas, adulto y bebé, bien unidas a su cuerpo, con apoyo de Eirena visible.\n\n\nVIÑETA 8. La luz del pez se convierte en una pequeña esfera verde brillante sin forma de animal y salta entre los dedos de Robin. Robin riendo, Eirena sujeta torso y regazo. Pansy sonríe y no lo carga todavía. Sin texto.\n\n\nSolo mover pequeños peces de luz fantasía, nunca añadir viaje ni otra persona. La pequeña esfera verde es del tamaño de canica y luminosa, no una bola física en manos del bebé. Bañador anterior fuera de escena, vestuario privado ya cambiado. Mostrar escenografía estable, los adultos no cambian de lado de sillón arbitrariamente, anatomía especialmente cuidadosa.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f574b6b6-e42a-46a4-a1ba-fc7e8b44a31b.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-e40ab26b-ec5b-4849-835f-1eca7742cb8d.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p093-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-1861ed18-fa39-494d-948e-b9b75fde2712.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Ajustar solo joyas de Pansy (camisa marfil) en la página 128. En viñeta 7 ABAJO IZQUIERDA, eliminar por completo el anillo claro de la mano adulta derecha que entra desde el borde izquierdo y sostiene la varita. Esa es la DERECHA lisa y desnuda de Pansy, sin metal en dedos o muñeca. Mantener exactos sus dedos, madera, trayectoria de peces de luz y mano infantil. Afinar sola pulsera izquierda de Pansy en viñetas 3 y 4 a una cadena fina plateada de oro blanco H R P en vez de ancha dorada. Los brazaletes dorados de Eirena y anillo izquierdo de Hermione si aparece se conservan. No redibujar nada más en la página. Mantener ocho paneles definidos, tres globos exactos con tildes, personas, sofá, peces luminosos y esfera pequeña, su posición y estilo del capítulo 12.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-1861ed18-fa39-494d-948e-b9b75fde2712.png"
+          ],
+          "generatedMaster": "exec-b3776d49-270b-4ddf-bf38-40c555d96f9b.png"
+        }
+      ]
+    }
+  ]
+}
