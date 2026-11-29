@@ -113,3 +113,5 @@ Las versiones anteriores siguen disponibles en el historial y en sus archivos. L
 - Páginas 117–120. [Guiones, referencias y revisión](prompts-redibujo-13-117-120.json).
 
 - Páginas 125–128. [Guiones, referencias y revisión](prompts-redibujo-13-125-128.json).
+
+- Páginas 118–121. [Guiones, referencias y revisión](prompts-redibujo-13-118-121.json).
