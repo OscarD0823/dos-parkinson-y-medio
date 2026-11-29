@@ -1,0 +1,438 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "start": 113,
+  "end": 116,
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "styleAndCharacterReference": "Capítulo 12",
+  "sourcePdf": "E:/2_Parkison_y_Medio/cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "scope": "Nuevo dibujo desde el PDF. Las transcripciones y la paginación del pasaje coinciden con la edición previa.",
+  "pages": [
+    {
+      "page": 113,
+      "original": "paginas/c13-p113.webp",
+      "image": "paginas/c13-p113-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        669
+      ],
+      "summary": "Blaise habla de la familia que quiere construir con Daphne. Hermione sonríe y Pansy busca de nuevo su mano mientras Daphne empieza a sonreír.",
+      "panels": [
+        {
+          "scene": "Plano amplio, con ambas figuras completas dentro de los bordes. Blaise da un solo paso hacia Daphne y se detiene manteniendo distancia, ella dentro del mismo umbral con brazos relajados abajo. Los dos zapatos crema en sus pies. Sin texto."
+        },
+        {
+          "scene": "Plano ancho de ambos, él expresa el deseo de casarse. Un solo globo de Blaise con las tres frases completas, «Quiero casarme contigo.» acaba en punto. Ambos de pie, ninguna joya nueva, sin arrodillarse ni abrazarla. Ella escucha.",
+          "dialogue": [
+            "Blaise: Quiero casarme contigo. Quiero seguir despertándome a tu lado y construir nuestra familia sin tener que imaginar cuándo comienza la siguiente parte, porque ya estamos viviéndola. Quiero consentir demasiado a Arianna mientras tú finges que no haces exactamente lo mismo cuando nadie está mirando."
+          ],
+          "sourceFragments": [
+            "Quiero casarme contigo. Quiero seguir despertándome a tu lado y construir nuestra familia sin tener que imaginar cuándo comienza la siguiente parte, porque ya estamos viviéndola. Quiero consentir demasiado a Arianna mientras tú finges que no haces exactamente lo mismo cuando nadie está mirando."
+          ]
+        },
+        {
+          "scene": "Daphne responde con un globo corto y una pequeña curva en labios, ojos azules, mirada a Blaise a la izquierda, sigue en el marco.",
+          "dialogue": [
+            "Daphne: Yo no finjo."
+          ],
+          "sourceFragments": [
+            "Yo no finjo."
+          ]
+        },
+        {
+          "scene": "Blaise se relaja y replica con una frase exacta, cejas de C12, hombros claros, rizos negros pegados, no ilustrar a Arianna ni Astoria. Un globo entero.",
+          "dialogue": [
+            "Blaise: Entonces tendré que asumir que la disciplina de nuestra hija depende por completo de Astoria."
+          ],
+          "sourceFragments": [
+            "Entonces tendré que asumir que la disciplina de nuestra hija depende por completo de Astoria."
+          ]
+        },
+        {
+          "scene": "Otro lugar de la terraza. Hermione sentada izquierda y Pansy a derecha, sillón crema forja oscura. La mano anatómica derecha desnuda de Pansy busca la IZQUIERDA de Hermione y ambas se toman relajadas como en 108 v3. Brazo izquierdo de Hermione nace de su hombro cerca de Pansy, su halo único en el anular, su brazo derecho cae sobre su pareo. Muñeca izquierda de Pansy con la cadena fina H R P permanece aparte sobre su pierna. Gesto suave, cabezas separadas, natural. Sin diálogo."
+        },
+        {
+          "scene": "Regreso a la puerta. Blaise habla de las cenas y del idioma, no mira al sillón. Daphne escucha sin tocarlo. Cuidar ambas frases, un globo amplio con tildes, «próximos cincuenta años» entero.",
+          "dialogue": [
+            "Blaise: Quiero hablar durante las cenas hasta olvidar que tengo comida enfrente y que tú me acerques un tenedor con mi platillo favorito. Quiero escucharte corregir mi italiano durante los próximos cincuenta años, aunque los dos sabemos que lo haces únicamente para molestarme."
+          ],
+          "sourceFragments": [
+            "Quiero hablar durante las cenas hasta olvidar que tengo comida enfrente y que tú me acerques un tenedor con mi platillo favorito. Quiero escucharte corregir mi italiano durante los próximos cincuenta años, aunque los dos sabemos que lo haces únicamente para molestarme."
+          ]
+        },
+        {
+          "scene": "Daphne le contesta al mismo nivel con un globo, sonrisa leve, azul de ojos y ondas doradas. Permanece de pie en umbral.",
+          "dialogue": [
+            "Daphne: Lo corrijo porque el mío es mejor."
+          ],
+          "sourceFragments": [
+            "Lo corrijo porque el mío es mejor."
+          ]
+        },
+        {
+          "scene": "Blaise empieza a sonreír con seguridad un poco recuperada, misma cara y ropa. Planito silencioso, no anticipar su diálogo de la página 114."
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 113\n\nBlaise habla de la familia que quiere construir con Daphne. Hermione sonríe y Pansy busca de nuevo su mano mientras Daphne empieza a sonreír.\nBlaise: Quiero casarme contigo. Quiero seguir despertándome a tu lado y construir nuestra familia sin tener que imaginar cuándo comienza la siguiente parte, porque ya estamos viviéndola. Quiero consentir demasiado a Arianna mientras tú finges que no haces exactamente lo mismo cuando nadie está mirando.\nDaphne: Yo no finjo.\nBlaise: Entonces tendré que asumir que la disciplina de nuestra hija depende por completo de Astoria.\nBlaise: Quiero hablar durante las cenas hasta olvidar que tengo comida enfrente y que tú me acerques un tenedor con mi platillo favorito. Quiero escucharte corregir mi italiano durante los próximos cincuenta años, aunque los dos sabemos que lo haces únicamente para molestarme.\nDaphne: Lo corrijo porque el mío es mejor.",
+      "review": "PDF669 cotejado. Cinco globos completos, incluido el punto de «Quiero casarme contigo.» y la conversación sobre italiano. Blaise sigue fuera de la puerta con corte corto, hoja y mocasines. Daphne permanece en el umbral. Pansy vuelve a tomar la mano izquierda de Hermione con la derecha sin anillo, mientras conserva su pulsera izquierda. Comparada con 12-02 y 108 v3.",
+      "reviewDate": "2026-11-28",
+      "sha256": "0bb258b6dcfe637ecaa5d1235ea6f1435c29c2dc4d688f301e55fc927d59783d",
+      "masterSha256": "134e1f23eb8c41c0a84ef6c06bd56aefff89b220c8975283b60df5ac2993a73b",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p113-redibujo12-v1.png",
+      "selectedAttempt": "c13_p113_redibujo12_v1.json",
+      "ocrMissingCandidates": [
+        "molestarme",
+        "corrijo",
+        "mejor"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p113_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p112-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p108-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 113». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: misma puerta abierta, mismos Blaise y Daphne adultos con proporciones, atuendos, hoja y corte, luz y escenario\nImagen 2: posición y joyas de Hermione y Pansy sentadas y manos que se toman. Si no aparece el sillón, no usar esta escena como composición.\nImagen 3: diseño y estilo de los cuatro personajes en el capítulo 12, acabado editorial con rostros distintos. Conservar atuendos de Amalfi.\n\nESCENA. PDF669–670. Abdomen cubierto por entero de Daphne, adulta con rostro de 12-02, ojos azules, ondas rubias mojadas, bañador turquesa opaco de una pieza, pareo turquesa de largo medio anudado en la cintura, pequeño colgante dorado, descalza. Daphne permanece en el marco derecho de su habitación y Blaise del lado exterior sobre mármol claro. Blaise adulto de piel oscura y cejas fuertes, ojos castaños, diminutos rizos muy cortos y apretados negros como 12-02, una sola hojita de romero en sien derecha, gafas rectangulares negras angostas bajas, camisa marfil de lino un poco arrugada, pantalones azul marino y dos mocasines crema. Ninguna otra joya. Misma villa con terraza alta, puerta doble siempre abierta hasta nueva indicación, madera clara, baldosas de piedra claras, una balaustrada clásica marfil, mar azul, buganvillas enraizadas, lámpara de hierro y toldo crema. Pansy y Hermione pueden verse en un único plano especificado lejos de ese umbral, sentadas al lado una de otra en el sillón crema de hierro forjado. Hermione de pecas, ojos marrones, moño castaño rizado, zafiro y único halo en anular izquierdo, pareo crema sobre rodillas, bañador oliva opaco y gafas negras rectangulares bajas. Pansy bob negro angular a mandíbula, ojos verdes, pinza dorada izquierda, camisa negra lino opaca, shorts crema, gafas bajas. Una única pulsera fina de dijes H R P en izquierda, sin aros en sus dedos.\n\nMAQUETACIÓN. Exactamente ocho viñetas. Primera y segunda filas cada una panorámica, un globo ancho en la 2. Fila 3 dos retratos. Fila 4 panorámica del sillón. Fila 5 panorámica con segundo globo largo. Fila 6 dos retratos. No texto en 1, 5 y 8; cinco globos fieles.\n\nVIÑETA 1. Plano amplio, con ambas figuras completas dentro de los bordes. Blaise da un solo paso hacia Daphne y se detiene manteniendo distancia, ella dentro del mismo umbral con brazos relajados abajo. Los dos zapatos crema en sus pies. Sin texto.\n\n\nVIÑETA 2. Plano ancho de ambos, él expresa el deseo de casarse. Un solo globo de Blaise con las tres frases completas, «Quiero casarme contigo.» acaba en punto. Ambos de pie, ninguna joya nueva, sin arrodillarse ni abrazarla. Ella escucha.\nBlaise dice «Quiero casarme contigo. Quiero seguir despertándome a tu lado y construir nuestra familia sin tener que imaginar cuándo comienza la siguiente parte, porque ya estamos viviéndola. Quiero consentir demasiado a Arianna mientras tú finges que no haces exactamente lo mismo cuando nadie está mirando.»\n\nVIÑETA 3. Daphne responde con un globo corto y una pequeña curva en labios, ojos azules, mirada a Blaise a la izquierda, sigue en el marco.\nDaphne dice «Yo no finjo.»\n\nVIÑETA 4. Blaise se relaja y replica con una frase exacta, cejas de C12, hombros claros, rizos negros pegados, no ilustrar a Arianna ni Astoria. Un globo entero.\nBlaise dice «Entonces tendré que asumir que la disciplina de nuestra hija depende por completo de Astoria.»\n\nVIÑETA 5. Otro lugar de la terraza. Hermione sentada izquierda y Pansy a derecha, sillón crema forja oscura. La mano anatómica derecha desnuda de Pansy busca la IZQUIERDA de Hermione y ambas se toman relajadas como en 108 v3. Brazo izquierdo de Hermione nace de su hombro cerca de Pansy, su halo único en el anular, su brazo derecho cae sobre su pareo. Muñeca izquierda de Pansy con la cadena fina H R P permanece aparte sobre su pierna. Gesto suave, cabezas separadas, natural. Sin diálogo.\n\n\nVIÑETA 6. Regreso a la puerta. Blaise habla de las cenas y del idioma, no mira al sillón. Daphne escucha sin tocarlo. Cuidar ambas frases, un globo amplio con tildes, «próximos cincuenta años» entero.\nBlaise dice «Quiero hablar durante las cenas hasta olvidar que tengo comida enfrente y que tú me acerques un tenedor con mi platillo favorito. Quiero escucharte corregir mi italiano durante los próximos cincuenta años, aunque los dos sabemos que lo haces únicamente para molestarme.»\n\nVIÑETA 7. Daphne le contesta al mismo nivel con un globo, sonrisa leve, azul de ojos y ondas doradas. Permanece de pie en umbral.\nDaphne dice «Lo corrijo porque el mío es mejor.»\n\nVIÑETA 8. Blaise empieza a sonreír con seguridad un poco recuperada, misma cara y ropa. Planito silencioso, no anticipar su diálogo de la página 114.\n\n\nAcabado y proporciones del capítulo 12, diálogo castellano legible con tildes y puntos. Manos naturales de cinco dedos, sin dedos unidos, joyas en izquierda únicamente y silencios limpios.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-871a12f9-014e-4818-90eb-b7dbe0112836.png"
+        }
+      ]
+    },
+    {
+      "page": 114,
+      "original": "paginas/c13-p114.webp",
+      "image": "paginas/c13-p114-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        669,
+        670
+      ],
+      "summary": "Blaise afirma que su hogar y sus planes están con Daphne y Arianna. Daphne acepta la explicación y por fin le permite entrar.",
+      "panels": [
+        {
+          "scene": "Blaise adulto responde con humor suave y las dos frases exactas, mira a Daphne en marco, mantener rizos muy cortos con una hoja y su camisa clara. Un globo.",
+          "dialogue": [
+            "Blaise: No lo es. Pero estoy dispuesto a permitir que sigas pensándolo durante el resto de nuestras vidas."
+          ],
+          "sourceFragments": [
+            "No lo es",
+            "Pero estoy dispuesto a permitir que sigas pensándolo durante el resto de nuestras vidas."
+          ]
+        },
+        {
+          "scene": "Primer plano silencioso de Daphne, pequeña sonrisa que se amplía sin reírse, azul de ojos y pelo húmedo. Su posición no cambia todavía."
+        },
+        {
+          "scene": "Gran panorámica larga de la terraza. Blaise de pie se abre emocionalmente en un globo amplio. Dar espacio a las cinco frases, letra grande que queda completa, cola apunta a Blaise de camisa marfil. Ella escucha de pie en la misma puerta, lejos un paso, ojos claros, vestuario completo sin midriff.",
+          "dialogue": [
+            "Blaise: Cuando pienso en mi casa, pienso en ti y en Arianna. Cuando hago planes, ustedes ya están dentro. Valentina no tiene un lugar en ninguna de esas cosas y no necesito compararte con ella para saberlo. Te quiero a ti. Hoy me comporté como un tonto y entiendo que estés enfadada, pero nada de lo que ocurrió antes de conocerte cambia la vida que quiero contigo."
+          ],
+          "sourceFragments": [
+            "Cuando pienso en mi casa, pienso en ti y en Arianna",
+            "Cuando hago planes, ustedes ya están dentro. Valentina no tiene un lugar en ninguna de esas cosas y no necesito compararte con ella para saberlo. Te quiero a ti. Hoy me comporté como un tonto y entiendo que estés enfadada, pero nada de lo que ocurrió antes de conocerte cambia la vida que quiero contigo."
+          ]
+        },
+        {
+          "scene": "Blaise dice una frase corta con gesto leve, globo propio. Ella baja la mirada sin bajar del umbral. Sin relojes.",
+          "dialogue": [
+            "Blaise: Estoy bastante seguro de que mi minuto terminó."
+          ],
+          "sourceFragments": [
+            "Estoy bastante seguro de que mi minuto terminó."
+          ]
+        },
+        {
+          "scene": "Daphne responde con un globo corto y una sonrisa que empieza a aflorar. Retrato desde ese mismo lugar, ambos hombros fuera de brazos cruzados.",
+          "dialogue": [
+            "Daphne: Hace rato."
+          ],
+          "sourceFragments": [
+            "Hace rato."
+          ]
+        },
+        {
+          "scene": "Blaise, plano medio, un globo entero de pregunta con dos signos. Sin avanzar a través del marco todavía.",
+          "dialogue": [
+            "Blaise: ¿Eso significa que puedo entrar?"
+          ],
+          "sourceFragments": [
+            "Eso significa que puedo entrar"
+          ]
+        },
+        {
+          "scene": "Daphne contesta una frase completa vuelta hacia él, ojos, porte y pelo iguales. Colgante dorado pequeño.",
+          "dialogue": [
+            "Daphne: Significa que has conseguido una explicación medianamente decente."
+          ],
+          "sourceFragments": [
+            "Significa que has conseguido una explicación medianamente decente."
+          ]
+        },
+        {
+          "scene": "Blaise responde con un globo breve, guiño de humor solamente en sonrisita; hojas, gafas y textura de ropa constantes.",
+          "dialogue": [
+            "Blaise: Me encontraba bajo mucha presión."
+          ],
+          "sourceFragments": [
+            "Me encontraba bajo mucha presión."
+          ]
+        },
+        {
+          "scene": "Plano ancho de cierre, Daphne da medio paso al costado dentro de su propio umbral y con una mano abre paso, mano natural de cinco dedos fuera de las bisagras. Blaise aún fuera, su cuerpo entero está de pie y su calzado pisa la terraza. Solo un pequeño globo de Daphne con la palabra y punto exactos.",
+          "dialogue": [
+            "Daphne: Pasa."
+          ],
+          "sourceFragments": [
+            "Pasa."
+          ]
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 114\n\nBlaise afirma que su hogar y sus planes están con Daphne y Arianna. Daphne acepta la explicación y por fin le permite entrar.\nBlaise: No lo es. Pero estoy dispuesto a permitir que sigas pensándolo durante el resto de nuestras vidas.\nBlaise: Cuando pienso en mi casa, pienso en ti y en Arianna. Cuando hago planes, ustedes ya están dentro. Valentina no tiene un lugar en ninguna de esas cosas y no necesito compararte con ella para saberlo. Te quiero a ti. Hoy me comporté como un tonto y entiendo que estés enfadada, pero nada de lo que ocurrió antes de conocerte cambia la vida que quiero contigo.\nBlaise: Estoy bastante seguro de que mi minuto terminó.\nDaphne: Hace rato.\nBlaise: ¿Eso significa que puedo entrar?\nDaphne: Significa que has conseguido una explicación medianamente decente.\nBlaise: Me encontraba bajo mucha presión.\nDaphne: Pasa.",
+      "review": "PDF669–670 cotejado. Ocho globos íntegros, incluido el párrafo largo y el «Pasa.» final, una pausa. Las dos personas conservan sus facciones y ropa de 12 y 112. La puerta del mismo corredor se mantiene a distancia del sillón, el paso queda despejado y la maceta junto a la fachada. Daphne da paso sin contacto y Blaise queda fuera en esta página.",
+      "reviewDate": "2026-11-28",
+      "sha256": "85135f137cc697d3eb9e0f1312da7ab94b873637d3379b58c0bacc55a3da9c39",
+      "masterSha256": "247c2bce94782b206e7a9d38fa9ca605cfc2c88050eab3ec2525d266506df71c",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p114-redibujo12-v3.png",
+      "selectedAttempt": "c13_p114_redibujo12_v3.json",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "name": "c13_p114_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p112-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p108-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 114». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: misma puerta abierta, mismos Blaise y Daphne adultos con proporciones, atuendos, hoja y corte, luz y escenario\nImagen 2: posición y joyas de Hermione y Pansy sentadas y manos que se toman. Si no aparece el sillón, no usar esta escena como composición.\nImagen 3: diseño y estilo de los cuatro personajes en el capítulo 12, acabado editorial con rostros distintos. Conservar atuendos de Amalfi.\n\nESCENA. PDF669–670. Abdomen cubierto por entero de Daphne, adulta con rostro de 12-02, ojos azules, ondas rubias mojadas, bañador turquesa opaco de una pieza, pareo turquesa de largo medio anudado en la cintura, pequeño colgante dorado, descalza. Daphne permanece en el marco derecho de su habitación y Blaise del lado exterior sobre mármol claro. Blaise adulto de piel oscura y cejas fuertes, ojos castaños, diminutos rizos muy cortos y apretados negros como 12-02, una sola hojita de romero en sien derecha, gafas rectangulares negras angostas bajas, camisa marfil de lino un poco arrugada, pantalones azul marino y dos mocasines crema. Ninguna otra joya. Misma villa con terraza alta, puerta doble siempre abierta hasta nueva indicación, madera clara, baldosas de piedra claras, una balaustrada clásica marfil, mar azul, buganvillas enraizadas, lámpara de hierro y toldo crema. Pansy y Hermione pueden verse en un único plano especificado lejos de ese umbral, sentadas al lado una de otra en el sillón crema de hierro forjado. Hermione de pecas, ojos marrones, moño castaño rizado, zafiro y único halo en anular izquierdo, pareo crema sobre rodillas, bañador oliva opaco y gafas negras rectangulares bajas. Pansy bob negro angular a mandíbula, ojos verdes, pinza dorada izquierda, camisa negra lino opaca, shorts crema, gafas bajas. Una única pulsera fina de dijes H R P en izquierda, sin aros en sus dedos.\n\nMAQUETACIÓN. Exactamente nueve viñetas. Fila 1 dos, fila 2 una panorámica grande con globo de Blaise muy holgado; filas 3, 4 y 5 dos viñetas cada una. Ocho globos, pausa silenciosa en panel 2. Lectura negra serif.\n\nVIÑETA 1. Blaise adulto responde con humor suave y las dos frases exactas, mira a Daphne en marco, mantener rizos muy cortos con una hoja y su camisa clara. Un globo.\nBlaise dice «No lo es. Pero estoy dispuesto a permitir que sigas pensándolo durante el resto de nuestras vidas.»\n\nVIÑETA 2. Primer plano silencioso de Daphne, pequeña sonrisa que se amplía sin reírse, azul de ojos y pelo húmedo. Su posición no cambia todavía.\n\n\nVIÑETA 3. Gran panorámica larga de la terraza. Blaise de pie se abre emocionalmente en un globo amplio. Dar espacio a las cinco frases, letra grande que queda completa, cola apunta a Blaise de camisa marfil. Ella escucha de pie en la misma puerta, lejos un paso, ojos claros, vestuario completo sin midriff.\nBlaise dice «Cuando pienso en mi casa, pienso en ti y en Arianna. Cuando hago planes, ustedes ya están dentro. Valentina no tiene un lugar en ninguna de esas cosas y no necesito compararte con ella para saberlo. Te quiero a ti. Hoy me comporté como un tonto y entiendo que estés enfadada, pero nada de lo que ocurrió antes de conocerte cambia la vida que quiero contigo.»\n\nVIÑETA 4. Blaise dice una frase corta con gesto leve, globo propio. Ella baja la mirada sin bajar del umbral. Sin relojes.\nBlaise dice «Estoy bastante seguro de que mi minuto terminó.»\n\nVIÑETA 5. Daphne responde con un globo corto y una sonrisa que empieza a aflorar. Retrato desde ese mismo lugar, ambos hombros fuera de brazos cruzados.\nDaphne dice «Hace rato.»\n\nVIÑETA 6. Blaise, plano medio, un globo entero de pregunta con dos signos. Sin avanzar a través del marco todavía.\nBlaise dice «¿Eso significa que puedo entrar?»\n\nVIÑETA 7. Daphne contesta una frase completa vuelta hacia él, ojos, porte y pelo iguales. Colgante dorado pequeño.\nDaphne dice «Significa que has conseguido una explicación medianamente decente.»\n\nVIÑETA 8. Blaise responde con un globo breve, guiño de humor solamente en sonrisita; hojas, gafas y textura de ropa constantes.\nBlaise dice «Me encontraba bajo mucha presión.»\n\nVIÑETA 9. Plano ancho de cierre, Daphne da medio paso al costado dentro de su propio umbral y con una mano abre paso, mano natural de cinco dedos fuera de las bisagras. Blaise aún fuera, su cuerpo entero está de pie y su calzado pisa la terraza. Solo un pequeño globo de Daphne con la palabra y punto exactos.\nDaphne dice «Pasa.»\n\nNo trasladar la escena a otro cuarto ni añadir anillo. Mantener el parecido con el capítulo anterior y la luz y geometría especial del entorno. Preservar signos y frase larga, evitar cortes del cuerpo al borde del panel.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-6d3b7c1f-eff4-4305-b3f0-4c02b1b45a1e.png"
+        },
+        {
+          "name": "c13_p114_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-6d3b7c1f-eff4-4305-b3f0-4c02b1b45a1e.png"
+          ],
+          "prompt": "Editar la página 114 completa, solo viñeta 3 (la gran panorámica de la segunda fila). Quita enteramente el sillón crema y las dos mujeres sentadas que aparecen junto a la puerta de Daphne en ese panel. Su sillón está varias habitaciones atrás FUERA de lo que ve la cámara. En el hueco debe verse el piso continuo de losas claras que conduce hasta el marco de la puerta, y parte de la pared de piedra marfil. Dejar exactamente a Blaise a la izquierda y Daphne a la derecha en su umbral, rostros, manos y vestuario sin cambio; mantenlos en posición separados y no reemplaces el sillón por otros objetos. Reproduce el globo completo de Blaise en su misma posición con todas las palabras tal cual están. No alteres ninguna otra viñeta ni globo. Siguen nueve viñetas, ocho globos, la segunda silenciosa. Preserva acentos, puerta y lógica de la terraza.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-b05cd4d3-0474-46ed-be7f-2833dfd807c9.png"
+        },
+        {
+          "name": "c13_p114_redibujo12_v3.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-b05cd4d3-0474-46ed-be7f-2833dfd807c9.png"
+          ],
+          "prompt": "Conservar exactamente la página completa 114, todas las nueve viñetas y todos los globos y acentos. Único cambio en viñeta 3 (fila 2 panorámica): mueve la maceta de terracota que está en medio del paso a un lado, al filo de la fachada derecha, justo antes de la puerta de Daphne, como en los otros planos del mismo corredor. El centro del paso queda completamente libre y revestido de los mismos azulejos en perspectiva. Mantener intacto texto, rostros, D en el umbral, B a izquierda, ambas manos y distancia, baranda, macetas de las otras viñetas y fondo. No agregar muebles ni otra persona.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-fe3e8eb8-476a-47ea-b846-0f6cba2de27e.png"
+        }
+      ]
+    },
+    {
+      "page": 115,
+      "original": "paginas/c13-p115.webp",
+      "image": "paginas/c13-p115-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        670
+      ],
+      "summary": "Daphne hace entrar a Blaise para escuchar todos los detalles. A solas otra vez, Hermione pide a Pansy que sea honesta sin competir con el discurso de su amigo.",
+      "panels": [
+        {
+          "scene": "Blaise acaba de cruzar la puerta y desde el umbral ahora en el interior se vuelve hacia el sillón varios pasos atrás y levanta ambos pulgares con alivio. Adulto de piel oscura y rizos negros muy cortos. Al fondo DAPHNE habla desde dentro de su cuarto. Globo apunta a Daphne, lejos de la boca de Blaise, que no habla todavía.",
+          "dialogue": [
+            "Daphne: Ahora vas a explicarme qué ocurrió exactamente con Valentina."
+          ],
+          "sourceFragments": [
+            "Ahora vas a explicarme qué ocurrió exactamente con Valentina"
+          ]
+        },
+        {
+          "scene": "Blaise baja sus manos y gira la mirada dudosa hacia Daphne dentro. Solo un globo de pregunta con sus signos. Manga marfil, mismo pelo corto, hojita.",
+          "dialogue": [
+            "Blaise: ¿Qué parte?"
+          ],
+          "sourceFragments": [
+            "Qué parte"
+          ]
+        },
+        {
+          "scene": "Daphne da su respuesta breve desde su habitación y el marco al costado. Cierra la puerta inmediatamente después. Ropa turquesa de una pieza, azul de iris, pelo rubio, dorado del colgante.",
+          "dialogue": [
+            "Daphne: Todas."
+          ],
+          "sourceFragments": [
+            "Todas."
+          ]
+        },
+        {
+          "scene": "Silencio. En primer plano el sillón de hierro y crema, Hermione izquierda y Pansy derecha lado a lado mirando por el corredor. A DOS CUARTOS de distancia vemos las puertas claras de Daphne ahora cerradas. Solo un sillón y una pareja, no Blaise y Daphne visibles a través de vidrios y cortinas."
+        },
+        {
+          "scene": "Pansy gira de vuelta y habla de Blaise con humor seco. Retrato de hombros, mandíbula delgada angular, bob negro, pinza anatómica izquierda, ojos verdes sobre gafas bajas. Un globo exacto.",
+          "dialogue": [
+            "Pansy: Probablemente no salga vivo de esa habitación."
+          ],
+          "sourceFragments": [
+            "Probablemente no salga vivo de esa habitación."
+          ]
+        },
+        {
+          "scene": "Hermione replica con sonrisa leve, pecas y moño, ojos marrones, zafiro azul. Un globo exacto.",
+          "dialogue": [
+            "Hermione: Tú no estabas en una posición mucho mejor hace unos minutos."
+          ],
+          "sourceFragments": [
+            "Tú no estabas en una posición mucho mejor hace unos minutos"
+          ]
+        },
+        {
+          "scene": "Pansy deja salir una risa y recuesta nuca en su propio cojín, mira al cielo sobre el mar ya con vetas leves de melocotón, vestuario negro y crema. Globo con una sola frase íntegra.",
+          "dialogue": [
+            "Pansy: Siento que cualquier cosa que diga ahora va a sonar bastante pobre después del discurso de Blaise."
+          ],
+          "sourceFragments": [
+            "Siento que cualquier cosa que diga ahora va a sonar bastante pobre después del discurso de Blaise."
+          ]
+        },
+        {
+          "scene": "Plano medio de ambas adultas, Hermione responde mirando a Pansy, rostro próximo sin tocar. Un globo grande con las dos frases completas. Mantener anatomía, pecas, ojos y las texturas y el verde oliva. Pansy permanece a derecha.",
+          "dialogue": [
+            "Hermione: No necesitas escalar tres pisos ni decirme que quieres que sea la mujer con la que quieres pasar el resto de tu vida desde una terraza. Solo tienes que ser honesta."
+          ],
+          "sourceFragments": [
+            "No necesitas escalar tres pisos ni decirme que quieres que sea la mujer con la que quieres pasar el resto de tu vida desde una terraza. Solo tienes que ser honesta."
+          ]
+        },
+        {
+          "scene": "Silencio. Pansy mira primero hacia la puerta lejana, luego baja sus ojos verdes hacia sus manos en su propio regazo al escuchar lo de la honestidad. Las manos pueden quedar fuera del encuadre. Hermione espera en el extremo izquierdo. Cielo cálido sutil."
+        }
+      ],
+      "actualPanelCount": 9,
+      "transcript": "Capítulo 13 · 115\n\nDaphne hace entrar a Blaise para escuchar todos los detalles. A solas otra vez, Hermione pide a Pansy que sea honesta sin competir con el discurso de su amigo.\nDaphne: Ahora vas a explicarme qué ocurrió exactamente con Valentina.\nBlaise: ¿Qué parte?\nDaphne: Todas.\nPansy: Probablemente no salga vivo de esa habitación.\nHermione: Tú no estabas en una posición mucho mejor hace unos minutos.\nPansy: Siento que cualquier cosa que diga ahora va a sonar bastante pobre después del discurso de Blaise.\nHermione: No necesitas escalar tres pisos ni decirme que quieres que sea la mujer con la que quieres pasar el resto de tu vida desde una terraza. Solo tienes que ser honesta.",
+      "review": "PDF670 cotejado. Siete globos íntegros y dos pausas. Blaise levanta ambos pulgares de regreso tras cruzar; Daphne habla desde su cuarto y cierra. El sillón sigue a distancia y el cielo pasa suavemente a tonos de fin de tarde. Hermione recupera sus gafas en último plano, con pecas, moño y zafiro. Pansy conserva su cara angular, bob y pinza izquierda.",
+      "reviewDate": "2026-11-28",
+      "sha256": "2757078f7d24ed969a086e6661805e51c8a1d626f602d7e7a38053a0e11c41ed",
+      "masterSha256": "a0ae75d241804676c2f80bf6085a604003008dbbbcc3555b8557df70b6c713f8",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p115-redibujo12-v2.png",
+      "selectedAttempt": "c13_p115_redibujo12_v2.json",
+      "ocrMissingCandidates": [
+        "cualquier"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p115_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p112-redibujo12-v1.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p108-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 115». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismos Blaise y Daphne, pelo, bañador de una pieza, camisa, piedra y madera de su puerta\nImagen 2: mismo sillón, poses de Hermione a izquierda y Pansy derecha sentadas cerca, joyas en izquierdas, vestuario y pañuelo correcto\nImagen 3: rasgos de la pareja adulta y acabado del capítulo 12, continuar gestos y luz con la escena de Amalfi, no copiar el interior de Navidad\nImagen 4: Blaise y Daphne arriba a derecha para pelo corto y rostros del capítulo 12\n\nESCENA. PDF664–665. Alta terraza de piedra marfil de Amalfi y corredor comunicado con la habitación de Daphne dos puertas más adelante por la misma fachada. Mar mediterráneo azul, una sola baranda, toldo marfil, romero en maceta a la derecha del sillón de hierro oscuro y cojines crema. Manejar contraluz cálida parecida a las páginas 102–103 y el acabado narrativo del capítulo 12. Hermione y Pansy siguen juntas y próximas en el sillón. La luz del cielo sobre el mar comienza a pasar de azul de tarde a azul con vetas muy suaves de melocotón cuando Daphne cierra su puerta. Hermione viste bañador oliva opaco y pareo crema sobre rodillas recogidas, sus pecas, moño de rizos castaños, ojos marrones, gafas negras bajas, un zafiro y un único halo de diamante en anular izquierdo. Pansy conserva el bob negro angular hasta mandíbula, pinza dorada izquierda, ojos verdes, gafas negras bajas, camisa negra de lino y shorts crema, ningún anillo, pulsera fina izquierda H/R/P. Blaise viste camisa marfil de lino arrugada, pantalón marino, mocasines crema. Adulto de tez oscura, cejas expresivas, rizos negros apretados muy cortos y gafas bajas; una sola hojita pequeña de romero en su sien derecha como en 103. Daphne es adulta de ojos azul vivo y rostro reconocible de 12-02, ondas rubias largas húmedas, bañador opaco turquesa, pareo turquesa atado en su cintura y fino colgante dorado circular. Madera clara y dos hojas de vidrio, visillo marfil tras la puerta de Daphne, vieja lámpara negra y bougainvillea enraizada al costado de la fachada. Mismos cuatro personajes sin adultos o niños adicionales.\n\nMAQUETACIÓN. Nueve viñetas. Fila 1 tres retratos puerta (34/33/33). Fila 2 panorámica silenciosa con la puerta cerrada lejos del sofá. Fila 3 tres retratos. Filas 4 y 5 panorámicas de ambas, la segunda silenciosa. Siete globos exactos.\n\nVIÑETA 1. Blaise acaba de cruzar la puerta y desde el umbral ahora en el interior se vuelve hacia el sillón varios pasos atrás y levanta ambos pulgares con alivio. Adulto de piel oscura y rizos negros muy cortos. Al fondo DAPHNE habla desde dentro de su cuarto. Globo apunta a Daphne, lejos de la boca de Blaise, que no habla todavía.\nDaphne dice «Ahora vas a explicarme qué ocurrió exactamente con Valentina.»\n\nVIÑETA 2. Blaise baja sus manos y gira la mirada dudosa hacia Daphne dentro. Solo un globo de pregunta con sus signos. Manga marfil, mismo pelo corto, hojita.\nBlaise dice «¿Qué parte?»\n\nVIÑETA 3. Daphne da su respuesta breve desde su habitación y el marco al costado. Cierra la puerta inmediatamente después. Ropa turquesa de una pieza, azul de iris, pelo rubio, dorado del colgante.\nDaphne dice «Todas.»\n\nVIÑETA 4. Silencio. En primer plano el sillón de hierro y crema, Hermione izquierda y Pansy derecha lado a lado mirando por el corredor. A DOS CUARTOS de distancia vemos las puertas claras de Daphne ahora cerradas. Solo un sillón y una pareja, no Blaise y Daphne visibles a través de vidrios y cortinas.\n\n\nVIÑETA 5. Pansy gira de vuelta y habla de Blaise con humor seco. Retrato de hombros, mandíbula delgada angular, bob negro, pinza anatómica izquierda, ojos verdes sobre gafas bajas. Un globo exacto.\nPansy dice «Probablemente no salga vivo de esa habitación.»\n\nVIÑETA 6. Hermione replica con sonrisa leve, pecas y moño, ojos marrones, zafiro azul. Un globo exacto.\nHermione dice «Tú no estabas en una posición mucho mejor hace unos minutos.»\n\nVIÑETA 7. Pansy deja salir una risa y recuesta nuca en su propio cojín, mira al cielo sobre el mar ya con vetas leves de melocotón, vestuario negro y crema. Globo con una sola frase íntegra.\nPansy dice «Siento que cualquier cosa que diga ahora va a sonar bastante pobre después del discurso de Blaise.»\n\nVIÑETA 8. Plano medio de ambas adultas, Hermione responde mirando a Pansy, rostro próximo sin tocar. Un globo grande con las dos frases completas. Mantener anatomía, pecas, ojos y las texturas y el verde oliva. Pansy permanece a derecha.\nHermione dice «No necesitas escalar tres pisos ni decirme que quieres que sea la mujer con la que quieres pasar el resto de tu vida desde una terraza. Solo tienes que ser honesta.»\n\nVIÑETA 9. Silencio. Pansy mira primero hacia la puerta lejana, luego baja sus ojos verdes hacia sus manos en su propio regazo al escuchar lo de la honestidad. Las manos pueden quedar fuera del encuadre. Hermione espera en el extremo izquierdo. Cielo cálido sutil.\n\n\nGesto de pulgares con dos manos distintas y cinco dedos naturales cada una. Globo primero de Daphne. Nada de recuerdos impresos o ilustrados. Conservar el diseño del capítulo 12 con la progresión de luz del PDF.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-eeee93ec-2a6d-47e4-801d-7a13d29d4c62.png"
+        },
+        {
+          "name": "c13_p115_redibujo12_v2.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-eeee93ec-2a6d-47e4-801d-7a13d29d4c62.png"
+          ],
+          "prompt": "Conservar la página 115 íntegra. Modificar únicamente el rostro de Hermione (mujer de la izquierda con moño) en la última viñeta sin texto: llevar allí sus mismas gafas de sol estrechas RECTANGULARES negras puestas en la parte baja del puente de la nariz, una lente negra visible claramente en ese perfil y patilla que continúa hasta su oreja, con los ojos cerrados por encima. Copia misma forma y escala de sus gafas de la viñeta anterior, en la cuarta fila. Su lóbulo debe estar desnudo. Mantén su gesto, pecas, pelo, zafiro, toda la posición del cuerpo y pinza y gafas propias de Pansy al lado. No tocar textos exactos, acentos, nueve viñetas, cuerpos de los otros ni ninguna letra. Solo reponer la montura y lente sobre la nariz y que estén unidas a la patilla corta, de modo natural.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3ad9ed2d-c16b-4e17-8adb-780d976c931c.png"
+        }
+      ]
+    },
+    {
+      "page": 116,
+      "original": "paginas/c13-p116.webp",
+      "image": "paginas/c13-p116-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        671
+      ],
+      "summary": "Pansy empieza a explicar que imagina a Hermione en todos sus planes, más allá de casarse algún día. Hermione escucha sin interrumpir.",
+      "panels": [
+        {
+          "scene": "Pansy le dice lo que siente, baja la vista mirándola de soslayo en su extremo derecho, Pansy globo cola a derecha. Hermione escucha a izquierda, collar azul y pecas.",
+          "dialogue": [
+            "Pansy: El problema es que sí quiero que seas la única mujer con la que pase el resto de mi vida."
+          ],
+          "sourceFragments": [
+            "El problema es que sí quiero que seas la única mujer con la que pase el resto de mi vida."
+          ]
+        },
+        {
+          "scene": "Pausa sin texto, Hermione gira hacia ella, Pansy le sostiene un instante la mirada y vuelve los ojos al mar. Contraplano cercano de cada rostro, sin moverlas de asiento."
+        },
+        {
+          "scene": "Hermione explica tranquilamente, expresión abierta en plano de visión a izquierda; dos oraciones completas, globo holgado, cola hacia Hermione. Pansy derecha escucha.",
+          "dialogue": [
+            "Hermione: Me refiero a que no necesitas decir nada extremadamente romántico para que te crea. Es mucho más fácil cuando dejas que tus pensamientos fluyan."
+          ],
+          "sourceFragments": [
+            "Me refiero a que no necesitas decir nada extremadamente romántico para que te crea. Es mucho más fácil cuando dejas que tus pensamientos fluyan."
+          ]
+        },
+        {
+          "scene": "Pansy responde con una frase de humor breve y algo cansada, retrato propio con nariz y mandíbula de 12 y ojo verde almendrado. Un globo.",
+          "dialogue": [
+            "Pansy: También es mucho más fácil cuando no eres yo."
+          ],
+          "sourceFragments": [
+            "También es mucho más fácil cuando no eres yo."
+          ]
+        },
+        {
+          "scene": "Silencio. Hermione suspira divertida y espera. Sutil movimiento de cabeza de Pansy para buscar palabras. Planos de hombros y textiles, misma posición."
+        },
+        {
+          "scene": "Plano panorámico de las dos caras y globos de Pansy. Todo el largo discurso de cuatro frases en un globo alto sin recortar, la cola inequívocamente hacia Pansy. Ambas sentadas, mirada hacia adelante o mutuamente según sus posiciones previas. No dibujar Hogwarts o la casa en el presente.",
+          "dialogue": [
+            "Pansy: Sí quiero que seas la única mujer con la que pase el resto de mi vida. Sé que ya hablamos de casarnos como si fuera algo que va a ocurrir algún día, pero no me refiero únicamente a eso. No sé en qué momento empecé a pensar en cada cosa que quiero hacer y a encontrarte dentro. Después de Hogwarts, en mi casa, durante las vacaciones o dentro de cualquier plan absurdo que todavía no hemos inventado."
+          ],
+          "sourceFragments": [
+            "Sí quiero que seas la única mujer con la que pase el resto de mi vida",
+            "Sé que ya hablamos de casarnos como si fuera algo que va a ocurrir algún día, pero no me refiero únicamente a eso. No sé en qué momento empecé a pensar en cada cosa que quiero hacer y a encontrarte dentro. Después de Hogwarts, en mi casa, durante las vacaciones o dentro de cualquier plan absurdo que todavía no hemos inventado."
+          ]
+        },
+        {
+          "scene": "Pansy mira de nuevo al mar y deja escapar risita pequeña sin texto. Hermione la mira sin hablar; no contacto ni ojos cambiados de color. Tiempo calmo."
+        },
+        {
+          "scene": "Último globo de Pansy con sus tres frases completas. Ella se gira de nuevo hacia Hermione, tierna y seria. Hermione cambia a expresión conmovida. La misma terraza, solo estas dos mujeres, sin texto adicional.",
+          "dialogue": [
+            "Pansy: Es irónico. Estuvimos en el mismo castillo durante casi siete años y conseguí pasar buena parte de ellos sin conocerte. Ahora no puedo imaginar un solo lugar en el que quiera estar si tú no estás ahí."
+          ],
+          "sourceFragments": [
+            "Es irónico. Estuvimos en el mismo castillo durante casi siete años y conseguí pasar buena parte de ellos sin conocerte. Ahora no puedo imaginar un solo lugar en el que quiera estar si tú no estás ahí."
+          ]
+        }
+      ],
+      "actualPanelCount": 8,
+      "transcript": "Capítulo 13 · 116\n\nPansy empieza a explicar que imagina a Hermione en todos sus planes, más allá de casarse algún día. Hermione escucha sin interrumpir.\nPansy: El problema es que sí quiero que seas la única mujer con la que pase el resto de mi vida.\nHermione: Me refiero a que no necesitas decir nada extremadamente romántico para que te crea. Es mucho más fácil cuando dejas que tus pensamientos fluyan.\nPansy: También es mucho más fácil cuando no eres yo.\nPansy: Sí quiero que seas la única mujer con la que pase el resto de mi vida. Sé que ya hablamos de casarnos como si fuera algo que va a ocurrir algún día, pero no me refiero únicamente a eso. No sé en qué momento empecé a pensar en cada cosa que quiero hacer y a encontrarte dentro. Después de Hogwarts, en mi casa, durante las vacaciones o dentro de cualquier plan absurdo que todavía no hemos inventado.\nPansy: Es irónico. Estuvimos en el mismo castillo durante casi siete años y conseguí pasar buena parte de ellos sin conocerte. Ahora no puedo imaginar un solo lugar en el que quiera estar si tú no estás ahí.",
+      "review": "PDF671 cotejado. Cinco globos completos con los extensos parlamentos de Pansy y tres pausas. Sigue la luz del anochecer que empieza en 115. Los rostros, ojos almendrados verdes y bob de Pansy, pecas, moño y zafiro de Hermione, vestuario y sillón corresponden a sus referencias.",
+      "reviewDate": "2026-11-28",
+      "sha256": "91ed7f6f9bbf76df8e59b0dcd8a13c629d05d49d7c8c1b886cd966c8bc575012",
+      "masterSha256": "ea62803251195fa64db0f3e6b783a4bc663a78348972ce4c1f4e663172103418",
+      "workingMaster": ".local/maestros/capitulo-13-redibujo-desde-pdf/c13-p116-redibujo12-v1.png",
+      "selectedAttempt": "c13_p116_redibujo12_v1.json",
+      "ocrMissingCandidates": [
+        "fluyan"
+      ],
+      "attempts": [
+        {
+          "name": "c13_p116_redibujo12_v1.json",
+          "tool": "ImageGen integrada",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p108-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp"
+          ],
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 116». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismos rostros, indumentaria, joyas y cercanía de este sillón en Amalfi. Usar el ángulo de cada postura sin copiar letras\nImagen 2: forma de los rostros de Hermione y Pansy, textura del arte y expresión del capítulo 12, sin copiar atuendo ni ambiente\nImagen 3: silueta de bob negro y rostro angular de Pansy viñetas de abajo, y brunette de arriba izquierda; solo la identidad y acabado\n\nESCENA. PDF671. Continúa la conversación de las dos mujeres adultas en la terraza alta de Amalfi. Ambas en el mismo sillón de hierro oscuro con volutas y cojines crema, Hermione a izquierda y Pansy a derecha, cerca. Cielo de fin de tarde con muy suaves tonos melocotón donde el azul se acerca al horizonte, sin sol grande. Mar mediterráneo y veleros lejanos al fondo, una sola baranda de piedra marfil, una maceta de romero a la derecha, toldo y visillo crema. Hermione conserva piel con pecas definidas, ojos castaños, moño apretado de rizos castaños, gafas rectangulares negras bajas, bañador oliva opaco, pareo sobre rodillas, zafiro y único halo en anular izquierdo. Pansy de mandíbula ANGULAR estrecha, ojos almendrados verdes, bob negro asimétrico liso rozando barbilla, pinza dorada en su izquierda, gafas negras bajas, camisa negra de lino de cuello opaca y shorts crema, solo pulsera fina H R P izquierda, ningún anillo. Solo ellas dos sentadas, siguen viendo la conversación desde el presente.\n\nMAQUETACIÓN. Ocho viñetas. Fila 1 y fila 2 dos viñetas. Fila 3 una panorámica breve silenciosa. Fila 4 una panorama alta con globos largos cómodos. Fila 5 panorámica estrecha silenciosa. Fila 6 panorámica de cierre. Cinco globos exactos y tres pausas silenciosas.\n\nVIÑETA 1. Pansy le dice lo que siente, baja la vista mirándola de soslayo en su extremo derecho, Pansy globo cola a derecha. Hermione escucha a izquierda, collar azul y pecas.\nPansy dice «El problema es que sí quiero que seas la única mujer con la que pase el resto de mi vida.»\n\nVIÑETA 2. Pausa sin texto, Hermione gira hacia ella, Pansy le sostiene un instante la mirada y vuelve los ojos al mar. Contraplano cercano de cada rostro, sin moverlas de asiento.\n\n\nVIÑETA 3. Hermione explica tranquilamente, expresión abierta en plano de visión a izquierda; dos oraciones completas, globo holgado, cola hacia Hermione. Pansy derecha escucha.\nHermione dice «Me refiero a que no necesitas decir nada extremadamente romántico para que te crea. Es mucho más fácil cuando dejas que tus pensamientos fluyan.»\n\nVIÑETA 4. Pansy responde con una frase de humor breve y algo cansada, retrato propio con nariz y mandíbula de 12 y ojo verde almendrado. Un globo.\nPansy dice «También es mucho más fácil cuando no eres yo.»\n\nVIÑETA 5. Silencio. Hermione suspira divertida y espera. Sutil movimiento de cabeza de Pansy para buscar palabras. Planos de hombros y textiles, misma posición.\n\n\nVIÑETA 6. Plano panorámico de las dos caras y globos de Pansy. Todo el largo discurso de cuatro frases en un globo alto sin recortar, la cola inequívocamente hacia Pansy. Ambas sentadas, mirada hacia adelante o mutuamente según sus posiciones previas. No dibujar Hogwarts o la casa en el presente.\nPansy dice «Sí quiero que seas la única mujer con la que pase el resto de mi vida. Sé que ya hablamos de casarnos como si fuera algo que va a ocurrir algún día, pero no me refiero únicamente a eso. No sé en qué momento empecé a pensar en cada cosa que quiero hacer y a encontrarte dentro. Después de Hogwarts, en mi casa, durante las vacaciones o dentro de cualquier plan absurdo que todavía no hemos inventado.»\n\nVIÑETA 7. Pansy mira de nuevo al mar y deja escapar risita pequeña sin texto. Hermione la mira sin hablar; no contacto ni ojos cambiados de color. Tiempo calmo.\n\n\nVIÑETA 8. Último globo de Pansy con sus tres frases completas. Ella se gira de nuevo hacia Hermione, tierna y seria. Hermione cambia a expresión conmovida. La misma terraza, solo estas dos mujeres, sin texto adicional.\nPansy dice «Es irónico. Estuvimos en el mismo castillo durante casi siete años y conseguí pasar buena parte de ellos sin conocerte. Ahora no puedo imaginar un solo lugar en el que quiera estar si tú no estás ahí.»\n\nRespetar «Sé», «sé», «tú», «Sí», «Ahí» en la puntuación y ortografía del guion. Pansy tiene la estructura angular del capítulo 12, sin ojos redondos ni nariz genérica, y Hermione pecas y rizos definidos. Contraste suave de la puesta de sol.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "master": "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3d106274-55ee-42af-ad76-250b87057669.png"
+        }
+      ]
+    }
+  ]
+}
