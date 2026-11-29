@@ -355,3 +355,14 @@ La extensión prevista es de unas **180 ilustraciones**, una estimación provisi
 | 128 | 686 | Pansy ensaya una disculpa con peces de luz. Robin se ríe desde el regazo de Eirena y trata de alcanzar una pequeña esfera verde. |
 
 [Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-125-128.json).
+
+## Páginas 129–132
+
+| Página | Fuente PDF | Escena |
+| --- | --- | --- |
+| 129 | 686–687 | Robin acepta volver a los brazos de Pansy. Se reconcilian al lado de Hermione y Eirena, mientras las últimas luces del hechizo se apagan. |
+| 130 | 687–688 | A la mañana siguiente, Pansy elige tres conjuntos a juego y viste a Robin, mientras Hermione descubre la coincidencia de colores. |
+| 131 | 688 | Hermione elige el primer conjunto. Se recoge el pelo, se vuelve a poner el anillo y Pansy le besa la mano al pie del tocador. |
+| 132 | 688–689 | Daphne y Astoria descubren que sus vestidos claros son demasiado parecidos. Pansy evalúa los dos y las dos hermanas suben a cambiarse. |
+
+[Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-129-132.json).

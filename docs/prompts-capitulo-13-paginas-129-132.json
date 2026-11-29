@@ -1,0 +1,487 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "date": "2026-11-28",
+  "tool": "ImageGen integrada",
+  "sourcePdf": "E:\\2_Parkison_y_Medio\\cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "illustratedBlock": [
+    129,
+    132
+  ],
+  "chapterComplete": false,
+  "pages": [
+    {
+      "page": 129,
+      "image": "paginas/c13-p129-redibujo12-v4.webp",
+      "sourcePdfPages": [
+        686,
+        687
+      ],
+      "summary": "Robin acepta volver a los brazos de Pansy. Se reconcilian al lado de Hermione y Eirena, mientras las últimas luces del hechizo se apagan.",
+      "panels": [
+        {
+          "scene": "Robin se ríe ante la pequeña esfera verde que rebota junto a su mano. Se inclina hacia delante desde el regazo de Eirena, con el cuerpo y cabeza apoyados por ella. Rizos y piel naturales."
+        },
+        {
+          "scene": "Hermione sigue al lado del sillón, blusa salvia y pantalón crema, ve las luces con gesto divertido. Un globo claro.",
+          "dialogue": [
+            "Hermione: Eso sigue siendo un soborno."
+          ],
+          "sourceFragments": [
+            "Eso sigue siendo un soborno."
+          ]
+        },
+        {
+          "scene": "Pansy enseña su varita con su mano derecha lisa de reojo y replica con un globo; acaba el gesto, baja o guarda la varita para dejar libres ambas manos.",
+          "dialogue": [
+            "Pansy: Es una disculpa con apoyo visual."
+          ],
+          "sourceFragments": [
+            "Es una disculpa con apoyo visual."
+          ]
+        },
+        {
+          "scene": "Pansy recoge al bebé con ambos brazos, sostiene la espalda y base del cuerpo. Eirena comienza a soltarlo después de que Pansy ya tiene apoyo. El único Robin se acomoda con dos manos pequeñas sobre los hombros de su madre y todavía mira las luces. No se cae ni flota."
+        },
+        {
+          "scene": "Pansy ya de pie lo sostiene bien contra su pecho y se inclina para besarle una mejilla. Su rostro propio, la cabeza del único bebé y su abrigo crema, dedos reales. Globo de Pansy dirigido a Robin.",
+          "dialogue": [
+            "Pansy: Sabía que podíamos resolverlo como adultos."
+          ],
+          "sourceFragments": [
+            "Sabía que podíamos resolverlo como adultos."
+          ]
+        },
+        {
+          "scene": "Eirena toma la copa de la mesa baja y mira sonriente a su hija y nieto; vuelve un momento la mirada a Hermione. Rojo terracota y un pequeño pendiente azul de gota. Una frase completa.",
+          "dialogue": [
+            "Eirena: Me alegra que hayan resuelto sus diferencias con tanta madurez."
+          ],
+          "sourceFragments": [
+            "Me alegra que hayan resuelto sus diferencias con tanta madurez."
+          ]
+        },
+        {
+          "scene": "Pansy está erguida sosteniendo bien a Robin. Él mira hacia Hermione por encima de su hombro y alarga una mano real. Hermione toma los dedos pequeños y besa los nudillos, después le habla a Pansy. Globo de Hermione.",
+          "dialogue": [
+            "Hermione: No esperes que un par de peces te salven la próxima vez."
+          ],
+          "sourceFragments": [
+            "No esperes que un par de peces te salven la próxima vez."
+          ]
+        },
+        {
+          "scene": "Pansy con el único Robin todavía en brazos mira a Hermione con cariño. Afro inexistente, bob anguloso y pinza propia. Un globo preciso.",
+          "dialogue": [
+            "Pansy: Contigo tendría que esforzarme mucho más."
+          ],
+          "sourceFragments": [
+            "Contigo tendría que esforzarme mucho más."
+          ]
+        },
+        {
+          "scene": "Plano final en esa sala. Hermione sonríe y besa en la mejilla a Pansy. Pansy sigue sosteniendo al bebé de espaldas orientado a Hermione, manos adultas bajo pelvis y espalda, Eirena al fondo. Lámpara acogedora; cartela editorial de cierre.",
+          "caption": "El apellido Visconti no volvió a pronunciarse durante el resto de las vacaciones.",
+          "sourceFragments": [
+            "El apellido Visconti no volvió a pronunciarse durante el resto de las vacaciones."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 129\n\nRobin acepta volver a los brazos de Pansy. Se reconcilian al lado de Hermione y Eirena, mientras las últimas luces del hechizo se apagan.\nHermione: Eso sigue siendo un soborno.\nPansy: Es una disculpa con apoyo visual.\nPansy: Sabía que podíamos resolverlo como adultos.\nEirena: Me alegra que hayan resuelto sus diferencias con tanta madurez.\nHermione: No esperes que un par de peces te salven la próxima vez.\nPansy: Contigo tendría que esforzarme mucho más.\nNarración: El apellido Visconti no volvió a pronunciarse durante el resto de las vacaciones.",
+      "actualPanelCount": 9,
+      "review": "Caras de 12-06/85/86/93, diálogo y cartela exactos. Gorro y escala humana de Robin iguales a 128. Transferencia a Pansy visible. Mano que besa nudillos lisa, cadena única de Pansy del lado izquierdo y antebrazo de apoyo.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p129-redibujo12-v4.png",
+      "sha256": "9ba2e84d958dd97fb5f6d1ee16e0b612c8bfaba8a3fb80a515ede79bd0ab6b9c",
+      "masterSha256": "df7a48d616a27d8dc9448c8fe9b6b8683ffc944f5c5ac8d3d8c5ecc0281989e9",
+      "ocrMissingCandidates": [
+        "sigue",
+        "siendo",
+        "soborno",
+        "disculpa",
+        "apoyo",
+        "visual"
+      ],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 129». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: continuidad inmediata al inicio, sala privada, mismos personajes, Eirena sostiene al único Robin, peces de luz y esfera verde.\nImagen 2: exactos rostros y ropas de Hermione y Pansy, no mostrar dormitorio\nImagen 3: proporciones y diseño de Robin como bebé humano con piel y pies naturales, relación familiar y acabado del capítulo 12; no copiar elefante ni ropa de Navidad\n\nESCENA. PDF685–686. Noche tranquila en una sala privada pequeña de la villa de Amalfi. Mármol y piedra marfil, molduras simples, ventana a jardín profundo azul y cortinas crema, entrada detrás, sillón o sofá de nogal oscuro con cojines crema y dos almohadones azul mediterráneo, alfombra de lino arenoso con borde azul discreto, luz cálida de una lámpara de latón y lámpara de mesa, una copa sobre mesa baja de nogal junto a Eirena, mesa sin otros invitados. Eirena adulta de unos cincuenta años, ojos verdes, cara madura claramente distinta de su hija, pelo negro ondulado recogido, pendientes azules de gota, brazaletes dorados del texto y mismo vestido terracota aprobado. Robin es bebé pequeño humano, piel natural y proporción real de bebé, ojos verdes, rizos castaños, mismo gorrito de capitán azul marino de ancla dorada y ropa crema bajo la manta crema suelta que le deja libres manos y pies. Eirena lo tiene al principio en su regazo. En viñeta 4 pasa a Pansy una sola vez, Pansy lo sostiene de ahí al final con mano en espalda y la otra bajo su base. Pansy adulta de rostro anguloso, ojos verdes de almendra, bob negro estricto a mandíbula, pinza izquierda, lino marfil de cuello con botones altos abiertos, shorts oscuros. Derecha desnuda, una cadena fina de oro blanco H R P en muñeca izquierda, ningún anillo ni pendiente ni gafas. Hermione adulta de cara con pecas y rizos castaños recogidos, ojos marrones, blusa de lino salvia y pantalón crema, zafiro al cuello y un halo claro en anular izquierdo. Orejas y muñecas desnudas, sin gafas. Rostros y acabado narrativo de capítulo 12.\n\nMAQUETACIÓN. Nueve viñetas. Fila 1 tres con juegos dorados y verdes, solo dos globos. Fila 2 dos planos de transferencia y Pansy con Robin. Fila 3 tres de conversación; fila final una panorámica. Seis globos exactos, dos pausas silenciosas y la cartela final.\n\nVIÑETA 1. Robin se ríe ante la pequeña esfera verde que rebota junto a su mano. Se inclina hacia delante desde el regazo de Eirena, con el cuerpo y cabeza apoyados por ella. Rizos y piel naturales.\n\n\nVIÑETA 2. Hermione sigue al lado del sillón, blusa salvia y pantalón crema, ve las luces con gesto divertido. Un globo claro.\nHermione dice «Eso sigue siendo un soborno.»\n\nVIÑETA 3. Pansy enseña su varita con su mano derecha lisa de reojo y replica con un globo; acaba el gesto, baja o guarda la varita para dejar libres ambas manos.\nPansy dice «Es una disculpa con apoyo visual.»\n\nVIÑETA 4. Pansy recoge al bebé con ambos brazos, sostiene la espalda y base del cuerpo. Eirena comienza a soltarlo después de que Pansy ya tiene apoyo. El único Robin se acomoda con dos manos pequeñas sobre los hombros de su madre y todavía mira las luces. No se cae ni flota.\n\n\nVIÑETA 5. Pansy ya de pie lo sostiene bien contra su pecho y se inclina para besarle una mejilla. Su rostro propio, la cabeza del único bebé y su abrigo crema, dedos reales. Globo de Pansy dirigido a Robin.\nPansy dice «Sabía que podíamos resolverlo como adultos.»\n\nVIÑETA 6. Eirena toma la copa de la mesa baja y mira sonriente a su hija y nieto; vuelve un momento la mirada a Hermione. Rojo terracota y un pequeño pendiente azul de gota. Una frase completa.\nEirena dice «Me alegra que hayan resuelto sus diferencias con tanta madurez.»\n\nVIÑETA 7. Pansy está erguida sosteniendo bien a Robin. Él mira hacia Hermione por encima de su hombro y alarga una mano real. Hermione toma los dedos pequeños y besa los nudillos, después le habla a Pansy. Globo de Hermione.\nHermione dice «No esperes que un par de peces te salven la próxima vez.»\n\nVIÑETA 8. Pansy con el único Robin todavía en brazos mira a Hermione con cariño. Afro inexistente, bob anguloso y pinza propia. Un globo preciso.\nPansy dice «Contigo tendría que esforzarme mucho más.»\n\nVIÑETA 9. Plano final en esa sala. Hermione sonríe y besa en la mejilla a Pansy. Pansy sigue sosteniendo al bebé de espaldas orientado a Hermione, manos adultas bajo pelvis y espalda, Eirena al fondo. Lámpara acogedora; cartela editorial de cierre.\nCartela exacta: «El apellido Visconti no volvió a pronunciarse durante el resto de las vacaciones.»\n\nLa esfera se va apagando al pasar el bebé a su madre, no añadir hechizos nuevos. La copa pertenece a Eirena, ninguna joya extra en los otros. Mantener posiciones y un solo bebé. Al besar mejillas manos y rostro de Robin bien visibles con apoyo real.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p128-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p126-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-fc628e97-f06a-4006-a9c7-95a99e4d5433.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Retoque localizado de la página completa 129. Conserva nueve viñetas, seis globos y la cartela final EXACTOS. En panel 7, centro de la tercera fila, quita SOLO el anillo metal claro de la mano de Hermione que está junto a sus propios labios tomando los nudillos del bebé. Es su mano derecha, queda desnuda, dedo y uña naturales. Mantener dedos infantiles en apoyo, no mover mano ni el único bebé. Quita los puntos metálicos de pendiente en los lóbulos de Hermione de moño y Pansy de pelo negro. Eirena mantiene pendientes azules y sus brazaletes dorados. Mantener pulsera fina izquierda de Pansy, resto de manos y atuendo, forma de sus caras y bob, posición del bebé, cama inexistente, sillón y luz. Nada más cambia.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-fc628e97-f06a-4006-a9c7-95a99e4d5433.png"
+          ],
+          "generatedMaster": "exec-576a1bd8-aeff-4747-a9f7-efd7770df7ca.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 129». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Retratos recortados de viñetas publicadas del capítulo 12. Fuente prioritaria y exclusiva para geometría, ojos, edad, cabello y acabado de los rostros. Arriba dos perfiles de Hermione y Pansy, abajo Pansy, Robin y Eirena. No imitar ropa ni rotulación.\nImagen 2: Página publicada del capítulo 12, acabado y formas de caras de las dos adultas, sin suéteres ni objetos navideños.\nImagen 3: La secuencia justo anterior, toma solo la sala, la ropa, manos, accesorios correctos y origen de la esfera, rostro según imagen 1.\nImagen 4: Borrador de referencia para orden y contenido, exclusivamente para acción y cantidad de globos. No copiar rasgos de caras ni duplicar joyas.\n\nESCENA. PDF686–687. Noche tranquila en una sala privada pequeña de la villa de Amalfi. Mármol y piedra marfil, molduras simples, ventana a jardín profundo azul y cortinas crema, entrada detrás, sillón o sofá de nogal oscuro con cojines crema y dos almohadones azul mediterráneo, alfombra de lino arenoso con borde azul discreto, luz cálida de una lámpara de latón y lámpara de mesa, una copa sobre mesa baja de nogal junto a Eirena, mesa sin otros invitados. Eirena adulta de unos cincuenta años, ojos verdes, cara madura claramente distinta de su hija, pelo negro ondulado recogido, pendientes azules de gota, brazaletes dorados del texto y mismo vestido terracota aprobado. Robin es bebé pequeño humano, piel natural y proporción real de bebé, ojos verdes, rizos castaños, mismo gorrito de capitán azul marino de ancla dorada y ropa crema bajo la manta crema suelta que le deja libres manos y pies. Eirena lo tiene al principio en su regazo. En viñeta 4 pasa a Pansy una sola vez, Pansy lo sostiene de ahí al final con mano en espalda y la otra bajo su base. Pansy adulta de rostro anguloso, ojos verdes de almendra, bob negro estricto a mandíbula, pinza izquierda, lino marfil de cuello con botones altos abiertos, shorts oscuros. Derecha desnuda, una cadena fina de oro blanco H R P en muñeca izquierda, ningún anillo ni pendiente ni gafas. Hermione adulta de cara con pecas y rizos castaños recogidos, ojos marrones, blusa de lino salvia y pantalón crema, zafiro al cuello y un halo claro en anular izquierdo. Orejas y muñecas desnudas, sin gafas. Rostros y acabado narrativo de capítulo 12.\nReplicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nMAQUETACIÓN. Nueve viñetas secuenciales en 3 filas de 3, apenas un encabezado, márgenes finos. Reservar espacio a las seis citas completas y una cartela final. Variar encuadres, lectura inequívoca. Mismos colores y posición de ventana-lámpara-sillón de la anterior.\n\nVIÑETA 1. Robin se ríe ante la pequeña esfera verde que rebota junto a su mano. Se inclina hacia delante desde el regazo de Eirena, con el cuerpo y cabeza apoyados por ella. Rizos y piel naturales.\n\n\nVIÑETA 2. Hermione sigue al lado del sillón, blusa salvia y pantalón crema, ve las luces con gesto divertido. Un globo claro.\nHermione dice «Eso sigue siendo un soborno.»\n\nVIÑETA 3. Pansy enseña su varita con su mano derecha lisa de reojo y replica con un globo; acaba el gesto, baja o guarda la varita para dejar libres ambas manos.\nPansy dice «Es una disculpa con apoyo visual.»\n\nVIÑETA 4. Pansy recoge al bebé con ambos brazos, sostiene la espalda y base del cuerpo. Eirena comienza a soltarlo después de que Pansy ya tiene apoyo. El único Robin se acomoda con dos manos pequeñas sobre los hombros de su madre y todavía mira las luces. No se cae ni flota.\n\n\nVIÑETA 5. Pansy ya de pie lo sostiene bien contra su pecho y se inclina para besarle una mejilla. Su rostro propio, la cabeza del único bebé y su abrigo crema, dedos reales. Globo de Pansy dirigido a Robin.\nPansy dice «Sabía que podíamos resolverlo como adultos.»\n\nVIÑETA 6. Eirena toma la copa de la mesa baja y mira sonriente a su hija y nieto; vuelve un momento la mirada a Hermione. Rojo terracota y un pequeño pendiente azul de gota. Una frase completa.\nEirena dice «Me alegra que hayan resuelto sus diferencias con tanta madurez.»\n\nVIÑETA 7. Pansy está erguida sosteniendo bien a Robin. Él mira hacia Hermione por encima de su hombro y alarga una mano real. Hermione toma los dedos pequeños y besa los nudillos, después le habla a Pansy. Globo de Hermione.\nHermione dice «No esperes que un par de peces te salven la próxima vez.»\n\nVIÑETA 8. Pansy con el único Robin todavía en brazos mira a Hermione con cariño. Afro inexistente, bob anguloso y pinza propia. Un globo preciso.\nPansy dice «Contigo tendría que esforzarme mucho más.»\n\nVIÑETA 9. Plano final en esa sala. Hermione sonríe y besa en la mejilla a Pansy. Pansy sigue sosteniendo al bebé de espaldas orientado a Hermione, manos adultas bajo pelvis y espalda, Eirena al fondo. Lámpara acogedora; cartela editorial de cierre.\nCartela exacta: «El apellido Visconti no volvió a pronunciarse durante el resto de las vacaciones.»\n\nMantener vestido terracota y joya de gota azul solo en Eirena. Rasgos maternos con óvalo maduro y ceja fina, sin peinado juvenil idéntico a Hermione. Cuerpo de Robin apoyado, ocupa un lugar claro y único en cada etapa, con gorro de marino de todos los planos de la 128. Hermione toma dedos de Robin con mano derecha lisa en 7 y su anillo solo está en anular izquierdo. Portadoras inequívocas; la varita se recoge antes de tener libre ambas manos para cargarlo. Si el anillo no entra en encuadre, ningún reflejo aparece en otra mano. Bellas formas de manos humanas y cabeza de bebé en escala.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p086.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-b8a61eb2-ea8a-4ac2-832c-111f97b3e9a9.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-576a1bd8-aeff-4747-a9f7-efd7770df7ca.png"
+          ],
+          "generatedMaster": "exec-9e69dba5-5625-42c5-872b-8a19e59a2bcd.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Precision local edit. Preserve the chapter-12 likeness and the entire page as-is, all 9 panels, 6 exact Spanish balloons and final cartela. Only on panel 7, third row center, the one adult hand from Hermione near her chin gently holding Robin’s little hand must have ALL FINGERS BARE; erase the tiny thin silver loop on this hand near the middle of the panel, nothing else. Natural fingers and natural baby knuckles. Elsewhere preserve only Pansy's H R P chain on her left, right wand wrist bare, all other adult and infant anatomy exactly. Eirena chain and earrings and Hermione's blue pendant identical. Color, hats, wardrobe, lighting and background intact. Same original complete illustrated page, exact readable accents and margins.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9e69dba5-5625-42c5-872b-8a19e59a2bcd.png"
+          ],
+          "generatedMaster": "exec-68c1e503-c1dc-424b-95ca-33274121cadb.png"
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "image": "paginas/c13-p130-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        687,
+        688
+      ],
+      "summary": "A la mañana siguiente, Pansy elige tres conjuntos a juego y viste a Robin, mientras Hermione descubre la coincidencia de colores.",
+      "panels": [
+        {
+          "scene": "Panorámica de mañana en su dormitorio marfil. Tres conjuntos adultos completos discretos alineados sobre la cama, paleta verde, crema y marrón claro. Pansy se sienta cerca junto a Robin entre sus piernas con ambos pies apoyados sobre cama, lo sostiene al intentar abotonar su camisa crema con ribete verde oscuro. El bebé juega con el cinturón de Pansy. Hermione se detiene junto a ropa y no bloquea ventana."
+        },
+        {
+          "scene": "Hermione inspecciona las tres prendas y pregunta. Pansy responde desde el borde de cama con Robin. Dos globos en orden Pansy después de Hermione.",
+          "dialogue": [
+            "Hermione: ¿Por qué hay tres opciones?",
+            "Pansy: El clima puede cambiar."
+          ],
+          "sourceFragments": [
+            "¿Por qué hay tres opciones?",
+            "El clima puede cambiar."
+          ]
+        },
+        {
+          "scene": "Hermione mira al cielo limpio hacia las puertas abiertas y después a Pansy. Dos globos cortos, primero Hermione y después Pansy.",
+          "dialogue": [
+            "Hermione: No parece que vaya a hacerlo.",
+            "Pansy: Entonces tienes más posibilidades para elegir."
+          ],
+          "sourceFragments": [
+            "No parece que vaya a hacerlo.",
+            "Entonces tienes más posibilidades para elegir."
+          ]
+        },
+        {
+          "scene": "Plano de Pansy con blusa verde que deja hombros libres y pantalón lino crema, abotona a Robin, H mira las tres gamas. Pregunta y réplica cortas en orden.",
+          "dialogue": [
+            "Hermione: ¿Estamos combinando?",
+            "Pansy: No."
+          ],
+          "sourceFragments": [
+            "¿Estamos combinando?",
+            "No."
+          ]
+        },
+        {
+          "scene": "Primer plano de las dos y la ropa. Hermione hace la observación, Pansy contesta con aire inocente. Mostrar apuestas de color real, no cambiar la paleta.",
+          "dialogue": [
+            "Hermione: Los tres llevamos los mismos colores.",
+            "Pansy: Son colores distintos."
+          ],
+          "sourceFragments": [
+            "Los tres llevamos los mismos colores.",
+            "Son colores distintos."
+          ]
+        },
+        {
+          "scene": "Hermione sostiene una de las camisas verdes junto al hombro de Pansy para mostrar la coincidencia real de tono. Un globo de Hermione, sin nuevo accesorio.",
+          "dialogue": [
+            "Hermione: Son exactamente iguales."
+          ],
+          "sourceFragments": [
+            "Son exactamente iguales."
+          ]
+        },
+        {
+          "scene": "Pansy levanta a Robin un poco con manos por debajo de los brazos y pelvis apoyada según tamaño. Bebé sonríe con camisa ya abotonada, puños y cuello verde oscuro. Un solo globo de Pansy.",
+          "dialogue": [
+            "Pansy: Eso es una coincidencia."
+          ],
+          "sourceFragments": [
+            "Eso es una coincidencia."
+          ]
+        },
+        {
+          "scene": "Hermione vuelve la mirada con leve sonrisa divertida, solo una pregunta breve con signo.",
+          "dialogue": [
+            "Hermione: ¿Una coincidencia?"
+          ],
+          "sourceFragments": [
+            "¿Una coincidencia?"
+          ]
+        },
+        {
+          "scene": "Pansy con el bebé de nuevo asegurado en regazo, termina la conversación con un globo amplio de sus dos ideas. Hermione toma una decisión frente a los tres tejidos, sin cambio corporal en plano.",
+          "dialogue": [
+            "Pansy: Vístete, Granger. Blaise dijo que saldríamos en veinte minutos y eso significa que aparecerá en diez para apresurarnos."
+          ],
+          "sourceFragments": [
+            "Vístete, Granger. Blaise dijo que saldríamos en veinte minutos y eso significa que aparecerá en diez para apresurarnos."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 130\n\nA la mañana siguiente, Pansy elige tres conjuntos a juego y viste a Robin, mientras Hermione descubre la coincidencia de colores.\nHermione: ¿Por qué hay tres opciones?\nPansy: El clima puede cambiar.\nHermione: No parece que vaya a hacerlo.\nPansy: Entonces tienes más posibilidades para elegir.\nHermione: ¿Estamos combinando?\nPansy: No.\nHermione: Los tres llevamos los mismos colores.\nPansy: Son colores distintos.\nHermione: Son exactamente iguales.\nPansy: Eso es una coincidencia.\nHermione: ¿Una coincidencia?\nPansy: Vístete, Granger. Blaise dijo que saldríamos en veinte minutos y eso significa que aparecerá en diez para apresurarnos.",
+      "actualPanelCount": 9,
+      "review": "Cotejo directo de ambas adultas y Robin con los retratos publicados. Nueve viñetas y doce globos. Tres juegos doblados, ropa actual salvia/crema, camisa bebé de ribetes verdes y una pulsera izquierda. Hermione espera a ponerse el anillo.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p130-redibujo12-v3.png",
+      "sha256": "6973503ce326b9f871df0c423673829610a7386b3b9898e17a90c1ec9899cc8d",
+      "masterSha256": "0161ac36fbef20b46870304b26ad92d3c7b8c72a6030bc30e815be4334faf180",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 130». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismas dos adultas, rostros, joyas, sillón y dormitorio. Es la noche anterior, reemplazar indumentaria y luz con la de mañana del texto.\nImagen 2: Robin bebé humano y proporciones exactas, piel, pelo y ojos. Ahora nueva ropa de bebé y sin gorra, no usar hechizo de noche\nImagen 3: referencia directa de capítulo 12 de Hermione, Robin y Pansy, gestos y acabado natural de piel y tejido sin cuarto navideño\n\nESCENA. PDF687–688. A la mañana siguiente en el dormitorio privado de la villa de Amalfi. Cama grande de lino y cabecera crema, alfombra clara, tocador de madera clara con espejo vertical sencillo, puerta doble acristalada abierta hacia la terraza mediterránea, visillos finos crema, cielo limpio y sol dorado matutino entrando de lado. Mismo rostro, forma y dignidad de dos mujeres adultas del capítulo 12. Pansy bob negro ligeramente asimétrico a mandíbula, ojos verdes almendrados, mentón anguloso, única pinza dorada izquierda, blusa verde salvia opaca que deja los hombros al aire, pantalón largo lino crema de cintura y cinturón marrón delgado, única cadena finísima blanca H R P izquierda y dedos lisos, orejas desnudas. Hermione pecas, ojos marrones, zafiro único, rizos castaños humanos y expresivos. Tres conjuntos limpios de tonos verdes (incluido el mismo salvia de Pansy en el primero), lino crema y marrón claro sobre un costado de la cama, ningún cuarto puesto. Robin INFANTE HUMANO, pelo corto rizado castaño, iris verdes, manos y pies diminutos reales, mismo rostro de 12-85 sin gorrito esta mañana. Camisa crema con rayitas verde oscuro en cuello y cada puño, pequeño pantalón oliva, piel distinta de tejido. Tras calzarlo sus zapatitos son de cuero crema. Solo Eirena ausente esta mañana, hay dos adultas y un bebé. Mantener arquitectura, luz, tamaños y textura de lino. Hermione está al inicio con una bata sencilla opaca crema de día sobre su ropa, anudada y cubriente. Su único anillo todavía descansará en el tocador hasta 131, así que ambas manos de Hermione por el momento desnudas. No gafas puestas en estas figuras. Los zapatos del bebé aún no están colocados en este capítulo.\n\nMAQUETACIÓN. Nueve viñetas. Fila 1 panorámica silenciosa, filas 2 y 3 dos paneles con dos globos ordenados de arriba abajo, fila 4 tres paneles breves, fila 5 panorámica de cierre. Doce globos en orden exacto con colas claras.\n\nVIÑETA 1. Panorámica de mañana en su dormitorio marfil. Tres conjuntos adultos completos discretos alineados sobre la cama, paleta verde, crema y marrón claro. Pansy se sienta cerca junto a Robin entre sus piernas con ambos pies apoyados sobre cama, lo sostiene al intentar abotonar su camisa crema con ribete verde oscuro. El bebé juega con el cinturón de Pansy. Hermione se detiene junto a ropa y no bloquea ventana.\n\n\nVIÑETA 2. Hermione inspecciona las tres prendas y pregunta. Pansy responde desde el borde de cama con Robin. Dos globos en orden Pansy después de Hermione.\nHermione dice «¿Por qué hay tres opciones?»\nPansy dice «El clima puede cambiar.»\n\nVIÑETA 3. Hermione mira al cielo limpio hacia las puertas abiertas y después a Pansy. Dos globos cortos, primero Hermione y después Pansy.\nHermione dice «No parece que vaya a hacerlo.»\nPansy dice «Entonces tienes más posibilidades para elegir.»\n\nVIÑETA 4. Plano de Pansy con blusa verde que deja hombros libres y pantalón lino crema, abotona a Robin, H mira las tres gamas. Pregunta y réplica cortas en orden.\nHermione dice «¿Estamos combinando?»\nPansy dice «No.»\n\nVIÑETA 5. Primer plano de las dos y la ropa. Hermione hace la observación, Pansy contesta con aire inocente. Mostrar apuestas de color real, no cambiar la paleta.\nHermione dice «Los tres llevamos los mismos colores.»\nPansy dice «Son colores distintos.»\n\nVIÑETA 6. Hermione sostiene una de las camisas verdes junto al hombro de Pansy para mostrar la coincidencia real de tono. Un globo de Hermione, sin nuevo accesorio.\nHermione dice «Son exactamente iguales.»\n\nVIÑETA 7. Pansy levanta a Robin un poco con manos por debajo de los brazos y pelvis apoyada según tamaño. Bebé sonríe con camisa ya abotonada, puños y cuello verde oscuro. Un solo globo de Pansy.\nPansy dice «Eso es una coincidencia.»\n\nVIÑETA 8. Hermione vuelve la mirada con leve sonrisa divertida, solo una pregunta breve con signo.\nHermione dice «¿Una coincidencia?»\n\nVIÑETA 9. Pansy con el bebé de nuevo asegurado en regazo, termina la conversación con un globo amplio de sus dos ideas. Hermione toma una decisión frente a los tres tejidos, sin cambio corporal en plano.\nPansy dice «Vístete, Granger. Blaise dijo que saldríamos en veinte minutos y eso significa que aparecerá en diez para apresurarnos.»\n\nTres conjuntos reales y distintos que se entienden por su forma y trama. Pansy de hombros descubiertos según la novela, silueta de rostro exacta. Bebé apoyado al abotonarlo y al levantarlo, dedos pequeños de piel. Imprimir frases completas, claros nombres y acentos, nada más.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p126-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p128-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-6c71bc92-c94a-40d5-a08c-594cfe79d1a9.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 130». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Retratos recortados de viñetas publicadas del capítulo 12. Fuente prioritaria y exclusiva para geometría, ojos, edad, cabello y acabado de los rostros. Arriba dos perfiles de Hermione y Pansy, abajo Pansy, Robin y Eirena. No imitar ropa ni rotulación.\nImagen 2: Rostro y escala de Robin, pelo castaño rizado natural y ojo verde; acabado cálido no naranja, desatender vestuario y contexto de invierno.\nImagen 3: Dormitorio de la villa, madera miel y alfombra, cómo mantener la planta y ventana cambiando noche por mañana. Es ropa de ayer, no usarla en las personas de hoy.\nImagen 4: Solo referencia de disposición de la cama, ropa doblada salvia-crema-marrón, cuello y puños verde oscuro de Robin y ropa nueva de Pansy. Los rostros se redibujan estrictamente con imagen 1.\n\nESCENA. PDF687–688. A la mañana siguiente en el dormitorio privado de la villa de Amalfi. Cama grande de lino y cabecera crema, alfombra clara, tocador de madera clara con espejo vertical sencillo, puerta doble acristalada abierta hacia la terraza mediterránea, visillos finos crema, cielo limpio y sol dorado matutino entrando de lado. Mismo rostro, forma y dignidad de dos mujeres adultas del capítulo 12. Pansy bob negro ligeramente asimétrico a mandíbula, ojos verdes almendrados, mentón anguloso, única pinza dorada izquierda, blusa verde salvia opaca que deja los hombros al aire, pantalón largo lino crema de cintura y cinturón marrón delgado, única cadena finísima blanca H R P izquierda y dedos lisos, orejas desnudas. Hermione pecas, ojos marrones, zafiro único, rizos castaños humanos y expresivos. Tres conjuntos limpios de tonos verdes (incluido el mismo salvia de Pansy en el primero), lino crema y marrón claro sobre un costado de la cama, ningún cuarto puesto. Robin INFANTE HUMANO, pelo corto rizado castaño, iris verdes, manos y pies diminutos reales, mismo rostro de 12-85 sin gorrito esta mañana. Camisa crema con rayitas verde oscuro en cuello y cada puño, pequeño pantalón oliva, piel distinta de tejido. Tras calzarlo sus zapatitos son de cuero crema. Solo Eirena ausente esta mañana, hay dos adultas y un bebé. Mantener arquitectura, luz, tamaños y textura de lino. Hermione está al inicio con una bata sencilla opaca crema de día sobre su ropa, anudada y cubriente. Su único anillo todavía descansará en el tocador hasta 131, así que ambas manos de Hermione por el momento desnudas. No gafas puestas en estas figuras. Los zapatos del bebé aún no están colocados en este capítulo.\nReplicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nMAQUETACIÓN. Nueve viñetas. Primera panorama y después dos filas de tres y una última de dos. Suficiente espacio blanco para los doce globos del guion según panel, sin repetir ninguno. Iluminación de mañana, formato vertical entero.\n\nVIÑETA 1. Panorámica de mañana en su dormitorio marfil. Tres conjuntos adultos completos discretos alineados sobre la cama, paleta verde, crema y marrón claro. Pansy se sienta cerca junto a Robin entre sus piernas con ambos pies apoyados sobre cama, lo sostiene al intentar abotonar su camisa crema con ribete verde oscuro. El bebé juega con el cinturón de Pansy. Hermione se detiene junto a ropa y no bloquea ventana.\n\n\nVIÑETA 2. Hermione inspecciona las tres prendas y pregunta. Pansy responde desde el borde de cama con Robin. Dos globos en orden Pansy después de Hermione.\nHermione dice «¿Por qué hay tres opciones?»\nPansy dice «El clima puede cambiar.»\n\nVIÑETA 3. Hermione mira al cielo limpio hacia las puertas abiertas y después a Pansy. Dos globos cortos, primero Hermione y después Pansy.\nHermione dice «No parece que vaya a hacerlo.»\nPansy dice «Entonces tienes más posibilidades para elegir.»\n\nVIÑETA 4. Plano de Pansy con blusa verde que deja hombros libres y pantalón lino crema, abotona a Robin, H mira las tres gamas. Pregunta y réplica cortas en orden.\nHermione dice «¿Estamos combinando?»\nPansy dice «No.»\n\nVIÑETA 5. Primer plano de las dos y la ropa. Hermione hace la observación, Pansy contesta con aire inocente. Mostrar apuestas de color real, no cambiar la paleta.\nHermione dice «Los tres llevamos los mismos colores.»\nPansy dice «Son colores distintos.»\n\nVIÑETA 6. Hermione sostiene una de las camisas verdes junto al hombro de Pansy para mostrar la coincidencia real de tono. Un globo de Hermione, sin nuevo accesorio.\nHermione dice «Son exactamente iguales.»\n\nVIÑETA 7. Pansy levanta a Robin un poco con manos por debajo de los brazos y pelvis apoyada según tamaño. Bebé sonríe con camisa ya abotonada, puños y cuello verde oscuro. Un solo globo de Pansy.\nPansy dice «Eso es una coincidencia.»\n\nVIÑETA 8. Hermione vuelve la mirada con leve sonrisa divertida, solo una pregunta breve con signo.\nHermione dice «¿Una coincidencia?»\n\nVIÑETA 9. Pansy con el bebé de nuevo asegurado en regazo, termina la conversación con un globo amplio de sus dos ideas. Hermione toma una decisión frente a los tres tejidos, sin cambio corporal en plano.\nPansy dice «Vístete, Granger. Blaise dijo que saldríamos en veinte minutos y eso significa que aparecerá en diez para apresurarnos.»\n\nContinuidad matinal estricta: Robin sin gorro, una camisa marfil de ribetes verde oscuro y uno solo, porte de bebé y nunca tamaño de tres años. Solo dos adultas. Pansy sola lleva la pulsera fina izquierda bajo la mano que sostiene a su hijo. H sin anillo hasta la siguiente página. Ambas caras adultas y diferenciadas desde todos los ángulos por recortes publicados. Luz dorada tenue, color de piel natural. Materiales tejidos suaves, sin empastar formas de ropa y piel.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-17e10cec-6c99-46a6-8b46-420610da98bf.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-6c71bc92-c94a-40d5-a08c-594cfe79d1a9.png"
+          ],
+          "generatedMaster": "exec-bae139a1-4a23-41f1-9ac6-d0a581f2e36c.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Edit this complete 9-panel Spanish comic page locally. Preserve the soft chapter-12 face designs, hands, fabric colors, texture, same figure sizes and all 12 dialogue balloons exactly. ONLY add Pansy's delicate almost flat pale white-gold chain around the LEFT wrist where clearly visible, on the wrist of the black-bob woman in the salvia top and beige trousers, including panel 1 where she's buttoning the baby and panel 7 where she lifts the baby. Her raised arms or hands keep all fingers the same, no ring. Her RIGHT wrist stays naturally bare and she's the only adult wearing a chain. It should be extremely thin with the tiny pale H R P letters from the sheet reference. Hermione always bare wrists and ring stays on the nightstand; no ring on her hands. Everything else exact. Portrait complete 1024 × 1536 in the same layout with all lettering and tiny accents intact.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-bae139a1-4a23-41f1-9ac6-d0a581f2e36c.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/canon-joyas-manos-2026-11-16.png"
+          ],
+          "generatedMaster": "exec-7f2518b8-b1ba-4037-b50c-b42c1834785f.png"
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "image": "paginas/c13-p131-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        688
+      ],
+      "summary": "Hermione elige el primer conjunto. Se recoge el pelo, se vuelve a poner el anillo y Pansy le besa la mano al pie del tocador.",
+      "panels": [
+        {
+          "scene": "Hermione elige la primera blusa verde de lino y pantalón crema sobre la cama. Solo manos y tela. En primer plano al costado, Pansy ajusta los zapatitos crema del bebé con apoyo de su mano. Tres prendas adultas, no añadir cuarto conjunto."
+        },
+        {
+          "scene": "Plano posterior ya vestida. Hermione llega al tocador con espejo claro. Su conjunto del mismo verde que la blusa de Pansy y lino crema, zafiro azul. A distancia Robin sentado en medio seguro de la cama inspecciona pies con sus zapatitos crema. Pansy queda al costado del bebé antes de levantarse."
+        },
+        {
+          "scene": "En el tocador de madera clara están DEPOSITADOS un solo anillo de halo de diamante, gafas negras finas plegadas y botellita de perfume. Absuelto plano de objetos quietos, anillo todavía no en ninguna mano. No texto."
+        },
+        {
+          "scene": "Hermione termina de recogerse rizos castaños en moño ante espejo, brazos anatómicos con dos manos, ninguna lleva anillo aún. Si se ve espejo, que refleje correctamente sin clonar personajes."
+        },
+        {
+          "scene": "Detalle: se desliza un único anillo de halo claro al ANULAR IZQUIERDO de Hermione. Su mano derecha desnuda es la activa. Ambas manos son suyas y nacen de su figura. Sin pulseras ni otra joya de mano."
+        },
+        {
+          "scene": "Pansy se acerca desde atrás y rodea la cintura vestida de Hermione con su antebrazo izquierdo de cadena. Su derecha desnuda lleva la única izquierda de Hermione a sus labios y le besa la mano ligeramente por debajo del anillo. Pose clara, no reflejos duplicados si encuadra de lado."
+        },
+        {
+          "scene": "Hermione mira el único diamante recién puesto con un globo de frase entera; Pansy a su lado. Sin bebé nuevo.",
+          "dialogue": [
+            "Hermione: Ese no estaba con ninguno de los tres conjuntos."
+          ],
+          "sourceFragments": [
+            "Ese no estaba con ninguno de los tres conjuntos"
+          ]
+        },
+        {
+          "scene": "Pansy, ojos verdes y cara angulosa, responde observando a Hermione. Dos frases completas en un globo. La pareja sigue vestida a juego, joyas únicas bien colocadas.",
+          "dialogue": [
+            "Pansy: No necesita estarlo. Ese siempre va contigo."
+          ],
+          "sourceFragments": [
+            "No necesita estarlo",
+            "Ese siempre va contigo."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 131\n\nHermione elige el primer conjunto. Se recoge el pelo, se vuelve a poner el anillo y Pansy le besa la mano al pie del tocador.\nHermione: Ese no estaba con ninguno de los tres conjuntos.\nPansy: No necesita estarlo. Ese siempre va contigo.",
+      "actualPanelCount": 8,
+      "review": "Ocho viñetas, dos globos exactos. Halo en tocador y luego en el anular izquierdo, H con zafiro y pelo recogido ante espejo. P lleva la cadena fina a la izquierda. Robin sentado con nuevos zapatos, escala y diseño a partir de 12-85.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p131-redibujo12-v3.png",
+      "sha256": "427ecf8cb0c010d306ebe12dc444177d50a2833232820f9f7320f30a22cfbd06",
+      "masterSha256": "621d0fd7be60951b1435a39fda2b0120cb76683e7a1d695171a5a1f5a5019ca2",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 131». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: mismas dos adultas, rostros, joyas, sillón y dormitorio. Es la noche anterior, reemplazar indumentaria y luz con la de mañana del texto.\nImagen 2: Robin bebé humano y proporciones exactas, piel, pelo y ojos. Ahora nueva ropa de bebé y sin gorra, no usar hechizo de noche\nImagen 3: referencia directa de capítulo 12 de Hermione, Robin y Pansy, gestos y acabado natural de piel y tejido sin cuarto navideño\n\nESCENA. PDF687–688. A la mañana siguiente en el dormitorio privado de la villa de Amalfi. Cama grande de lino y cabecera crema, alfombra clara, tocador de madera clara con espejo vertical sencillo, puerta doble acristalada abierta hacia la terraza mediterránea, visillos finos crema, cielo limpio y sol dorado matutino entrando de lado. Mismo rostro, forma y dignidad de dos mujeres adultas del capítulo 12. Pansy bob negro ligeramente asimétrico a mandíbula, ojos verdes almendrados, mentón anguloso, única pinza dorada izquierda, blusa verde salvia opaca que deja los hombros al aire, pantalón largo lino crema de cintura y cinturón marrón delgado, única cadena finísima blanca H R P izquierda y dedos lisos, orejas desnudas. Hermione pecas, ojos marrones, zafiro único, rizos castaños humanos y expresivos. Tres conjuntos limpios de tonos verdes (incluido el mismo salvia de Pansy en el primero), lino crema y marrón claro sobre un costado de la cama, ningún cuarto puesto. Robin INFANTE HUMANO, pelo corto rizado castaño, iris verdes, manos y pies diminutos reales, mismo rostro de 12-85 sin gorrito esta mañana. Camisa crema con rayitas verde oscuro en cuello y cada puño, pequeño pantalón oliva, piel distinta de tejido. Tras calzarlo sus zapatitos son de cuero crema. Solo Eirena ausente esta mañana, hay dos adultas y un bebé. Mantener arquitectura, luz, tamaños y textura de lino. Hermione solo aparece ya vestida luego del primer corte, con blusa de lino del MISMO tono salvia que la de Pansy y pantalón crema del primer conjunto. Su cabello castaño queda medio suelto hasta que lo reúne en moño. El anillo único con halo claro está sobre el tocador hasta el plano 5 donde vuelve al anular izquierdo. Sus gafas rectangulares están plegadas sobre el tocador todo el tiempo, ella no las lleva puestas. La pulsera izquierda de Pansy sigue fina como 13-96.\n\nMAQUETACIÓN. Ocho viñetas. Cuatro filas de dos. Seis viñetas comienzan silenciosas sin números y solo dos globos en las dos de abajo. Resaltar la delicadeza de manos y la anatomía natural.\n\nVIÑETA 1. Hermione elige la primera blusa verde de lino y pantalón crema sobre la cama. Solo manos y tela. En primer plano al costado, Pansy ajusta los zapatitos crema del bebé con apoyo de su mano. Tres prendas adultas, no añadir cuarto conjunto.\n\n\nVIÑETA 2. Plano posterior ya vestida. Hermione llega al tocador con espejo claro. Su conjunto del mismo verde que la blusa de Pansy y lino crema, zafiro azul. A distancia Robin sentado en medio seguro de la cama inspecciona pies con sus zapatitos crema. Pansy queda al costado del bebé antes de levantarse.\n\n\nVIÑETA 3. En el tocador de madera clara están DEPOSITADOS un solo anillo de halo de diamante, gafas negras finas plegadas y botellita de perfume. Absuelto plano de objetos quietos, anillo todavía no en ninguna mano. No texto.\n\n\nVIÑETA 4. Hermione termina de recogerse rizos castaños en moño ante espejo, brazos anatómicos con dos manos, ninguna lleva anillo aún. Si se ve espejo, que refleje correctamente sin clonar personajes.\n\n\nVIÑETA 5. Detalle: se desliza un único anillo de halo claro al ANULAR IZQUIERDO de Hermione. Su mano derecha desnuda es la activa. Ambas manos son suyas y nacen de su figura. Sin pulseras ni otra joya de mano.\n\n\nVIÑETA 6. Pansy se acerca desde atrás y rodea la cintura vestida de Hermione con su antebrazo izquierdo de cadena. Su derecha desnuda lleva la única izquierda de Hermione a sus labios y le besa la mano ligeramente por debajo del anillo. Pose clara, no reflejos duplicados si encuadra de lado.\n\n\nVIÑETA 7. Hermione mira el único diamante recién puesto con un globo de frase entera; Pansy a su lado. Sin bebé nuevo.\nHermione dice «Ese no estaba con ninguno de los tres conjuntos.»\n\nVIÑETA 8. Pansy, ojos verdes y cara angulosa, responde observando a Hermione. Dos frases completas en un globo. La pareja sigue vestida a juego, joyas únicas bien colocadas.\nPansy dice «No necesita estarlo. Ese siempre va contigo.»\n\nEn los dos planos difíciles del anillo, solo un diamante y va en la mano IZQUIERDA de Hermione, Pansy tiene la derecha desnuda que guía la izquierda de Hermione a sus labios. Evita repetir el anillo en el reflejo como un segundo objeto sobre la mesa; en toma de lado el espejo queda fuera del recorte. No agregar frases ni texto a los objetos.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p126-redibujo12-v3.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p128-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p085.webp"
+          ],
+          "generatedMaster": "exec-62df0351-8466-42dc-8f59-c33f8e315b93.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Ajustes de continuidad en la página 131 completa sin tocar dibujo fuera de los sitios indicados. Ocho viñetas y dos globos exactos con tildes. Viñeta 6 (tercera fila derecha): reencuadra las dos adultas en tres cuartos de frente para mostrar que la mano que Pansy besa nace del HOMBRO IZQUIERDO anatómico de Hermione de pecas, el hombro más cercano a Pansy y más a la derecha de Hermione en la imagen. Ella dobla ese brazo con su codo izquierdo ante su propio cuerpo, antebrazo se dirige del centro hacia Pansy a derecha, y un único anillo de halo en su anular IZQUIERDO se ve de tres cuartos. La derecha de Hermione queda sin ring y baja fuera de cuadro. Pansy guía la izquierda de Hermione con su mano derecha desnuda cerca de los nudillos, Pansy conserva su otra muñeca izquierda y pulsera fina H/R/P abajo cerca de la cintura de Hermione, no junto al beso. Solo una boca ladeada besa debajo del diamante. Asegurar cinco dedos naturales por mano y no duplicar los brazos de nadie, sin reflejos ni nueva ropa. En viñeta 1 cambiar solo la segunda camisa doblada de centro arriba a un crema claro para que haya las tres primeras camisas verde salvia, crema y marrón claro como en el capítulo. En viñeta 3 mantener una sola montura GAFAS negras plegadas y anillo sobre la mesa junto a perfume, oscurecer ligeramente ambos cristales de sol para mantener continuidad. Quitar solamente posibles puntitos de pendiente de la oreja de Hermione en 6. No modificar ninguna otra viñeta ni ningún texto.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-62df0351-8466-42dc-8f59-c33f8e315b93.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/canon-joyas-manos-2026-11-16.png"
+          ],
+          "generatedMaster": "exec-30d65072-a021-434e-89df-ab2fbd61ec0a.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 131». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Rostros reales publicados del capítulo 12. Exclusivo modelado de caras, tamaño natural de ojos, raya y pelo de ambas, soporte físico y escala de Robin.\nImagen 2: Acabado y geometría de ambas adultas. Solo rostros, no copiar otra marquesina ni contexto invernal.\nImagen 3: La página inmediatamente anterior en el dormitorio de mañana. Usa exactamente el mismo mobiliario y ropa color salvia, lino crema, tres conjuntos y bebé, sin traer nuevos textos.\nImagen 4: Canon de joyas, halo de un solo anillo, zafiro del cuello y la cadena izquierda única de Pansy.\nImagen 5: Solo referencia de lista de acciones, tocador, y encuadre. Caras solo de capítulos 12 de 1-2.\n\nESCENA. PDF687–688. A la mañana siguiente en el dormitorio privado de la villa de Amalfi. Cama grande de lino y cabecera crema, alfombra clara, tocador de madera clara con espejo vertical sencillo, puerta doble acristalada abierta hacia la terraza mediterránea, visillos finos crema, cielo limpio y sol dorado matutino entrando de lado. Mismo rostro, forma y dignidad de dos mujeres adultas del capítulo 12. Pansy bob negro ligeramente asimétrico a mandíbula, ojos verdes almendrados, mentón anguloso, única pinza dorada izquierda, blusa verde salvia opaca que deja los hombros al aire, pantalón largo lino crema de cintura y cinturón marrón delgado, única cadena finísima blanca H R P izquierda y dedos lisos, orejas desnudas. Hermione pecas, ojos marrones, zafiro único, rizos castaños humanos y expresivos. Tres conjuntos limpios de tonos verdes (incluido el mismo salvia de Pansy en el primero), lino crema y marrón claro sobre un costado de la cama, ningún cuarto puesto. Robin INFANTE HUMANO, pelo corto rizado castaño, iris verdes, manos y pies diminutos reales, mismo rostro de 12-85 sin gorrito esta mañana. Camisa crema con rayitas verde oscuro en cuello y cada puño, pequeño pantalón oliva, piel distinta de tejido. Tras calzarlo sus zapatitos son de cuero crema. Solo Eirena ausente esta mañana, hay dos adultas y un bebé. Mantener arquitectura, luz, tamaños y textura de lino. Hermione solo aparece ya vestida luego del primer corte, con blusa de lino del MISMO tono salvia que la de Pansy y pantalón crema del primer conjunto. Su cabello castaño queda medio suelto hasta que lo reúne en moño. El anillo único con halo claro está sobre el tocador hasta el plano 5 donde vuelve al anular izquierdo. Sus gafas rectangulares están plegadas sobre el tocador todo el tiempo, ella no las lleva puestas. La pulsera izquierda de Pansy sigue fina como 13-96.\nReplicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nMAQUETACIÓN. Ocho viñetas en cuatro filas de dos, con la continuidad del espejo al tocador y tres acercamientos sucesivos a la mano. Solo dos globos en la última fila. El espejo respeta la simetría y está parcialmente fuera de cuadro si no se distingue una mano.\n\nVIÑETA 1. Hermione elige la primera blusa verde de lino y pantalón crema sobre la cama. Solo manos y tela. En primer plano al costado, Pansy ajusta los zapatitos crema del bebé con apoyo de su mano. Tres prendas adultas, no añadir cuarto conjunto.\n\n\nVIÑETA 2. Plano posterior ya vestida. Hermione llega al tocador con espejo claro. Su conjunto del mismo verde que la blusa de Pansy y lino crema, zafiro azul. A distancia Robin sentado en medio seguro de la cama inspecciona pies con sus zapatitos crema. Pansy queda al costado del bebé antes de levantarse.\n\n\nVIÑETA 3. En el tocador de madera clara están DEPOSITADOS un solo anillo de halo de diamante, gafas negras finas plegadas y botellita de perfume. Absuelto plano de objetos quietos, anillo todavía no en ninguna mano. No texto.\n\n\nVIÑETA 4. Hermione termina de recogerse rizos castaños en moño ante espejo, brazos anatómicos con dos manos, ninguna lleva anillo aún. Si se ve espejo, que refleje correctamente sin clonar personajes.\n\n\nVIÑETA 5. Detalle: se desliza un único anillo de halo claro al ANULAR IZQUIERDO de Hermione. Su mano derecha desnuda es la activa. Ambas manos son suyas y nacen de su figura. Sin pulseras ni otra joya de mano.\n\n\nVIÑETA 6. Pansy se acerca desde atrás y rodea la cintura vestida de Hermione con su antebrazo izquierdo de cadena. Su derecha desnuda lleva la única izquierda de Hermione a sus labios y le besa la mano ligeramente por debajo del anillo. Pose clara, no reflejos duplicados si encuadra de lado.\n\n\nVIÑETA 7. Hermione mira el único diamante recién puesto con un globo de frase entera; Pansy a su lado. Sin bebé nuevo.\nHermione dice «Ese no estaba con ninguno de los tres conjuntos.»\n\nVIÑETA 8. Pansy, ojos verdes y cara angulosa, responde observando a Hermione. Dos frases completas en un globo. La pareja sigue vestida a juego, joyas únicas bien colocadas.\nPansy dice «No necesita estarlo. Ese siempre va contigo.»\n\nEl único anillo pequeño halo claro pertenece únicamente al anular izquierdo de Hermione cuando se pone, antes está sobre el tocador al lado de gafas de sol oscuras y perfume. Mano izquierda de Pansy con brazalete cerca de cintura de Hermione, mano derecha desnuda al tomar mano en 6. No dibujar desnudez en transición, ambas cubiertas por la ropa una vez aparezcan tras el primer plano. Siluetas y caras claras, tono marfil natural bajo luz de mañana, mejillas naturales adultas. Pansy oreja izquierda expuesta sin joya, bob suave inclinado con una sola pinza, Hermione pecas discretas y moño de imagen 1 después de peinarse. Los pies de Robin en zapatitos crema y entre cojines, sin generar un segundo bebé.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p086.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-bae139a1-4a23-41f1-9ac6-d0a581f2e36c.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/canon-joyas-manos-2026-11-16.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-30d65072-a021-434e-89df-ab2fbd61ec0a.png"
+          ],
+          "generatedMaster": "exec-9debc51f-4824-4653-868e-d7b080eaa811.png"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "image": "paginas/c13-p132-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        688,
+        689
+      ],
+      "summary": "Daphne y Astoria descubren que sus vestidos claros son demasiado parecidos. Pansy evalúa los dos y las dos hermanas suben a cambiarse.",
+      "panels": [
+        {
+          "scene": "Salón principal de la villa por la mañana, entrada y amplia escalera de piedra sobre un lado, columnas claras, sol. Daphne y Astoria frente a frente con vestidos de marfil de silueta, escote y sandalias casi iguales. Daphne con ribete dorado en cintura, Astoria botones al frente. Las dos con sus propios rasgos, alturas y peinados. Hermione y Pansy entran, Robin en brazos seguros de Pansy; cerca de escalera Draco con Scorpius y junto a columna Blaise con Arianna. Mostrar bebés naturales pequeños, separados y bien apoyados."
+        },
+        {
+          "scene": "Daphne adulta rubia dorada, ojos azules y vestido claro con ribete oro, se declara breve y seca. Un globo exacto.",
+          "dialogue": [
+            "Daphne: No."
+          ],
+          "sourceFragments": [
+            "No."
+          ]
+        },
+        {
+          "scene": "Astoria adulta castaña de ojos azules, vestido marfil con botones visibles, responde globo corto e inequívoco.",
+          "dialogue": [
+            "Astoria: Yo bajé primero."
+          ],
+          "sourceFragments": [
+            "Yo bajé primero."
+          ]
+        },
+        {
+          "scene": "Daphne replica sin cambiar su lugar. Un globo corto; adulta y natural, no cabeza clonada de Astoria.",
+          "dialogue": [
+            "Daphne: Yo me vestí primero."
+          ],
+          "sourceFragments": [
+            "Yo me vestí primero."
+          ]
+        },
+        {
+          "scene": "Astoria contesta con un globo completo. De fondo puede verse Draco de rubio platino sosteniendo niño Scorpius, y Blaise oscuro de rizos muy cortos sosteniendo bebé Arianna, no confundidos.",
+          "dialogue": [
+            "Astoria: Eso no puedes demostrarlo."
+          ],
+          "sourceFragments": [
+            "Eso no puedes demostrarlo."
+          ]
+        },
+        {
+          "scene": "Las hermanas miran hacia Pansy. Pansy de bob corto y blusa verde hombros descubiertos evalúa y contesta con un globo. Sigue sosteniendo a Robin o se ve solo plano alto si bebés fuera de cuadro. Hermione acompaña cerca.",
+          "dialogue": [
+            "Pansy: Una de las dos tiene que cambiarse."
+          ],
+          "sourceFragments": [
+            "Una de las dos tiene que cambiarse."
+          ]
+        },
+        {
+          "scene": "Daphne y Astoria contestan a la vez y se vuelven a mirar, un solo globo común con dos colas y una sola palabra. Se ven sus distintos detalles de cintura y botones.",
+          "dialogue": [
+            "Daphne y Astoria: Gracias."
+          ],
+          "sourceFragments": [
+            "Gracias"
+          ]
+        },
+        {
+          "scene": "Primer plano de Pansy con ceja y media sonrisa, un globo exacto. No añadir bebé con manos deformes al encuadre.",
+          "dialogue": [
+            "Pansy: No he dicho cuál."
+          ],
+          "sourceFragments": [
+            "No he dicho cuál."
+          ]
+        },
+        {
+          "scene": "Daphne y Astoria se retiran hacia sus habitaciones aún con vestidos claros, separadas unos escalones o por el pasillo. No han regresado con ropa nueva todavía. Plano final silencioso."
+        }
+      ],
+      "transcript": "Capítulo 13 · 132\n\nDaphne y Astoria descubren que sus vestidos claros son demasiado parecidos. Pansy evalúa los dos y las dos hermanas suben a cambiarse.\nDaphne: No.\nAstoria: Yo bajé primero.\nDaphne: Yo me vestí primero.\nAstoria: Eso no puedes demostrarlo.\nPansy: Una de las dos tiene que cambiarse.\nDaphne y Astoria: Gracias.\nPansy: No he dicho cuál.",
+      "actualPanelCount": 9,
+      "review": "Rostros de 12-02 y 12-86/93, incluido color marrón de Hermione. Nueve cuadros y siete globos íntegros. Las hermanas quedan diferenciadas por pelo, rostro, ribete dorado o botones delante. Pansy lleva a Robin, Draco a Scorpius y Blaise a Arianna, humanos y distintos.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p132-redibujo12-v3.png",
+      "sha256": "07289cd9b176f192f4d4c9e9b63d7fee50d7d9180740776c50041cac4e41ddfe",
+      "masterSha256": "f5e9211141b9a93c2521b6f3819c6d0830450b85730e32277d77baf0dfecc2f5",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 132». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Pansy y Hermione y Robin esta mañana, salvia y crema, sin gafas, misma fisonomía, bebé castaño con camisa crema de ribetes verde oscuro\nImagen 2: acabado, fisonomía de las familias del capítulo 12: Daphne rubia con Arianna arriba derecha junto a Blaise de rizos cortos, Astoria y Draco con Scorpius centro derecha, colores solo de referencia para pelo y ojos\nImagen 3: referencia para distinguir físicamente a los tres bebés, Draco platino y los portadores. Usar solo identidades y escala, no copiar fondo, gorra ni ropa de piscina\nImagen 4: Daphne adulta de ojos azules, mandíbula dulce y cabello rubio ondulado, usar solo el rostro de la ficha, no ropa\n\nESCENA. PDF688–689. Salón principal de la villa por la mañana, entrada tallada de madera clara y gran escalera de piedra marfil al lado. Luz mediterránea, columnas, jarrón discreto y lino cremoso; mismo ambiente de Amalfi, piso de mármol. Solo seis adultos y tres bebés distintos. Daphne rubia ondulada larga, iris azul, vestido claro marfil elegante con reborde DORADO al nivel cintura, sandalias claras sencillas, colgante dorado. Su hermana ASTORIA castaña ondas largas, ojos celeste, nariz y cejas distintas, vestido marfil casi idéntico de corte y sandalias, pero HILERA DE BOTONES CLAROS en centro y cinturón liso, nada dorado en cintura. Draco platino pelo suave, tez pálida y ojos gris azulado, ropa lino marfil con rayas azul gris muy discretas y pantalón claro, sostiene a Scorpius bebé rubio platino de ojos gris azules en ropa gris pálido. Blaise piel oscura y rizos negros diminutos castaño oscuro ojos, sin hojita de ayer, lino marino de mañana y shorts arena, sostiene a Arianna rubia dorada y ojos azules en traje turquesa claro. Hermione pecosa, moño castaño, zafiro, anillo halo izquierdo y blusa salvia con pantalón crema. Pansy ojos verdes y bob negro de 13-02 v6, pinza izquierda, blusa salvia de hombros descubiertos opaca y pantalón claro con cinturón marrón, cadena fina izquierda H R P, ningún anillo. Pansy sostiene a Robin como continuidad de 131, bebé humano de pelo castaño rizado y ojos verdes, camisa crema de ribetes verde oscuro, pantalón oliva, zapatitos crema. Todos adultos y bebés de estaturas anatómicas naturales; apoyo de cabeza, espalda y asiento en cada niño. Mismo acabado de capítulo 12, sin clonar caras.\n\nMAQUETACIÓN. Nueve viñetas: primera panorámica, segunda fila tres intercambios, tercera fila dos planos, cuarta dos (gracias simultáneo y veredicto), última panorámica breve silenciosa. Siete globos y dos silencios, impresión en español con tildes exactas.\n\nVIÑETA 1. Salón principal de la villa por la mañana, entrada y amplia escalera de piedra sobre un lado, columnas claras, sol. Daphne y Astoria frente a frente con vestidos de marfil de silueta, escote y sandalias casi iguales. Daphne con ribete dorado en cintura, Astoria botones al frente. Las dos con sus propios rasgos, alturas y peinados. Hermione y Pansy entran, Robin en brazos seguros de Pansy; cerca de escalera Draco con Scorpius y junto a columna Blaise con Arianna. Mostrar bebés naturales pequeños, separados y bien apoyados.\n\n\nVIÑETA 2. Daphne adulta rubia dorada, ojos azules y vestido claro con ribete oro, se declara breve y seca. Un globo exacto.\nDaphne dice «No.»\n\nVIÑETA 3. Astoria adulta castaña de ojos azules, vestido marfil con botones visibles, responde globo corto e inequívoco.\nAstoria dice «Yo bajé primero.»\n\nVIÑETA 4. Daphne replica sin cambiar su lugar. Un globo corto; adulta y natural, no cabeza clonada de Astoria.\nDaphne dice «Yo me vestí primero.»\n\nVIÑETA 5. Astoria contesta con un globo completo. De fondo puede verse Draco de rubio platino sosteniendo niño Scorpius, y Blaise oscuro de rizos muy cortos sosteniendo bebé Arianna, no confundidos.\nAstoria dice «Eso no puedes demostrarlo.»\n\nVIÑETA 6. Las hermanas miran hacia Pansy. Pansy de bob corto y blusa verde hombros descubiertos evalúa y contesta con un globo. Sigue sosteniendo a Robin o se ve solo plano alto si bebés fuera de cuadro. Hermione acompaña cerca.\nPansy dice «Una de las dos tiene que cambiarse.»\n\nVIÑETA 7. Daphne y Astoria contestan a la vez y se vuelven a mirar, un solo globo común con dos colas y una sola palabra. Se ven sus distintos detalles de cintura y botones.\nDaphne y Astoria dice «Gracias.»\n\nVIÑETA 8. Primer plano de Pansy con ceja y media sonrisa, un globo exacto. No añadir bebé con manos deformes al encuadre.\nPansy dice «No he dicho cuál.»\n\nVIÑETA 9. Daphne y Astoria se retiran hacia sus habitaciones aún con vestidos claros, separadas unos escalones o por el pasillo. No han regresado con ropa nueva todavía. Plano final silencioso.\n\n\nNo inventar otras personas ni diálogos. En la panorámica Pansy es única portadora de Robin marrón, Draco único de Scorpius rubio platino gris, Blaise único de Arianna rubia turquesa. En plano completo son tres bebé humanos pequeños, no niños de pie ni muñecos, uno por portador. En la última viñeta solo las hermanas se van, sus vestidos aún marfil.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-62df0351-8466-42dc-8f59-c33f8e315b93.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p093-redibujo12-v2.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/fichas-capitulos-01-12/daphne-vistas-y-vestuario-v2.png"
+          ],
+          "generatedMaster": "exec-a96e0342-04c1-4a75-b5f7-10e8e22bbff3.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 132». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Retratos de DAPHNE, BLAISE, ARIANNA, ASTORIA, DRACO y SCORPIUS recortados directamente; de izquierda a derecha arriba y abajo. Fuente estricta de cara, edad, pelo y piel. Nunca copiar los rótulos ni los abrigos. Mantener diferencias visibles.\nImagen 2: Rostros de Hermione, Pansy y ROBIN, acabados del capítulo 12. Solamente rostros y escala bebé.\nImagen 3: Página REAL capítulo 12, acabado y textura de pelo negro pequeño de Blaise, caras reconocibles de Draco y Astoria, tamaños relativos de los tres bebés. No copiar el tren ni el invierno.\nImagen 4: Ropa actual y joyas de Hermione y Pansy, misma escala y atuendo crema de Robin. Suelo claro y marco madera miel. No tomar otros personajes de esta imagen.\nImagen 5: Orden de poses y salón de la villa; referencias 1-3 son la única autoridad para fisonomías y estilo. No copiar letras ni otras caras.\n\nESCENA. PDF688–689. Salón principal de la villa por la mañana, entrada tallada de madera clara y gran escalera de piedra marfil al lado. Luz mediterránea, columnas, jarrón discreto y lino cremoso; mismo ambiente de Amalfi, piso de mármol. Solo seis adultos y tres bebés distintos. Daphne rubia ondulada larga, iris azul, vestido claro marfil elegante con reborde DORADO al nivel cintura, sandalias claras sencillas, colgante dorado. Su hermana ASTORIA castaña ondas largas, ojos celeste, nariz y cejas distintas, vestido marfil casi idéntico de corte y sandalias, pero HILERA DE BOTONES CLAROS en centro y cinturón liso, nada dorado en cintura. Draco platino pelo suave, tez pálida y ojos gris azulado, ropa lino marfil con rayas azul gris muy discretas y pantalón claro, sostiene a Scorpius bebé rubio platino de ojos gris azules en ropa gris pálido. Blaise piel oscura y rizos negros diminutos castaño oscuro ojos, sin hojita de ayer, lino marino de mañana y shorts arena, sostiene a Arianna rubia dorada y ojos azules en traje turquesa claro. Hermione pecosa, moño castaño, zafiro, anillo halo izquierdo y blusa salvia con pantalón crema. Pansy ojos verdes y bob negro exacto de 12-86 y 12-93, pinza izquierda, blusa salvia de hombros descubiertos opaca y pantalón claro con cinturón marrón, cadena fina izquierda H R P, ningún anillo. Pansy sostiene a Robin como continuidad de 131, bebé humano de pelo castaño rizado y ojos verdes, camisa crema de ribetes verde oscuro, pantalón oliva, zapatitos crema. Todos adultos y bebés de estaturas anatómicas naturales; apoyo de cabeza, espalda y asiento en cada niño. Mismo acabado de capítulo 12, sin clonar caras.\nReplicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\nEn Daphne y Astoria, misma altura adulta relativa y rasgos de 12-02 según recortes de referencia. Color de pelo inequívoco, Daphne dorado no anaranjado y Astoria castaño suave que no comparte ni mandíbula ni cejas con su hermana. Draco reconocible de p12 con su nariz recta y quijada esbelta, pelo platino frío suave, no plateado de abuelo. Blaise conserva tono castaño oscuro del capítulo 12 con bobina de rizo negro corta cerca del cuero cabelludo, formas de nariz y mentón propias y natural adulto. Bebés en escala de seis meses, el crochet solo de telas.\n\nMAQUETACIÓN. Nueve viñetas verticales repartidas: gran panorámica arriba, 2-4 tres paneles de reacción, 5-6 dos paneles, 7-9 tres paneles abajo. Ocho globos si se cuentan los paneles 2 a 8, un solo globo común de dos colas en 7, NO agregar diálogo en paneles 1 y 9. Lectura de izquierda a derecha.\n\nVIÑETA 1. Salón principal de la villa por la mañana, entrada y amplia escalera de piedra sobre un lado, columnas claras, sol. Daphne y Astoria frente a frente con vestidos de marfil de silueta, escote y sandalias casi iguales. Daphne con ribete dorado en cintura, Astoria botones al frente. Las dos con sus propios rasgos, alturas y peinados. Hermione y Pansy entran, Robin en brazos seguros de Pansy; cerca de escalera Draco con Scorpius y junto a columna Blaise con Arianna. Mostrar bebés naturales pequeños, separados y bien apoyados.\n\n\nVIÑETA 2. Daphne adulta rubia dorada, ojos azules y vestido claro con ribete oro, se declara breve y seca. Un globo exacto.\nDaphne dice «No.»\n\nVIÑETA 3. Astoria adulta castaña de ojos azules, vestido marfil con botones visibles, responde globo corto e inequívoco.\nAstoria dice «Yo bajé primero.»\n\nVIÑETA 4. Daphne replica sin cambiar su lugar. Un globo corto; adulta y natural, no cabeza clonada de Astoria.\nDaphne dice «Yo me vestí primero.»\n\nVIÑETA 5. Astoria contesta con un globo completo. De fondo puede verse Draco de rubio platino sosteniendo niño Scorpius, y Blaise oscuro de rizos muy cortos sosteniendo bebé Arianna, no confundidos.\nAstoria dice «Eso no puedes demostrarlo.»\n\nVIÑETA 6. Las hermanas miran hacia Pansy. Pansy de bob corto y blusa verde hombros descubiertos evalúa y contesta con un globo. Sigue sosteniendo a Robin o se ve solo plano alto si bebés fuera de cuadro. Hermione acompaña cerca.\nPansy dice «Una de las dos tiene que cambiarse.»\n\nVIÑETA 7. Daphne y Astoria contestan a la vez y se vuelven a mirar, un solo globo común con dos colas y una sola palabra. Se ven sus distintos detalles de cintura y botones.\nDaphne y Astoria dice «Gracias.»\n\nVIÑETA 8. Primer plano de Pansy con ceja y media sonrisa, un globo exacto. No añadir bebé con manos deformes al encuadre.\nPansy dice «No he dicho cuál.»\n\nVIÑETA 9. Daphne y Astoria se retiran hacia sus habitaciones aún con vestidos claros, separadas unos escalones o por el pasillo. No han regresado con ropa nueva todavía. Plano final silencioso.\n\n\nConservar el mismo verde salvia de Pansy y Hermione y los dos vestidos claros claramente distinguibles por detalles. Primeros planos de Daphne y Astoria calcan el diseño humano, no ojos gigantes ni pelo de idéntico volumen. Pansy de oreja desnuda, collar de zafiro solo de Hermione, pulsera fina izquierda solo de Pansy. Cada portador y bebé correcto va una sola vez por viñeta. Globo reservado por lectura. Número impreso solo 132.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p002.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9debc51f-4824-4653-868e-d7b080eaa811.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-a96e0342-04c1-4a75-b5f7-10e8e22bbff3.png"
+          ],
+          "generatedMaster": "exec-9cdc176a-08d1-435f-91c8-51372f704cf6.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Retouch the first complete 9-panel page exactly as drawn, using changes only in (1) upper panorama and (2) page panel 6 right second pair of row: Hermione, the only chestnut curly bun woman with a sapphire pendant, has precise dark CHESTNUT BROWN iris color (never green or gray) from the Chapter 12 reference. She has her exact other natural facial geometry and subtle nose freckles from the first image. Preserve the green eyes of black-bob Pansy and Robin, and the blue-gray/blue eyes of everyone else. (3) The very last panel, Astoria, the brunette who is walking AWAY from us, wears her same ivory dress. The visible back has smooth cream linen from waist to hem, removing the small buttons running down the BACK. The visible buttons on the FRONT of the same dress earlier in the page stay. Preserve all portraits, age, figures in perfect continuity, clothes, babies and sleeves, seven Spanish speech balloons, framing, and reading. One full 1024×1536 page with the literal 'Capítulo 13 · 132'. No other edit.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9cdc176a-08d1-435f-91c8-51372f704cf6.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png"
+          ],
+          "generatedMaster": "exec-9be31232-56f1-463d-b4bb-e5cc02ee45cb.png"
+        }
+      ]
+    }
+  ]
+}
