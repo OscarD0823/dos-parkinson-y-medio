@@ -366,3 +366,14 @@ La extensión prevista es de unas **180 ilustraciones**, una estimación provisi
 | 132 | 688–689 | Daphne y Astoria descubren que sus vestidos claros son demasiado parecidos. Pansy evalúa los dos y las dos hermanas suben a cambiarse. |
 
 [Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-129-132.json).
+
+## Páginas 133–136
+
+| Página | Fuente PDF | Escena |
+| --- | --- | --- |
+| 133 | 689 | Daphne y Astoria regresan con vestidos distintos, y la familia sale de la villa. En los días siguientes Hermione descubre la Costa Amalfitana en trayectos por tierra y por mar. |
+| 134 | 689–690 | Blaise guía al grupo desde el Duomo hasta el Museo del Papel de Amalfi. Daphne completa la fecha del molino y Hermione examina las prensas y las hojas hechas a mano. |
+| 135 | 690 | La familia llega a pie a Atrani. Robin sigue con la mirada la ropa tendida y sus madres alternan el cochecito Zephyr y los brazos. Otro día visitan la villa romana de Minori. |
+| 136 | 690–691 | En Minori, Blaise llena la mesa de postres para probarlos. Más tarde, en Cetara, explica la colatura de anchoa junto al puerto y Daphne le recuerda cuánto tiempo pasa en barriles. |
+
+[Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-133-136.json).

@@ -1,0 +1,432 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "date": "2026-12-01",
+  "tool": "ImageGen integrada",
+  "sourcePdf": "E:\\2_Parkison_y_Medio\\cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "illustratedBlock": [
+    133,
+    136
+  ],
+  "chapterComplete": false,
+  "pages": [
+    {
+      "page": 133,
+      "image": "paginas/c13-p133-redibujo12-v4.webp",
+      "sourcePdfPages": [
+        689
+      ],
+      "summary": "Daphne y Astoria regresan con vestidos distintos, y la familia sale de la villa. En los días siguientes Hermione descubre la Costa Amalfitana en trayectos por tierra y por mar.",
+      "panels": [
+        {
+          "scene": "La misma escalera y salón de 132; Daphne baja en vestido de lino verde botella de falda ligera con detalles discretos dorados; Astoria en vestido azul cobalto más apagado y claramente distinto, con botones sencillos. Dos rostros y dos perfiles reconocibles, cabello rubio dorado y castaño respectivamente.",
+          "sourceFragments": [
+            "Daphne con un vestido verde y Astoria con uno azul"
+          ]
+        },
+        {
+          "scene": "Ambas hermanas llegan al pie de la escalera y se detienen juntas. Mismo salón, sus dos nuevos vestidos se ven completos. Las dos observan a la otra de reojo, gestos cómplices diferentes.",
+          "caption": "Las dos se habían cambiado.",
+          "sourceFragments": [
+            "Las dos se habían cambiado."
+          ]
+        },
+        {
+          "scene": "En la salida de la villa, Blaise empuja con una mano la puerta tallada y ofrece el brazo a Daphne. Ella lo toma mientras vuelve el rostro hacia el vestido azul de Astoria. Blaise lleva Arianna de pelo dorado en portabebés crema anatómico al pecho en la transición, entre cuerpo y brazo queda un frente claramente visible y sostenido. Robin y Scorpius ya continúan en sus propios brazos o cochecitos, aparte.",
+          "sourceFragments": [
+            "Blaise le abrió la puerta a Daphne",
+            "Ella aceptó su brazo sin dejar de observar el vestido de su hermana por encima del hombro."
+          ]
+        },
+        {
+          "scene": "Cambio temporal. Panorámica de la mañana mediterránea sobre costa multicolor con terrazas y pueblos separados, arriba el mar y muros claros. Es una apertura temporal, no repetir el momento de la puerta.",
+          "caption": "Durante los días siguientes, la Costa Amalfitana dejó de ser para Hermione una sola vista hermosa sobre el mar y comenzó a dividirse en pueblos con colores, sonidos y aromas propios.",
+          "sourceFragments": [
+            "Durante los días siguientes, la Costa Amalfitana dejó de ser para Hermione una sola vista hermosa sobre el mar y comenzó a dividirse en pueblos con colores, sonidos y aromas propios."
+          ]
+        },
+        {
+          "scene": "Navegación un día en el Sangermani de Blaise. Toma general de una sola embarcación con el casco azul marino largo y perfil exacto de 13-60: velero clásico de dos mástiles, velas marfil triangulares en jarcia, cubierta nogal y puntales. Iluminación de sol bajo, familia muy pequeña a bordo. Otra viñeta seguirá para el yate.",
+          "sourceFragments": [
+            "algunas veces ocupaban el velero de Blaise"
+          ]
+        },
+        {
+          "scene": "En otro momento, han elegido el yate blanco y moderno de Chiara con tres niveles, cubierta de teca y cristales, arquitectura exacta de canon-amalfi. Aguas claras cerca del pueblo, distinto encuadre y misma costa. Sin velas, nombre ni texto.",
+          "sourceFragments": [
+            "en otras ocasiones el yate de Chiara"
+          ]
+        },
+        {
+          "scene": "Ya caminando temprano por un pueblo menos concurrido, Blaise va delante con Arianna rubia de ojos celestes bien asentada en portador alto a hombros, su mano sostiene un tobillo y la otra le asegura el otro, cabeza pequeña de bebé. Daphne a su lado enlace ligero cerca de su codo sin obstaculizar la mano que sujeta niña. Se ven ventanales y casitas de fondo. No inventar una conversación.",
+          "sourceFragments": [
+            "Blaise caminaba casi siempre delante de ellos con Arianna sobre los hombros",
+            "Daphne lo seguía con una mano enlazada alrededor de su brazo"
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 133\n\nDaphne y Astoria regresan con vestidos distintos, y la familia sale de la villa. En los días siguientes Hermione descubre la Costa Amalfitana en trayectos por tierra y por mar.\nNarración: Las dos se habían cambiado.\nNarración: Durante los días siguientes, la Costa Amalfitana dejó de ser para Hermione una sola vista hermosa sobre el mar y comenzó a dividirse en pueblos con colores, sonidos y aromas propios.",
+      "actualPanelCount": 7,
+      "review": "Siete viñetas y dos cartelas leídas y cotejadas completas. Los seis adultos y sus rasgos de 12-02, 12-86/95; cada bebé con su portador y escala infantil. Daphne de verde, Astoria de azul. Velero azul marino con dos mástiles y yate motor blanco, dos embarcaciones independientes.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p133-redibujo12-v4.png",
+      "sha256": "c32140add6f54a13bc4f267b582779a3b2a5f7575b435200011bba5e5ab9f924",
+      "masterSha256": "780df988b1bee424a4aef3c8da5e7f2738bf128f2a41d6050eab416f98705ea6",
+      "ocrMissingCandidates": [
+        "habian",
+        "cambiado"
+      ],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 133». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Rostros de Daphne, Blaise, Arianna, Astoria, Draco, Scorpius tomadas literalmente de 12-02. Modelo prioritario de caras y escala, no usar vestidos o rótulos.\nImagen 2: Rostros publicados de Hermione, Pansy y Robin del capítulo 12, proporciones, modo de pintar y textura. No copiar ropa ni joyas que no corresponden.\nImagen 3: Continuidad de la villa y escala de los personajes, color matinal. Daphne y Astoria ya se cambiaron a verde y azul, respetar modelos de caras de las imágenes 1–2.\nImagen 4: VELERO exacto de Blaise, perfil de dos mástiles, casco azul noche, madera, cabos y velas marfil. Solo barco.\nImagen 5: YATE exacto blanco moderno, tres niveles, amplias cubiertas, cristales y teca sin velas. Solo yate independiente.\n\nESCENA. PDF689. Empieza una mañana con la misma escalera interior y puerta de la 132, salida hacia la galería y luego días diferentes de viaje. La villa de mármol marfil, escalera de piedra y moldura roble miel mediterráneos, pilares espesos y buganvilia al fondo. Guarda nueve identidades inequívocas. DAPHNE rubia dorada larga ondulada con ojos azules y rostro de la viñeta del tren, ASTORIA castaña ondulada larga con ojos azul claro y cara propia, ambas completamente adultas; BLAISE castaño oscuro, iris café, rizos negros cortos compactos y adulta fisonomía del cap.12, no moderno degradado, lino azul noche y arena; DRACO rubio platino y gris azulado, fino lino marfil con rayas claras. Hermione pecosa de cabellos castaños recogidos sin gafas y ojos marrones, blusa salvia y lino crema, solo zafiro y un anillo halo claro en anular anatómico izquierdo; Pansy ojos verde oliva, una pinza dorada en lado izquierdo y bob negro, una única cadena finísima pálida H R P a muñeca izquierda, derecha y dedos desnudos, lino salvia de hombros y pantalón crema. Bebés humanos y pequeños, Robin castaño rizado y verde, Arianna dorado rizado y azul con ropita turquesa, Scorpius rubio platino y ojos gris azul con ropa gris clara. Apoyo de la cabeza, espalda y base según postura. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido. Los vestidos nuevos son Daphne VERDE BOTELLA con pequeños detalles dorados y Astoria AZUL COBALTO natural. Las hermanas desligadas y bien diferenciadas. El velero y el yate aparecen en días alternos y uno por viñeta, no combinar las formas. Cromática natural limpia en vez de saturar piel y agua.\n\nMAQUETACIÓN. Siete viñetas, 1–3 transición en la villa (primera fila 1+2, segunda fila 3 ancha), 4 panorama mediterráneo ancho, 5 y 6 ventanillas lado a lado independientes separadas por margen 12px, 7 un camino con movimiento. Dos cartelas marfil con letra exacta y ningún diálogo impreso.\n\nVIÑETA 1. La misma escalera y salón de 132; Daphne baja en vestido de lino verde botella de falda ligera con detalles discretos dorados; Astoria en vestido azul cobalto más apagado y claramente distinto, con botones sencillos. Dos rostros y dos perfiles reconocibles, cabello rubio dorado y castaño respectivamente.\n\n\nVIÑETA 2. Ambas hermanas llegan al pie de la escalera y se detienen juntas. Mismo salón, sus dos nuevos vestidos se ven completos. Las dos observan a la otra de reojo, gestos cómplices diferentes.\nCartela exacta: «Las dos se habían cambiado.»\n\nVIÑETA 3. En la salida de la villa, Blaise empuja con una mano la puerta tallada y ofrece el brazo a Daphne. Ella lo toma mientras vuelve el rostro hacia el vestido azul de Astoria. Blaise lleva Arianna de pelo dorado en portabebés crema anatómico al pecho en la transición, entre cuerpo y brazo queda un frente claramente visible y sostenido. Robin y Scorpius ya continúan en sus propios brazos o cochecitos, aparte.\n\n\nVIÑETA 4. Cambio temporal. Panorámica de la mañana mediterránea sobre costa multicolor con terrazas y pueblos separados, arriba el mar y muros claros. Es una apertura temporal, no repetir el momento de la puerta.\nCartela exacta: «Durante los días siguientes, la Costa Amalfitana dejó de ser para Hermione una sola vista hermosa sobre el mar y comenzó a dividirse en pueblos con colores, sonidos y aromas propios.»\n\nVIÑETA 5. Navegación un día en el Sangermani de Blaise. Toma general de una sola embarcación con el casco azul marino largo y perfil exacto de 13-60: velero clásico de dos mástiles, velas marfil triangulares en jarcia, cubierta nogal y puntales. Iluminación de sol bajo, familia muy pequeña a bordo. Otra viñeta seguirá para el yate.\n\n\nVIÑETA 6. En otro momento, han elegido el yate blanco y moderno de Chiara con tres niveles, cubierta de teca y cristales, arquitectura exacta de canon-amalfi. Aguas claras cerca del pueblo, distinto encuadre y misma costa. Sin velas, nombre ni texto.\n\n\nVIÑETA 7. Ya caminando temprano por un pueblo menos concurrido, Blaise va delante con Arianna rubia de ojos celestes bien asentada en portador alto a hombros, su mano sostiene un tobillo y la otra le asegura el otro, cabeza pequeña de bebé. Daphne a su lado enlace ligero cerca de su codo sin obstaculizar la mano que sujeta niña. Se ven ventanales y casitas de fondo. No inventar una conversación.\n\n\nArianna va siempre apoyada, en portabebés crema al pecho al tener Blaise las dos manos ocupadas, en la última va alta sobre hombros, Blaise sujeta ambas piernas sin posibilidad de caída. Si aparecen los otros bebés en ambiente, cada cual seguro con su familia, no en un espacio sin apoyo. Evitar cualquier letrero extra, dos cartelas literales, orden narrativo.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9cdc176a-08d1-435f-91c8-51372f704cf6.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p060-redibujo12-v4.webp",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p079-redibujo12-v3.webp"
+          ],
+          "generatedMaster": "exec-9d37b03c-12f3-44a2-ba59-02632e1b7153.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Use the complete reference page as the exact edit target. In the doorway tableau in panel 3 only, REMOVE the extra adult in CREAM WRAP and BLUE TEARDROP EARRINGS who stands between ASTORIA (long brown hair, BLUE dress) and HERMIONE (curly brown updo, small blue oval sapphire pendant, sage shirt). In that small space show the villa's door, outdoor flowers and column behind. Preserve the other six adults and the three different baby carriers exactly. No new figure. In that same panel only, let Blaise offer his left arm to Daphne while his right hand rests on the tall wooden door, no large garment change. Her green dress stays exact. Both boats remain unchanged, one two masts brilliant sails, one modern white. Same last panel. Exact sizes, tiny text, both cartelas and seven panels of original 1024×1536. NO other changes. Exact title Capítulo 13 · 133.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9d37b03c-12f3-44a2-ba59-02632e1b7153.png"
+          ],
+          "generatedMaster": "exec-1ce0c7ec-9041-43ad-8ecf-d5864d75c96b.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Retouch only the baby Arianna on BLAISE's shoulders in the very bottom wide panel of the existing complete page. The little blonde curly child's adult-size head is TOO large. Repaint as the exact six-month infant Arianna already in panel 3 and Chapter 12 close-up reference, natural proportion: her entire head is about 70% as wide as Blaise's, remains blue-eyed and curly blond, short baby legs on either side, roughly one fifth the width of her father's upper torso. Keep both his hands supporting her legs and her small hands holding naturally. His young black adult face, short coiled hair and deep brown skin are unchanged. Preserve Daphne holding his arm and all outfits. The first six panels, eight adults' appearances, roofs, boats, burgundy details and all text stay exactly unchanged, plus both long Spanish cartelas. One full page, 1024 × 1536 seven panels. Do not write new labels.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-1ce0c7ec-9041-43ad-8ecf-d5864d75c96b.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/12-02-arianna.png"
+          ],
+          "generatedMaster": "exec-f244b636-dc9c-46b8-88f7-b21e8289437d.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Retouch only typography in the long cream NARRATOR BOX at left in the horizontal landscape panel between the group and the two boats. Correct the misspelled phrase. Erase and reset the entire three lines there in the same readable Spanish book serif italic, with exact accents, single-letter spacing, and identical left alignment. The EXACT caption is\n“Durante los días siguientes, la Costa Amalfitana dejó de ser para Hermione una sola vista hermosa sobre el mar y comenzó a dividirse en pueblos con colores, sonidos y aromas propios.”\nPrint \"una sola vista hermosa\" correctly, and \"sonidos\" means sounds, and “dejó” and “comenzó” are accented. Do not change the shape of the box unless it needs one line of room. Preserve the other short caption EXACT “Las dos se habían cambiado.” and every other part of the full existing art: baby Arianna at correct reduced small scale and support, both boats, doors, lighting, faces, lines, hairs and outfits, all seven panels. 1024×1536.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-f244b636-dc9c-46b8-88f7-b21e8289437d.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-1ce0c7ec-9041-43ad-8ecf-d5864d75c96b.png"
+          ],
+          "generatedMaster": "exec-83f7d0db-fc4f-4a13-a817-4e4f914f593d.png"
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "image": "paginas/c13-p134-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        689,
+        690
+      ],
+      "summary": "Blaise guía al grupo desde el Duomo hasta el Museo del Papel de Amalfi. Daphne completa la fecha del molino y Hermione examina las prensas y las hojas hechas a mano.",
+      "panels": [
+        {
+          "scene": "Escalinata alta y fachada de Sant'Andrea vistas desde Piazza del Duomo de Amalfi, caserío alrededor y figuras pequeñas. La familia entra por el flanco de la plaza. Se ven piedras bicolores del frente de la catedral casi frontal, arco ojival central y campanario lateral. Rotulación mínima, sin letreros decorativos.",
+          "sourceFragments": [
+            "desde la plaza del Duomo hasta el antiguo molino",
+            "la larga escalinata de la catedral"
+          ]
+        },
+        {
+          "scene": "En el molino del Museo del Papel, espacio de planta estrecha y muros de piedra sin pulir, luz de ventana. De izquierda Blaise de pelo corto natural negro y piel oscura con Daphne rubia al lado. Él muestra a Hermione de rizos castaños cómo un rodete de agua mueve el engranaje y los mazos de madera sobre cubetas. Arianna apoyada ahora naturalmente en su cadera izquierda; la guía no impide dar apoyo con mano. Esta explicación del mecanismo es visual, sin discurso inventado.",
+          "sourceFragments": [
+            "la forma en que el agua había impulsado las máquinas"
+          ]
+        },
+        {
+          "scene": "Daphne completa la explicación con su único globo, mira máquina y después a Blaise. Rubia con mechones de ondas cerradas como 12-02 y verde del vestido anterior, labios mate, ojos azules.",
+          "dialogue": [
+            "Daphne: Desde el siglo XIII."
+          ],
+          "sourceFragments": [
+            "Desde el siglo XIII"
+          ]
+        },
+        {
+          "scene": "Blaise gira a la derecha con ceja alzada, Arianna de pelo dorado segura en su antebrazo izquierdo y cuerpo apoyado al suyo. Su globo único, arqueo de sonrisa sin enfado.",
+          "dialogue": [
+            "Blaise: No había olvidado la fecha."
+          ],
+          "sourceFragments": [
+            "No había olvidado la fecha."
+          ]
+        },
+        {
+          "scene": "Primer plano corto de Daphne curiosa, una sola frase.",
+          "dialogue": [
+            "Daphne: Te la saltaste."
+          ],
+          "sourceFragments": [
+            "Te la saltaste."
+          ]
+        },
+        {
+          "scene": "Composición pareja desde cintura. Blaise replica con un único globo completo y vuelve a sonreír. Daphne se adelanta a besar su mejilla. Arianna abajo apoyada, si fuera de cuadro no inventar brazos.",
+          "dialogue": [
+            "Blaise: Estaba construyendo la historia antes de llegar a ella."
+          ],
+          "sourceFragments": [
+            "Estaba construyendo la historia antes de llegar a ella.",
+            "Daphne sonrió y besó su mejilla"
+          ]
+        },
+        {
+          "scene": "Hermione observa toda la prensa de madera y dos hojas con barbas de celulosa tendidas para secar, claroscuro del taller y ropa salvia y crema, collar zafiro. Manos lisas excepto anular izquierdo propio si claramente visible. Blaise continúa a distancia sin texto ficticio.",
+          "sourceFragments": [
+            "Hermione examinaba las prensas y las hojas gruesas que colgaban dentro del taller."
+          ]
+        },
+        {
+          "scene": "Exterior de Amalfi, el grupo vuelve hacia la plaza entre papel artesanal, cáscaras y un escaparate amarillo; el palacio/catedral aparece al fondo, sensación de sonido de campanas sin letras de efectos. Los detalles de cafetería discretos y humanos reales.",
+          "caption": "Al salir, las calles de Amalfi olían a café, masa dulce y cáscaras de limón.",
+          "sourceFragments": [
+            "Al salir, las calles de Amalfi olían a café, masa dulce y cáscaras de limón."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 134\n\nBlaise guía al grupo desde el Duomo hasta el Museo del Papel de Amalfi. Daphne completa la fecha del molino y Hermione examina las prensas y las hojas hechas a mano.\nDaphne: Desde el siglo XIII.\nBlaise: No había olvidado la fecha.\nDaphne: Te la saltaste.\nBlaise: Estaba construyendo la historia antes de llegar a ella.\nNarración: Al salir, las calles de Amalfi olían a café, masa dulce y cáscaras de limón.",
+      "actualPanelCount": 8,
+      "review": "Ocho viñetas, cuatro globos y una cartela íntegros. Visita al molino y a la prensa, con la ropa continuada de 133. Daphne y Blaise conservan sus caras del 12 y Arianna se apoya en Blaise. Pequeño halo claro en izquierda de Hermione.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p134-redibujo12-v3.png",
+      "sha256": "ee5129c13ad44b54481923d8802e07b1176eaea66ce3da0a9a596b64cfad241d",
+      "masterSha256": "9317162502ac21933fbc9b4e3a8dd13505a42a2de2f55de949c11811788d3e0d",
+      "ocrMissingCandidates": [
+        "estaba",
+        "construyendo",
+        "historia",
+        "antes",
+        "llegar"
+      ],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 134». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Rostros de Daphne, Blaise, Arianna, Astoria, Draco, Scorpius tomadas literalmente de 12-02. Modelo prioritario de caras y escala, no usar vestidos o rótulos.\nImagen 2: Rostros publicados de Hermione, Pansy y Robin del capítulo 12, proporciones, modo de pintar y textura. No copiar ropa ni joyas que no corresponden.\nImagen 3: Continuidad de la villa y escala de los personajes, color matinal. Daphne y Astoria ya se cambiaron a verde y azul, respetar modelos de caras de las imágenes 1–2.\n\nESCENA. PDF689–690. Amalfi, misma mañana. Primera plaza muestra la alta escalinata, fachada bicolor y entrada de la catedral de Sant’Andrea al fondo; después antiguo molino del Museo del Papel con suelo y cubetas de piedra, macizas vigas y mazos de madera movidos históricamente por rueda de agua, cubetas bajas para pulpa; prensa de tornillo de madera y hojas con barbas colgantes en plano distinto. Sobrio y artesanal, no maquinaria industrial moderna ni papel flotante. Mayor parte del foco es el diálogo entre Blaise y Daphne. Guarda nueve identidades inequívocas. DAPHNE rubia dorada larga ondulada con ojos azules y rostro de la viñeta del tren, ASTORIA castaña ondulada larga con ojos azul claro y cara propia, ambas completamente adultas; BLAISE castaño oscuro, iris café, rizos negros cortos compactos y adulta fisonomía del cap.12, no moderno degradado, lino azul noche y arena; DRACO rubio platino y gris azulado, fino lino marfil con rayas claras. Hermione pecosa de cabellos castaños recogidos sin gafas y ojos marrones, blusa salvia y lino crema, solo zafiro y un anillo halo claro en anular anatómico izquierdo; Pansy ojos verde oliva, una pinza dorada en lado izquierdo y bob negro, una única cadena finísima pálida H R P a muñeca izquierda, derecha y dedos desnudos, lino salvia de hombros y pantalón crema. Bebés humanos y pequeños, Robin castaño rizado y verde, Arianna dorado rizado y azul con ropita turquesa, Scorpius rubio platino y ojos gris azul con ropa gris clara. Apoyo de la cabeza, espalda y base según postura. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido. Ella en verde botella, él en lino marino y arena. Hermione salvia. Luz suave del taller y caras mates. No es aula ni patio palaciego por dentro.\n\nMAQUETACIÓN. Ocho viñetas con un general ancho inicial, segundo interior ancho, 3–5 tres reacciones cortas en misma fila y 6–7 dos cuadros más grandes, 8 cierre ancho. Márgenes finos y limpios. Solo cuatro globos en 3,4,5,6 y cartela en 8. Queda aire para cada frase.\n\nVIÑETA 1. Escalinata alta y fachada de Sant'Andrea vistas desde Piazza del Duomo de Amalfi, caserío alrededor y figuras pequeñas. La familia entra por el flanco de la plaza. Se ven piedras bicolores del frente de la catedral casi frontal, arco ojival central y campanario lateral. Rotulación mínima, sin letreros decorativos.\n\n\nVIÑETA 2. En el molino del Museo del Papel, espacio de planta estrecha y muros de piedra sin pulir, luz de ventana. De izquierda Blaise de pelo corto natural negro y piel oscura con Daphne rubia al lado. Él muestra a Hermione de rizos castaños cómo un rodete de agua mueve el engranaje y los mazos de madera sobre cubetas. Arianna apoyada ahora naturalmente en su cadera izquierda; la guía no impide dar apoyo con mano. Esta explicación del mecanismo es visual, sin discurso inventado.\n\n\nVIÑETA 3. Daphne completa la explicación con su único globo, mira máquina y después a Blaise. Rubia con mechones de ondas cerradas como 12-02 y verde del vestido anterior, labios mate, ojos azules.\nDaphne dice «Desde el siglo XIII.»\n\nVIÑETA 4. Blaise gira a la derecha con ceja alzada, Arianna de pelo dorado segura en su antebrazo izquierdo y cuerpo apoyado al suyo. Su globo único, arqueo de sonrisa sin enfado.\nBlaise dice «No había olvidado la fecha.»\n\nVIÑETA 5. Primer plano corto de Daphne curiosa, una sola frase.\nDaphne dice «Te la saltaste.»\n\nVIÑETA 6. Composición pareja desde cintura. Blaise replica con un único globo completo y vuelve a sonreír. Daphne se adelanta a besar su mejilla. Arianna abajo apoyada, si fuera de cuadro no inventar brazos.\nBlaise dice «Estaba construyendo la historia antes de llegar a ella.»\n\nVIÑETA 7. Hermione observa toda la prensa de madera y dos hojas con barbas de celulosa tendidas para secar, claroscuro del taller y ropa salvia y crema, collar zafiro. Manos lisas excepto anular izquierdo propio si claramente visible. Blaise continúa a distancia sin texto ficticio.\n\n\nVIÑETA 8. Exterior de Amalfi, el grupo vuelve hacia la plaza entre papel artesanal, cáscaras y un escaparate amarillo; el palacio/catedral aparece al fondo, sensación de sonido de campanas sin letras de efectos. Los detalles de cafetería discretos y humanos reales.\nCartela exacta: «Al salir, las calles de Amalfi olían a café, masa dulce y cáscaras de limón.»\n\nBlaise puede apoyar a Arianna en su cadera y sostener su cuerpo con su antebrazo mientras señala solo con la otra mano. Pelo largo dorado de Daphne y bob negro de Pansy muy distintos. Las bocas nunca en gesto de caricatura. Conservar la transición entre el molino y el exterior por cambios claros de arquitectura, misma mañana.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9cdc176a-08d1-435f-91c8-51372f704cf6.png"
+          ],
+          "generatedMaster": "exec-1bccdea8-5bc3-40b8-aa6f-15d490a64cbd.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Maintain the full portrait artwork and all framing exactly. Correct ONLY (1) extra adult woman on far right of the top and bottom outdoor panorama, with black updo, blue teardrop earrings, dark forest green. REMOVE her from both 1st and 8th panels, in her footprint add a natural continuation of the anonymous market and cathedral environs like behind her. The six specific main adult characters and distinct three infants remain. (2) DAPHNE is blonde, one small side flower clip, blue eyes. In the 1,2,3,5,6,8 panels, use the SAME sleeveless dark bottle-green V-neck dress with fine old-gold embroidery at neckline and waist, exact dress on 133. Avoid sleeves on her shoulder, preserve her face, arms and movements. (3) Maintain all four balloons and exact Spanish caption on original eight panels including «Desde el siglo XIII.», «No había olvidado la fecha.», «Te la saltaste.», «Estaba construyendo la historia antes de llegar a ella.» and «Al salir, las calles de Amalfi olían a café, masa dulce y cáscaras de limón.». Preserve other outfits, architecture and all type. Full portrait 1024×1536, title `Capítulo 13 · 134`.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-1bccdea8-5bc3-40b8-aa6f-15d490a64cbd.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9d37b03c-12f3-44a2-ba59-02632e1b7153.png"
+          ],
+          "generatedMaster": "exec-55f745b0-060d-436c-a8fa-d8d9676c9be9.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Single jewelry color edit on unchanged full Chapter 13 · 134 page. Panel 7, the lady at right inspecting the screw press as papers hang, Hermione has exactly one tiny CLEAR/WHITE diamond halo on her already drawn ring of left ring finger, not a blue stone. Make only that small blue ring sparkle white and transparent. Her dark BLUE oval sapphire NECKLACE stays blue. No other body, scene, pose, jewelry, lettering, boat, rendering or border changes. All four speech balloons and final caption unchanged and eight panels. Full 1024 × 1536 exact same page.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-55f745b0-060d-436c-a8fa-d8d9676c9be9.png"
+          ],
+          "generatedMaster": "exec-c200b894-55fe-4877-b044-87d3c3f4e71d.png"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "image": "paginas/c13-p135-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        690
+      ],
+      "summary": "La familia llega a pie a Atrani. Robin sigue con la mirada la ropa tendida y sus madres alternan el cochecito Zephyr y los brazos. Otro día visitan la villa romana de Minori.",
+      "panels": [
+        {
+          "scene": "Llegada a Atrani a pie desde Amalfi. Callejón pequeño con arcos, pasadizos y escaleras de piedra, ropa que cae hacia el paso desde un balconcito. Se abre atrás un tramo de la plaza pequeña y un asomo de mar. Cochecitos por suelo llano y sus portadores detrás.",
+          "caption": "Atrani se encontraba tan cerca que llegaron caminando.",
+          "sourceFragments": [
+            "Atrani se encontraba tan cerca que llegaron caminando."
+          ]
+        },
+        {
+          "scene": "Una cocina abre por el lateral, pan caliente junto a entrada y franja de mar al fondo por un pasadizo. A distancia los adultos pasan. Sin inventar transacciones ni diálogo.",
+          "sourceFragments": [
+            "El aroma del pan escapaba de las cocinas y se mezclaba con el del mar"
+          ]
+        },
+        {
+          "scene": "Primer plano del único Robin despierto en el Zephyr, pelo rizado castaño, cara de bebé humano de seis meses, ojos verdes, cuello crema con dos ribetes verdes, manos reales se alzan hacia sábana liviana del balcón. Pansy de bob negro y salvia se distingue con manos en manillar. El bebé permanece sujeto al sistema y la tela a buena distancia, sin enredarse.",
+          "sourceFragments": [
+            "Robin siguió con los ojos la ropa",
+            "estiró las manos"
+          ]
+        },
+        {
+          "scene": "Draco platino empuja el cochecito claro de Scorpius platino pequeño acostado de ojos gris azul, junto al escaparate donde se para Astoria de vestido azul. El Zephyr de Robin separado detrás. No añadir cuarto bebé ni otra pareja.",
+          "sourceFragments": [
+            "Draco empujaba el cochecito de Scorpius mientras Astoria se detenía frente a cada escaparate."
+          ]
+        },
+        {
+          "scene": "En la misma calle, Hermione de rizos y camisa salvia lleva a Robin apoyado contra pecho, mano en espalda y otra en asiento. Pansy ya empuja Zephyr vacío. Al fondo Blaise con Arianna pequeña al pecho avanza y Daphne enlaza suavemente su brazo para que baje el paso. Cartela solo si indicada.",
+          "sourceFragments": [
+            "Pansy y Hermione se turnaban para guiar el Zephyr adaptado de Robin",
+            "Daphne tiraba de su brazo"
+          ]
+        },
+        {
+          "scene": "Corte claro a otro día. Recorren la villa romana de Minori, patio bajo con columnas de mampostería antigua y suelo fragmentario, no copiar un palacio renacentista. Panorámica abierta. Cambian a lino ligero distinto: Hermione blusa marfil, Pansy camisa verde apagado y pantalón crema, Daphne vestido verde suave de otro día, Blaise lino azul medio, Astoria azul y Draco lino claro. Cada personaje conserva exactamente cara y pelo de referencia.",
+          "caption": "Otro día fueron a Minori.",
+          "sourceFragments": [
+            "Otro día fueron a Minori.",
+            "Visitaron la antigua villa romana"
+          ]
+        },
+        {
+          "scene": "Toma de escaparate de pastelería de Minori. Filas de delizie al limone de glaseado marfil tipo cúpula baja con ralladura, tarta baja de ricota y pera, pequeños pasteles de crema. Hermione y Blaise se acercan al vidrio desde lado calle, después todos pasarán a mesa en 136. Relieve sutil en vidrio, sin doblar retratos ni agregar rótulos.",
+          "sourceFragments": [
+            "filas de delizie al limone, tartas de ricota y pera, y pequeños pasteles cubiertos por crema."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 135\n\nLa familia llega a pie a Atrani. Robin sigue con la mirada la ropa tendida y sus madres alternan el cochecito Zephyr y los brazos. Otro día visitan la villa romana de Minori.\nNarración: Atrani se encontraba tan cerca que llegaron caminando.\nNarración: Otro día fueron a Minori.",
+      "actualPanelCount": 7,
+      "review": "Siete cuadros, dos cartelas exactas. Zephyr, Robin y Scorpius diferenciados y apoyados. Mismo top salvia de Pansy y cadena fina a izquierda, verde botella de Daphne en Atrani y ropa de otro día en Minori. El vestuario y los portadores se cotejaron con las páginas anteriores.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p135-redibujo12-v2.png",
+      "sha256": "5cdf068ee7f46125557c7809ef8d6b5d43559a5a2e0628900813766f53cecd72",
+      "masterSha256": "f602df5e118fead943e8054486a231f44d0d89b39538ba84ea9178e1cd252868",
+      "ocrMissingCandidates": [
+        "atrani",
+        "encontraba",
+        "cerca",
+        "llegaron",
+        "caminando"
+      ],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 135». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Retratos publicados de Hermione, Pansy y Robin, formas de ojos y cara, pelo, acabados, no vestirlos según referencia.\nImagen 2: Recortes originales publicados del capítulo 12. Daphne, Blaise, Arianna, Astoria, Draco y Scorpius por orden. Formas adultas y edades separadas.\nImagen 3: Referencia de atuendos y pelo para el primer día, grupo, dos vestidos y los portadores. Descartar la mujer en bata crema del panel de puerta, no es una integrante de la visita.\nImagen 4: SOLO perfil del Zephyr hecho en madera miel/latón/crema, capota fina beige y ruedas doradas. No copiar otros elementos.\n\nESCENA. PDF690. Dos días distintos. En Atrani: escaleras apareciendo entre casas, arcos de piedra, pequeños pasadizos de la plaza y mar distante, pan caliente y ropa tendida alta. El cochecito adaptado Zephyr es beige/miel, no negro urbano, con capota clara, ruedas de latón y base real, parecido al panel de 13-02. Tras un corte claro del día nuevo, Minori con restos romanos, viridario bajo cercado por pórticos, bóvedas romanas de cañón con piedra y ladrillo, jardín discreto, no mármol de villa actual. El escaparate siguiente muestra pasteles inconfundibles pequeños, luz real, sin nombres. Solo las seis personas adultas que salen: Hermione pelo castaño rizado, ojos marrones, pecosa, igual al 12, salvia y crema (Minori marfil), SOLO zafiro colgante y único halo claro en ANULAR IZQUIERDO; Pansy pelo negro bob, verde oliva pinza izquierda y pulsera izquierda delgada H R P con LOS DEDOS y mano derecha lisos, salvia opaca y lino crema; Daphne rubia dorada con ojos azules y las mismas ondas largas del 12-02, vestido verde botella (verde suave en Minori); Blaise piel morena oscura, rizos afro muy cortos, forma de cara de 12-02, lino marino (azul medio en Minori) y pantalón arena; Astoria castaña ondas largas y azul cobalto; Draco rubio platino, ojos gris azul, lino claro de raya sutil. Robin castaño de ojos verdes seis meses en ropa crema con ribete verde y verde oliva, Zephyr beige o apoyado en brazos solo cuando sale tal como guion; Scorpius rubio platino bebé con iris gris azul y ropa gris claro; Arianna rubio dorado ojos azules bebé en vestido turquesa. Las tres edades y tamaño de bebé, dedos humanos y tela que se distingue de piel. Sin adultos inventados en la familia. Gente de calles solo como pequeñas figuras anónimas. No dibujar la Eirena del recorte de personajes. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nMAQUETACIÓN. Siete paneles: pórtico ancho, segunda fila doble (pan y Robin), tercera fila doble (Draco/Astoria y Hermione/Pansy), cuarta fila doble (villa romana y pastelería). Solo dos cartelas exactas, sin diálogo ni rótulos comerciales.\n\nVIÑETA 1. Llegada a Atrani a pie desde Amalfi. Callejón pequeño con arcos, pasadizos y escaleras de piedra, ropa que cae hacia el paso desde un balconcito. Se abre atrás un tramo de la plaza pequeña y un asomo de mar. Cochecitos por suelo llano y sus portadores detrás.\nCartela exacta: «Atrani se encontraba tan cerca que llegaron caminando.»\n\nVIÑETA 2. Una cocina abre por el lateral, pan caliente junto a entrada y franja de mar al fondo por un pasadizo. A distancia los adultos pasan. Sin inventar transacciones ni diálogo.\n\n\nVIÑETA 3. Primer plano del único Robin despierto en el Zephyr, pelo rizado castaño, cara de bebé humano de seis meses, ojos verdes, cuello crema con dos ribetes verdes, manos reales se alzan hacia sábana liviana del balcón. Pansy de bob negro y salvia se distingue con manos en manillar. El bebé permanece sujeto al sistema y la tela a buena distancia, sin enredarse.\n\n\nVIÑETA 4. Draco platino empuja el cochecito claro de Scorpius platino pequeño acostado de ojos gris azul, junto al escaparate donde se para Astoria de vestido azul. El Zephyr de Robin separado detrás. No añadir cuarto bebé ni otra pareja.\n\n\nVIÑETA 5. En la misma calle, Hermione de rizos y camisa salvia lleva a Robin apoyado contra pecho, mano en espalda y otra en asiento. Pansy ya empuja Zephyr vacío. Al fondo Blaise con Arianna pequeña al pecho avanza y Daphne enlaza suavemente su brazo para que baje el paso. Cartela solo si indicada.\n\n\nVIÑETA 6. Corte claro a otro día. Recorren la villa romana de Minori, patio bajo con columnas de mampostería antigua y suelo fragmentario, no copiar un palacio renacentista. Panorámica abierta. Cambian a lino ligero distinto: Hermione blusa marfil, Pansy camisa verde apagado y pantalón crema, Daphne vestido verde suave de otro día, Blaise lino azul medio, Astoria azul y Draco lino claro. Cada personaje conserva exactamente cara y pelo de referencia.\nCartela exacta: «Otro día fueron a Minori.»\n\nVIÑETA 7. Toma de escaparate de pastelería de Minori. Filas de delizie al limone de glaseado marfil tipo cúpula baja con ralladura, tarta baja de ricota y pera, pequeños pasteles de crema. Hermione y Blaise se acercan al vidrio desde lado calle, después todos pasarán a mesa en 136. Relieve sutil en vidrio, sin doblar retratos ni agregar rótulos.\n\n\nMuestra que Hermione saca al mismo Robin del Zephyr solo en la quinta viñeta, puede aparecer vacío detrás. Dracula inexistente: Draco es exactamente su ficha. El bebé mira sábana y estira mano propia pequeña sin tocarla, y el papá es quien empuja el cochecito distinto de Scorpius. En nuevo día con ropa reposada y paleta no excesivamente saturada. Pie con margen crema sin crédito en lectura.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9d37b03c-12f3-44a2-ba59-02632e1b7153.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c13-p002-redibujo12-v6.webp"
+          ],
+          "generatedMaster": "exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Retoca íntegra la página de imagen 1. Solo ajustes de continuidad en ATRANI (primeros cinco cuadros) y accesorios. En cuadros 1, 3 y 5 la mujer de bob negro y pinza izquierda PANSY lleva exactamente el mismo top mate salvia de HOMBROS DESCUBIERTOS y pantalón lino crema que en imagen 2, igual a la ropa anterior a la excursión. Mujer de pelo rizado Hermione conserva blusa salvia de botones en Atrani, y cambia a lino marfil en Minori. No tocar los pendientes de otras personas ni añadir joyas. Primer plano de Robin alzando la mano (viñeta 3, derecha segunda fila): Pansy empuja el Zephyr, su mano izquierda sobre manillar tiene una cadena MUY FINA plateado claro con letras pequeñas H R P, elimina de esa muñeca el aro ancho dorado con cierre que añadió el borrador. Derecha desnuda y dedos lisos. En panel 5 el vestido de Daphne rubia, del lado derecho al fondo, todavía es VERDE BOTELLA oscuro SIN mangas con bordado fino dorado en escote igual a la primera viñeta, no verde claro de Minori. En Minori ya son otras prendas y el verde claro de Daphne es correcto. Siete viñetas completas 1024 × 1536, misma posición de cara, capas de rizo, veinte detalles de entorno cromático, bebé humano en brazos o en Zephyr según 1. Preserva las cartelas exactamente «Atrani se encontraba tan cerca que llegaron caminando.» y «Otro día fueron a Minori.», sin nuevos letreros.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/maestros/capitulo-13-redibujo-desde-pdf/c13-p132-redibujo12-v3.png"
+          ],
+          "generatedMaster": "exec-054206b4-af6d-492c-9df9-47a66a800647.png"
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "image": "paginas/c13-p136-redibujo12-v3.webp",
+      "sourcePdfPages": [
+        690,
+        691
+      ],
+      "summary": "En Minori, Blaise llena la mesa de postres para probarlos. Más tarde, en Cetara, explica la colatura de anchoa junto al puerto y Daphne le recuerda cuánto tiempo pasa en barriles.",
+      "panels": [
+        {
+          "scene": "Mesa pequeña al aire libre en Minori, con cinco platos pequeños de postre, tazas y cucharas. Primer plano de los platos. A su alrededor se identifican Daphne de verde suave, Blaise lino azul, Hermione marfil, Pansy verde mate y perfil de Robin seguro al costado en Zephyr. Casi toda la madera cubierta de postres, escala humana.",
+          "sourceFragments": [
+            "Blaise pidió suficientes postres para ocupar casi toda la mesa."
+          ]
+        },
+        {
+          "scene": "Daphne mira a Blaise, acercamiento, su globo exacto. Rostro, pelo y ojos de su página 12-02.",
+          "dialogue": [
+            "Daphne: Solo necesitamos elegir uno."
+          ],
+          "sourceFragments": [
+            "Solo necesitamos elegir uno"
+          ]
+        },
+        {
+          "scene": "Blaise alza una cuchara entre pulgar e índice y contesta sin desordenar la mesa; rizos cortos pequeños como 12-02 y piel castaña oscura.",
+          "dialogue": [
+            "Blaise: No puedes elegir correctamente sin probarlos todos."
+          ],
+          "sourceFragments": [
+            "No puedes elegir correctamente sin probarlos todos."
+          ]
+        },
+        {
+          "scene": "Daphne replica, apenas sonrisa. Blaise acaba a la vez de repartir cucharas y Hermione ve su gesto. Un único globo.",
+          "dialogue": [
+            "Daphne: Esa explicación funciona para ti con demasiadas cosas."
+          ],
+          "sourceFragments": [
+            "Esa explicación funciona para ti con demasiadas cosas.",
+            "comenzara a repartir las cucharas"
+          ]
+        },
+        {
+          "scene": "Segundo corte temporal a Cetara. Pequeño puerto de barcos de pesca de madera en perfiles naturales mediterráneos, cuerda, pescado y redes bien dibujadas junto a un comercio, aire limpio. La familia camina desde un extremo. Continúan los diseños de personajes de 12 con ligera transición de ropa.",
+          "caption": "Cetara olía de una forma completamente distinta.",
+          "sourceFragments": [
+            "Cetara olía de una forma completamente distinta."
+          ]
+        },
+        {
+          "scene": "Blaise muestra a Hermione una sola botella de vidrio de colatura di alici de color miel ámbar en una tienda portuaria. Un barril de madera y embudo de gota explican visualmente el proceso, no inventar explicación textual de la conservación; Daphne a su lado. Recipiente pequeño y líquido reconocible.",
+          "sourceFragments": [
+            "Blaise les mostró las botellas de colatura di alici",
+            "por qué el líquido tenía aquel tono ámbar"
+          ]
+        },
+        {
+          "scene": "Daphne indica con una mirada el barril y discreto gesto de mano. Blaise acepta el recordatorio de cuánto tiempo queda allí y besa suavemente sus dedos. Rostros adultos propios, manos anatómicas; es gesto breve no teatral. Sin globos porque PDF narra gesto y recordatorio indirectamente.",
+          "sourceFragments": [
+            "Daphne solo tuvo que recordarle el tiempo que permanecía en los barriles.",
+            "Él aceptó la corrección, besó sus dedos y continuó hablando sin perder el ritmo."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 136\n\nEn Minori, Blaise llena la mesa de postres para probarlos. Más tarde, en Cetara, explica la colatura de anchoa junto al puerto y Daphne le recuerda cuánto tiempo pasa en barriles.\nDaphne: Solo necesitamos elegir uno.\nBlaise: No puedes elegir correctamente sin probarlos todos.\nDaphne: Esa explicación funciona para ti con demasiadas cosas.\nNarración: Cetara olía de una forma completamente distinta.",
+      "actualPanelCount": 7,
+      "review": "Siete cuadros, tres globos y una cartela exactos. Robin está sentado y asegurado en el Zephyr y después se sostiene en brazos de Pansy, con un solo bebé y escala humana. Trajes de Minori continuados y cambio de lugar a Cetara, rostros de 12-02 y 12-95.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p136-redibujo12-v3.png",
+      "sha256": "58453664211816b3f2cad494e683fbeccf40350a19aab44719e75c807bc34940",
+      "masterSha256": "b90e298481cd8c4aff5e8344648502edcd21ca3c07a34c9a16a5c98c228da499",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Página vertical 1024 × 1536 de cómic narrativo fanfic español. Encabezado pequeño y limpio «Capítulo 13 · 136». Estilo de novela gráfica de las referencias del redibujo, tinta sutil, pintura digital, formas anatómicas naturales y rostros reconocibles. Composición original de cómic, globos marfil de texto castellano negro serif, tildes exactas. Escribir únicamente los diálogos y rótulos citados entre comillas sin los nombres de interlocutor y sin numeración impresa de las viñetas.\n\nREFERENCIAS EN ORDEN\nImagen 1: Retratos publicados de Hermione, Pansy y Robin, formas de ojos y cara, pelo, acabados, no vestirlos según referencia.\nImagen 2: Recortes originales publicados del capítulo 12. Daphne, Blaise, Arianna, Astoria, Draco y Scorpius por orden. Formas adultas y edades separadas.\nImagen 3: Referencia de atuendos y pelo para el primer día, grupo, dos vestidos y los portadores. Descartar la mujer en bata crema del panel de puerta, no es una integrante de la visita.\n\nESCENA. PDF690. Dos días distintos, encuadres de viajeros. Primero Minori: mesa pequeña de nogal sobre una terraza, se ve la pastelería en fondo y platos de cerámica blanca/azul. Pasteles distintos en escala de mano, delizie cúpulas crema sin copiar fruta, sutil ralladura de limón, tarta de ricota y pera cortada y pequeños bollos de crema. Después Cetara: muelle de pesca mediterráneo, botes cotidianos de madera de casco curvo, redes y pequeño comercio. Colatura di alici ámbar en botella pequeña, barril de madera, embudo sencillo. Sin explicaciones impresas no previstas. Solo las seis personas adultas que salen: Hermione pelo castaño rizado, ojos marrones, pecosa, igual al 12, salvia y crema (Minori marfil), SOLO zafiro colgante y único halo claro en ANULAR IZQUIERDO; Pansy pelo negro bob, verde oliva pinza izquierda y pulsera izquierda delgada H R P con LOS DEDOS y mano derecha lisos, salvia opaca y lino crema; Daphne rubia dorada con ojos azules y las mismas ondas largas del 12-02, vestido verde botella (verde suave en Minori); Blaise piel morena oscura, rizos afro muy cortos, forma de cara de 12-02, lino marino (azul medio en Minori) y pantalón arena; Astoria castaña ondas largas y azul cobalto; Draco rubio platino, ojos gris azul, lino claro de raya sutil. Robin castaño de ojos verdes seis meses en ropa crema con ribete verde y verde oliva, Zephyr beige o apoyado en brazos solo cuando sale tal como guion; Scorpius rubio platino bebé con iris gris azul y ropa gris claro; Arianna rubio dorado ojos azules bebé en vestido turquesa. Las tres edades y tamaño de bebé, dedos humanos y tela que se distingue de piel. Sin adultos inventados en la familia. Gente de calles solo como pequeñas figuras anónimas. No dibujar la Eirena del recorte de personajes. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nMAQUETACIÓN. Siete paneles. Mesa general arriba, segunda fila de tres para los turnos 2–4. Corte a muelle en el panorama 5 con cartela y dos encuadres de actores distintos en 6–7. Tres globos y una cartela, sin numeración interna.\n\nVIÑETA 1. Mesa pequeña al aire libre en Minori, con cinco platos pequeños de postre, tazas y cucharas. Primer plano de los platos. A su alrededor se identifican Daphne de verde suave, Blaise lino azul, Hermione marfil, Pansy verde mate y perfil de Robin seguro al costado en Zephyr. Casi toda la madera cubierta de postres, escala humana.\n\n\nVIÑETA 2. Daphne mira a Blaise, acercamiento, su globo exacto. Rostro, pelo y ojos de su página 12-02.\nDaphne dice «Solo necesitamos elegir uno.»\n\nVIÑETA 3. Blaise alza una cuchara entre pulgar e índice y contesta sin desordenar la mesa; rizos cortos pequeños como 12-02 y piel castaña oscura.\nBlaise dice «No puedes elegir correctamente sin probarlos todos.»\n\nVIÑETA 4. Daphne replica, apenas sonrisa. Blaise acaba a la vez de repartir cucharas y Hermione ve su gesto. Un único globo.\nDaphne dice «Esa explicación funciona para ti con demasiadas cosas.»\n\nVIÑETA 5. Segundo corte temporal a Cetara. Pequeño puerto de barcos de pesca de madera en perfiles naturales mediterráneos, cuerda, pescado y redes bien dibujadas junto a un comercio, aire limpio. La familia camina desde un extremo. Continúan los diseños de personajes de 12 con ligera transición de ropa.\nCartela exacta: «Cetara olía de una forma completamente distinta.»\n\nVIÑETA 6. Blaise muestra a Hermione una sola botella de vidrio de colatura di alici de color miel ámbar en una tienda portuaria. Un barril de madera y embudo de gota explican visualmente el proceso, no inventar explicación textual de la conservación; Daphne a su lado. Recipiente pequeño y líquido reconocible.\n\n\nVIÑETA 7. Daphne indica con una mirada el barril y discreto gesto de mano. Blaise acepta el recordatorio de cuánto tiempo queda allí y besa suavemente sus dedos. Rostros adultos propios, manos anatómicas; es gesto breve no teatral. Sin globos porque PDF narra gesto y recordatorio indirectamente.\n\n\nMantener diferencias de piel y ojos en todos los ángulos. El beso de dedos es breve y se ve una sola mano cadenciosa, su otra mano apoyada en el mostrador, nada de manos extra. Sin atribuir a persona equivocada cada chiste. Ropa de Minori H marfil, P salvia y crema, D verde suave y B azul medio. Mantén diseño exacto de capítulo 12, no blancura de piel saturada.\nMantener rostros y ropa de referencia. Una sola voz y cola de globo correctamente ubicada por turno. Sin recortar diálogos ni añadir texto o créditos a la ilustración.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-rostros.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-9d37b03c-12f3-44a2-ba59-02632e1b7153.png"
+          ],
+          "generatedMaster": "exec-0f184e73-0d53-4f84-9a22-e2c4f267f25c.png"
+        },
+        {
+          "selected": false,
+          "prompt": "Retoque preciso conservando las siete viñetas, diálogos e identidades de toda la página. (1) En la viñeta panorámica superior de MINORI, corrige escala del bebé Robin a la derecha: es de seis meses, no niño grande. El único Robin va sentado más abajo, sujeto en el asiento pequeño de su Zephyr beige, con apoyo de espalda y cintura, solo su mejilla redonda, cabeza de rizos castaños, una mano pequeña y un hombro pueden asomar por debajo del nivel de la mesa. Pansy tiene bob y pinza, su muñeca derecha junto a mentón queda desnuda y la única cinta pálida finísima H/R/P se pone solo en la muñeca anatómica izquierda si entra apoyada sobre mesa. Elimina aro rígido dorado del borrador. Hermione cambia únicamente el escote a camisa de lino marfil de botones de escena anterior, con su único zafiro. Daphne en los cuatro cuadros de Minori lleva exactamente vestido VERDE SALVIA CLARO liso sin bordado brillante. (2) En la panorámica de CETARA (quinta viñeta, bajo la fila estrecha), borra del suelo el niño que está andando entre Pansy y Draco. Es el bebé Robin de seis meses y va completamente sentado en brazos de PANSY, cerca del torso de ella, con la izquierda bajo sus piernas y la derecha sosteniendo torso y espalda, pequeño como en los retratos publicados de 12, camisa crema ribete verde y pantalón oliva, piel y dedos humanos. No hay bebé caminando ni dedos con anillos sobre ella. Draco no sostiene su mano, deja caer su brazo de forma natural o guarda mano en bolsillo. Daphne viste verde botella y oro tenue en CETARA, incluye ese mismo color en las viñetas 6 y 7 finales. (3) En 6 y 7 no cambiar las caras, globo, posturas, botella o barril. Mantener el pelo oscuro rizado exacto de Blaise de 12-02 y la cara de Daphne del 12. No cambiar los tres diálogos de Minori, una cartela exacta y todas las letras. No tocar otro elemento, misma fuente, bordes y 1024 ×1536 vertical.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-0f184e73-0d53-4f84-9a22-e2c4f267f25c.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-transicion-amalfi.png"
+          ],
+          "generatedMaster": "exec-3151fe3a-623f-4956-9382-47dec97874f6.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Small clothing continuity retouch on the COMPLETE page. Only in the broad TOP panel at table in Minori, change the blouse of Pansy, the black chin-length bob woman in green with a gold hairpin next to baby Robin at far right. Replace her collared dark green linen blouse with the same exact sage green off-shoulder fitted top with pleated band that she wears in the Minori panorama of image 2 (already in panel 5 of image 1 too). Keep her resting hand and wrist bare, unique fine H R P white-metal chain only on her anatomical left, no new rings. Keep Robin a tiny HUMAN six-month sitter supported and strapped in beige Zephyr, and below the table as he is. All other panels including Pansy holding small Robin safely in Cetara remain unchanged. Do not change any of the other people's dress, hair, jewelry, faces, numbers, chapter 12 style, action, poses, original accents, 3 dialogue balloons and caption, all seven panels, margins, places or exact portrait 1024 × 1536 dimensions.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3151fe3a-623f-4956-9382-47dec97874f6.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-054206b4-af6d-492c-9df9-47a66a800647.png"
+          ],
+          "generatedMaster": "exec-d0db9fe2-74ed-4463-a889-32cea2820cae.png"
+        }
+      ]
+    }
+  ]
+}
