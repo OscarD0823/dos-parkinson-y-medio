@@ -1,7 +1,7 @@
 # La Dolce Vita · nuevo dibujo
 
 <!-- AVANCE-REDIBUJO -->
-Se han publicado 132 de las 132 páginas existentes del capítulo 13 con el nuevo dibujo. El lector tiene 534 ilustraciones.
+Se han publicado 140 de las 140 páginas existentes del capítulo 13 con el nuevo dibujo. El lector tiene 542 ilustraciones.
 <!-- AVANCE-REDIBUJO -->
 
 El capítulo se vuelve a ilustrar desde el PDF de Nicole_Winkel, páginas 572–744. Las caras, las proporciones y el acabado del capítulo 12 son las referencias fijas. La ropa, las acciones y los escenarios siguen el pasaje fuente. Las imágenes se crean con ImageGen integrada, se revisan completas y se contrastan con sus diálogos.
@@ -117,3 +117,5 @@ Las versiones anteriores siguen disponibles en el historial y en sus archivos. L
 - Páginas 118–121. [Guiones, referencias y revisión](prompts-redibujo-13-118-121.json).
 
 - Páginas 1–4. [Guiones, referencias y revisión](prompts-redibujo-13-01-04-identidad-c12-2026-12-01.json).
+
+- Páginas 5–8. [Guiones, referencias y revisión](prompts-redibujo-13-05-08-identidad-c12-2026-12-01.json).
