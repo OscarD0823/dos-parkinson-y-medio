@@ -1,0 +1,374 @@
+{
+  "chapter": 13,
+  "title": "La Dolce Vita",
+  "date": "2026-12-01",
+  "tool": "ImageGen integrada",
+  "sourcePdf": "E:\\2_Parkison_y_Medio\\cap1.pdf",
+  "sourceSha256": "825128282a8c289887703300259712b9d9b6a74611717cb03ea3a36ae7dd402f",
+  "illustratedBlock": [
+    137,
+    140
+  ],
+  "chapterComplete": false,
+  "pages": [
+    {
+      "page": 137,
+      "image": "paginas/c13-p137-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        690,
+        691
+      ],
+      "summary": "Las familias visitan Villa Rufolo y Villa Cimbrone, en Ravello. Hermione mira desde la Terraza del Infinito y reconoce la distancia que han recorrido.",
+      "panels": [
+        {
+          "scene": "Abre Ravello desde la altura, casas, jardines y caminos en piedra con el mar abajo y la familia de espaldas al paisaje. Comienza otro día. Paleta templada, sin flotación de gente.",
+          "sourceFragments": [
+            "Ravello los recibió desde lo alto."
+          ],
+          "caption": "Ravello los recibió desde lo alto."
+        },
+        {
+          "scene": "En los jardines de Villa Rufolo, torre cuadrada medieval a distancia y terraza de conciertos. Blaise camina al lado de Daphne y habla haciendo un gesto de abierto de mano, sin bocadillo ya que el texto narra lo que dijeron. Daphne lleva su brazo con naturalidad y Arianna duerme sostenida en portabebés crema delante de Blaise.",
+          "sourceFragments": [
+            "Blaise hablaba de los conciertos celebrados sobre los jardines"
+          ]
+        },
+        {
+          "scene": "Daphne completa lo de Wagner con una sonrisa que Blaise reconoce y Hermione escucha. Sin citas inventadas o fechas impresas. Dar prioridad a su cara rubia del 12-02 y a la mano natural de apoyo bajo la bebé.",
+          "sourceFragments": [
+            "Daphne añadió el año en que Wagner había visitado el lugar"
+          ]
+        },
+        {
+          "scene": "En Villa Cimbrone, lateral de sendero fresco con roca, hojas que mueve el viento y columnas de jardín, esto es otro sitio. Hermione y Pansy caminan con Robin humano y pequeño, uno solo en brazos de Pansy, apoyado por antebrazo bajo asiento y espalda.",
+          "sourceFragments": [
+            "Después caminaron hasta los jardines de Villa Cimbrone.",
+            "las plantas se movían con un viento mucho más fresco"
+          ]
+        },
+        {
+          "scene": "Terraza del Infinito con balaustrada recta, bustos clásicos del borde como esculturas, mar muy por debajo. Hermione mira desde un lugar seguro, apenas levanta la cabeza. No escribir etiqueta turística ni nombres.",
+          "sourceFragments": [
+            "Desde la Terraza del Infinito, Hermione observó cómo la costa se extendía a ambos lados"
+          ]
+        },
+        {
+          "scene": "Semiperfil de Hermione de ojos castaños y mechones castaños libres, reconocible de 12-70, Pansy a distancia y la costa ya recorrida a ambos lados. El contraste sale de la luz sobre la piedra. Cartela exacta del cierre y una pequeña vista de horizonte detrás.",
+          "sourceFragments": [
+            "comprendió por primera vez la distancia que habían recorrido durante aquellos días."
+          ],
+          "caption": "Comprendió por primera vez la distancia que habían recorrido durante aquellos días."
+        }
+      ],
+      "transcript": "Capítulo 13 · 137\n\nLas familias visitan Villa Rufolo y Villa Cimbrone, en Ravello. Hermione mira desde la Terraza del Infinito y reconoce la distancia que han recorrido.\nNarración: Ravello los recibió desde lo alto.\nNarración: Comprendió por primera vez la distancia que habían recorrido durante aquellos días.",
+      "actualPanelCount": 6,
+      "review": "Seis viñetas y dos cartelas exactas. Ravello, jardines y terraza distinguidos. Elenco de seis adultos, Arianna bien apoyada por Blaise en el mismo portabebés y Robin en brazos de Pansy. Cotejo de fisonomías con 12-02, 12-70 y 12-95.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p137-redibujo12-v2.png",
+      "sha256": "c1de30685bf045f2eb141ecafdfd92b704d32d51f3b8f2d7d51da64742654181",
+      "masterSha256": "e8096a1222dca6206048f848dab9a70174a00de3c596dad671b6b6ce98199181",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Una página de cómic narrativo vertical de 1024 × 1536, «Capítulo 13 · 137». Tinta fina, acabado natural mate, textura sutil, poses distintas. Globos claros marfil y tipos españoles en serif legible. Solo los diálogos y cartelas exactos citados. Mantener títulos, acentos y volúmenes.\n\nREFERENCIAS\nImagen 1. Real published sketches of Pansy, Hermione with loose hair and infant Robin from chapter 12. Derive exact profiles, natural eyes, outlines and infant scale. Ignore costumes.\nImagen 2. Original portraits of Daphne, Blaise, Arianna, Astoria, Draco, Scorpius from Chapter 12. Ages and physiognomy are exact.\nImagen 3. Physical scale, Pansy's almond green olive eyes and darker pained bob, portrait and entire visual handling, no pajamas or seasonal background.\nImagen 4. Last travel faces are not the model. Used only for luggage/costume continuity and the beige brass Zephyr, inside a different town now.\nImagen 5. Use adult Hermione's real brown eyes, natural nose and cheek freckles and proportions. Her chestnut curls form her familiar loose arrangement, dress follows today's notes.\n\nENTORNO Y MODELOS\nRavello alto y de clima más fresco, entre Villa Rufolo y Villa Cimbrone. Las torres cuadradas de Rufolo, un pórtico con arcos y una terraza de conciertos inferior en jardín. La Terraza del Infinito de Cimbrone tiene barandal de piedra y bustos de mármol clásico en pedestales en el borde; es otro sitio con mar lejano por debajo. Vestuario de excursión: Hermione lino marfil y salvia suave y rizos sueltos, Pansy camisola azul cielo y pantalón marfil, Daphne vestido verde, Blaise camisa cruda fría y pantalón arena, Draco y Astoria opcionales solo planos generales. Robin crema de ribete verde. Arianna lleva ropa turquesa suave, pecho del padre sostenido. Seis adultos, tres infantes según encuadres. Pansy bob negro corto de 12-95 con ondulación baja de un lado y mechón fino, ojos oliváceos alargados, una sola pinza fina izquierda y mano lisa con cadena diminuta blanca H/R/P solo en muñeca izquierda. Hermione ojos café oscuros y pecas del 12, cabello castaño ondulado con rizos sueltos alrededor del rostro, zafiro azul pequeño y único anillo halo claro izquierda. Daphne rubia dorada de ojos azules y cara de 12-02, Blaise con pelo negro muy corto de rizo cerca del cuero cabelludo y piel oscura neutral, ojos marrones. Astoria castaña de ojos azules y Draco platino gris azulado, su propia anatomía de rostros. Robin bebé de unos seis meses, castaño rizado y verde, Arianna rubito dorado azul y Scorpius rubio platino gris-azul. Escala humana de bebés y manos. Cada bebé aparece una vez y va completamente apoyado en brazos o cochecito, nunca de pie. Pequeños reflejos y tono natural de piel aun bajo luz cálida. Luz real en entorno, protagonista nunca glossy. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nVIÑETAS\nSeis viñetas. Panorámica 1, fila 2–3, fila 4–5, final ancho 6. Dos cartelas en el comienzo y cierre y NINGÚN globo. No imprimir nombres de lugares fuera de esas cartelas.\n1. Abre Ravello desde la altura, casas, jardines y caminos en piedra con el mar abajo y la familia de espaldas al paisaje. Comienza otro día. Paleta templada, sin flotación de gente.\nCartela exacta «Ravello los recibió desde lo alto.»\n\n2. En los jardines de Villa Rufolo, torre cuadrada medieval a distancia y terraza de conciertos. Blaise camina al lado de Daphne y habla haciendo un gesto de abierto de mano, sin bocadillo ya que el texto narra lo que dijeron. Daphne lleva su brazo con naturalidad y Arianna duerme sostenida en portabebés crema delante de Blaise.\n\n\n3. Daphne completa lo de Wagner con una sonrisa que Blaise reconoce y Hermione escucha. Sin citas inventadas o fechas impresas. Dar prioridad a su cara rubia del 12-02 y a la mano natural de apoyo bajo la bebé.\n\n\n4. En Villa Cimbrone, lateral de sendero fresco con roca, hojas que mueve el viento y columnas de jardín, esto es otro sitio. Hermione y Pansy caminan con Robin humano y pequeño, uno solo en brazos de Pansy, apoyado por antebrazo bajo asiento y espalda.\n\n\n5. Terraza del Infinito con balaustrada recta, bustos clásicos del borde como esculturas, mar muy por debajo. Hermione mira desde un lugar seguro, apenas levanta la cabeza. No escribir etiqueta turística ni nombres.\n\n\n6. Semiperfil de Hermione de ojos castaños y mechones castaños libres, reconocible de 12-70, Pansy a distancia y la costa ya recorrida a ambos lados. El contraste sale de la luz sobre la piedra. Cartela exacta del cierre y una pequeña vista de horizonte detrás.\nCartela exacta «Comprendió por primera vez la distancia que habían recorrido durante aquellos días.»\n\nMostrar vistas diferenciadas, con aire fresco y costa lejos. En dos escenas de conversación son narradas, no hay diálogos escritos para ellas.\nEntrega una página con lectura completa, sin watermark en la lectura.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-transicion-amalfi.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p095.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p086.webp"
+          ],
+          "generatedMaster": "exec-e0b33472-b498-481a-b86f-788d90aba3e5.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Retouch only top and second-row right panel of complete 6-panel comic. Top panorama: REMOVE the extra adult with dark updo, blue teardrop earring and cream WRAP at FAR RIGHT. The three men/women and THREE other young adults remain six total, exact poses. Fill the empty right edge with the same coast, wall and focus. Second row far right (PANEL 3): Arianna stays explicitly in BLAISE'S front beige carrier just like in second-row left panel 2. Baby is naturally supported against Blaise’s beige shirt with his identical carrier both shoulder straps, no duplicate straps. Daphne in green stays left and points out the date without wearing any carrier. Baby asleep in turquoise once, even smaller than mom's handspan as appropriate, short human blond curls and cheeks. Keep all faces, Hermione's clothes and hands gesture at panel 3, the entire other 4 panels, all colors, EXACT words in BOTH captions, pearl/blue jewelry only the correct people, total six panels and 1024 × 1536.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-e0b33472-b498-481a-b86f-788d90aba3e5.png"
+          ],
+          "generatedMaster": "exec-ef74f17c-32c4-4bff-9139-550e52441aaf.png"
+        }
+      ]
+    },
+    {
+      "page": 138,
+      "image": "paginas/c13-p138-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        691
+      ],
+      "summary": "Astoria recorre las tiendas de cerámica de Vietri sul Mare. Draco termina con las cajas mientras Pansy le da un consejo.",
+      "panels": [
+        {
+          "scene": "Panorámica de Vietri sul Mare, cerámica artesanal en aleros, banco y respetuosa escala del pueblo. Cara sonriente de Astoria de castaño largo y ojos azul claro. Draco platino y azul grisáceo detrás. Cartela literal fuera de los rostros.",
+          "sourceFragments": [
+            "Vietri sul Mare pertenecía casi por completo a Astoria."
+          ],
+          "caption": "Vietri sul Mare pertenecía casi por completo a Astoria."
+        },
+        {
+          "scene": "Escaparate visto al sesgo con jarras, platos, limones, peces y azulejos azules, amarillos y verdes. Astoria cruza la puerta y sale con dos cajas pequeñas de cartón marrón claro. No añadir letreros por encima de los motivos.",
+          "sourceFragments": [
+            "Los escaparates estaban llenos de platos, jarras, peces, limones, pequeñas figuras y azulejos",
+            "Astoria entró en una tienda y salió con dos cajas."
+          ]
+        },
+        {
+          "scene": "Astoria se detiene ante otro escaparate al otro lado de la calle, ya le ha dado las dos cajas a Draco. Él las lleva bien apoyadas bajo un brazo, no tiene bebé en los brazos. Su globo exacto.",
+          "sourceFragments": [
+            "No necesitamos más cerámica"
+          ],
+          "dialogue": [
+            "Draco: No necesitamos más cerámica."
+          ]
+        },
+        {
+          "scene": "Astoria responde con los hombros hacia el local y mirada hacia Draco. Mantener pelo castaño y ojos claros de su modelo.",
+          "sourceFragments": [
+            "Todavía no he comprado nada para nuestra habitación."
+          ],
+          "dialogue": [
+            "Astoria: Todavía no he comprado nada para nuestra habitación."
+          ]
+        },
+        {
+          "scene": "Draco mira una de las cajas y replica con una ceja erguida, pelo platino frío, sin canas de edad avanzada.",
+          "sourceFragments": [
+            "Compraste una lámpara."
+          ],
+          "dialogue": [
+            "Draco: Compraste una lámpara."
+          ]
+        },
+        {
+          "scene": "Astoria señala el salón en su respuesta con una mano libre, gesto ligero, su frase íntegra.",
+          "sourceFragments": [
+            "La lámpara es para el salón."
+          ],
+          "dialogue": [
+            "Astoria: La lámpara es para el salón."
+          ]
+        },
+        {
+          "scene": "Pansy pasa con Robin apoyado en brazos, adulto de bob, iris verde y pinza idénticos a 12-95, bebé castaño humano de ojos verdes y pequeño. Su único globo completo dirige ambas frases a Draco.",
+          "sourceFragments": [
+            "No intentes detenerla. Solo conseguirás cargar más cosas mientras lo hace."
+          ],
+          "dialogue": [
+            "Pansy: No intentes detenerla. Solo conseguirás cargar más cosas mientras lo hace."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 138\n\nAstoria recorre las tiendas de cerámica de Vietri sul Mare. Draco termina con las cajas mientras Pansy le da un consejo.\nNarración: Vietri sul Mare pertenecía casi por completo a Astoria.\nDraco: No necesitamos más cerámica.\nAstoria: Todavía no he comprado nada para nuestra habitación.\nDraco: Compraste una lámpara.\nAstoria: La lámpara es para el salón.\nPansy: No intentes detenerla. Solo conseguirás cargar más cosas mientras lo hace.",
+      "actualPanelCount": 7,
+      "review": "Siete viñetas y cinco globos completos más cartela. Astoria y Draco conservan los tonos, ojos y contornos de 12-02; se transfiere la cerámica de forma que Draco queda libre para las cajas. Robin humano pequeño sostenido por Pansy, cruce de diálogo exacto.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p138-redibujo12-v1.png",
+      "sha256": "715c4e21b663c5bf095e8becb59cfac948c3123bf4b9cf1c609f1581fa7eccb7",
+      "masterSha256": "253d4adbc2628de97ba1c73f1022ae2304fa25dab5bf4b79deff9465e2ab307d",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": true,
+          "prompt": "Una página de cómic narrativo vertical de 1024 × 1536, «Capítulo 13 · 138». Tinta fina, acabado natural mate, textura sutil, poses distintas. Globos claros marfil y tipos españoles en serif legible. Solo los diálogos y cartelas exactos citados. Mantener títulos, acentos y volúmenes.\n\nREFERENCIAS\nImagen 1. Real published sketches of Pansy, Hermione with loose hair and infant Robin from chapter 12. Derive exact profiles, natural eyes, outlines and infant scale. Ignore costumes.\nImagen 2. Original portraits of Daphne, Blaise, Arianna, Astoria, Draco, Scorpius from Chapter 12. Ages and physiognomy are exact.\nImagen 3. Physical scale, Pansy's almond green olive eyes and darker pained bob, portrait and entire visual handling, no pajamas or seasonal background.\nImagen 4. Last travel faces are not the model. Used only for luggage/costume continuity and the beige brass Zephyr, inside a different town now.\n\nENTORNO Y MODELOS\nVietri sul Mare. Calle mediana de piedra, cerámica artesanal policroma en zócalos, bancos y tienda, objetos de tamaño normal, escaparate lleno y no clonación. Un día nuevo. Astoria vestido lino azul pizarra, ojos azul claro y cabello castaño ondulado suelto, Draco camisa pálida verde gris y pantalón crema, lleva dos cajas encajadas bajo un brazo. Pansy lino azul humo y marfil, Robin camisa crema de ribe verde y pantalón olive, va completamente sostenido por su madre. Solo esas tres personas adultas necesarias, no sumar bebé a Draco porque tiene cajas. Seis adultos, tres infantes según encuadres. Pansy bob negro corto de 12-95 con ondulación baja de un lado y mechón fino, ojos oliváceos alargados, una sola pinza fina izquierda y mano lisa con cadena diminuta blanca H/R/P solo en muñeca izquierda. Hermione ojos café oscuros y pecas del 12, cabello castaño ondulado con rizos sueltos alrededor del rostro, zafiro azul pequeño y único anillo halo claro izquierda. Daphne rubia dorada de ojos azules y cara de 12-02, Blaise con pelo negro muy corto de rizo cerca del cuero cabelludo y piel oscura neutral, ojos marrones. Astoria castaña de ojos azules y Draco platino gris azulado, su propia anatomía de rostros. Robin bebé de unos seis meses, castaño rizado y verde, Arianna rubito dorado azul y Scorpius rubio platino gris-azul. Escala humana de bebés y manos. Cada bebé aparece una vez y va completamente apoyado en brazos o cochecito, nunca de pie. Pequeños reflejos y tono natural de piel aun bajo luz cálida. Luz real en entorno, protagonista nunca glossy. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nVIÑETAS\nSiete viñetas. Primera y segunda más amplias, luego dos filas de reacciones y consejo final largo. Una cartela exacta y cinco globos exactos sin interrumpir orden. El globo mayor de Pansy debe caber en última viñeta.\n1. Panorámica de Vietri sul Mare, cerámica artesanal en aleros, banco y respetuosa escala del pueblo. Cara sonriente de Astoria de castaño largo y ojos azul claro. Draco platino y azul grisáceo detrás. Cartela literal fuera de los rostros.\nCartela exacta «Vietri sul Mare pertenecía casi por completo a Astoria.»\n\n2. Escaparate visto al sesgo con jarras, platos, limones, peces y azulejos azules, amarillos y verdes. Astoria cruza la puerta y sale con dos cajas pequeñas de cartón marrón claro. No añadir letreros por encima de los motivos.\n\n\n3. Astoria se detiene ante otro escaparate al otro lado de la calle, ya le ha dado las dos cajas a Draco. Él las lleva bien apoyadas bajo un brazo, no tiene bebé en los brazos. Su globo exacto.\nDraco dice «No necesitamos más cerámica.»\n\n4. Astoria responde con los hombros hacia el local y mirada hacia Draco. Mantener pelo castaño y ojos claros de su modelo.\nAstoria dice «Todavía no he comprado nada para nuestra habitación.»\n\n5. Draco mira una de las cajas y replica con una ceja erguida, pelo platino frío, sin canas de edad avanzada.\nDraco dice «Compraste una lámpara.»\n\n6. Astoria señala el salón en su respuesta con una mano libre, gesto ligero, su frase íntegra.\nAstoria dice «La lámpara es para el salón.»\n\n7. Pansy pasa con Robin apoyado en brazos, adulto de bob, iris verde y pinza idénticos a 12-95, bebé castaño humano de ojos verdes y pequeño. Su único globo completo dirige ambas frases a Draco.\nPansy dice «No intentes detenerla. Solo conseguirás cargar más cosas mientras lo hace.»\n\nRespetar dedos reales en cajas y bebé. Collar de Hermione no aparece ya que no está en este momento. Sin copiar diálogos ni letras desde las referencias.\nEntrega una página con lectura completa, sin watermark en la lectura.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-transicion-amalfi.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p095.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png"
+          ],
+          "generatedMaster": "exec-dcb39c36-5a5c-465e-97b3-363d8f5eb9c3.png"
+        }
+      ]
+    },
+    {
+      "page": 139,
+      "image": "paginas/c13-p139-redibujo12-v2.webp",
+      "sourcePdfPages": [
+        691
+      ],
+      "summary": "En Positano, las compras alargan el recorrido. Hermione reconoce los pueblos por sus aromas y recuerda las galerías que visitaron.",
+      "panels": [
+        {
+          "scene": "Calle en cuesta en Positano, boutiques con lino en barras discretas y edificios escalonados al fondo. Primer vistazo desde una esquina. Vestidos y tejidos en sus propias formas. Las de capítulo 12 siguen reconocibles en el nuevo vestuario.",
+          "sourceFragments": [
+            "En Positano encontraron calles llenas de boutiques con vestidos ligeros, camisas de lino y telas"
+          ]
+        },
+        {
+          "scene": "Pansy de bob y pantalón de lino, Daphne larga rubia y Astoria castaña se detienen frente a una vitrina. Hermione cerca con una mano en el manillar del Zephyr adaptado y su otro lado libre, Robin seguro bajo la capota. No añadir marcas de tiendas modernas.",
+          "sourceFragments": [
+            "Pansy, Daphne y Astoria redujeron el paso frente a cada escaparate"
+          ]
+        },
+        {
+          "scene": "Café y jabón natural amarillo en plano corto y vista a tramos de escaleras en sombra. Pansy lleva pulsera fina izquierda y mira tela clara con la otra mano; evitar repetición exacta de la toma anterior.",
+          "sourceFragments": [
+            "El aroma de los jabones y perfumes de limón escapaba de algunas tiendas, mezclándose con el café y el mar."
+          ]
+        },
+        {
+          "scene": "Retrato de Hermione recordando, con dos o tres recuadros de fondo suavemente contenidos dentro de la viñeta: café y cáscaras de Amalfi, pan de Atrani, delizia de Minori. Es montaje sensorial, no una tienda que venda los tres.",
+          "sourceFragments": [
+            "Hermione descubrió que podía distinguir los pueblos incluso después de abandonarlos."
+          ],
+          "caption": "Hermione descubrió que podía distinguir los pueblos incluso después de abandonarlos."
+        },
+        {
+          "scene": "Continuación visual del recuerdo en una viñeta sin diálogo. Cuerda y sal de Cetara, sendero y piedra húmeda de Ravello, cerámica en azules y amarillos de Vietri. Sin hacer varios paneles extra ni cartelas inventadas.",
+          "sourceFragments": [
+            "Cetara, en la sal y el puerto",
+            "Ravello se le quedó en la memoria como piedra húmeda",
+            "cerámicas brillantes"
+          ]
+        },
+        {
+          "scene": "Entrada a una galería de la costa, tamaño humano, ventana abierta al mar y dos o tres visitantes de la familia entrando. Paredes con obras y una talla aislada; hilo de luz marina. Zephyr beige a la derecha va acompañado, no se deja solo.",
+          "sourceFragments": [
+            "Las galerías aparecieron dentro de todos aquellos recorridos."
+          ],
+          "caption": "Las galerías aparecieron dentro de todos aquellos recorridos."
+        },
+        {
+          "scene": "Pared siguiente con cuadros de pescadores, dos pequeños retratos, un paisaje de tonos azules y amarillos visto desde lejos, una escultura en pedestal. Hermione se queda apoyada junto al Zephyr con Pansy al lado, preludio del momento con Robin. No atribuir obras a artista real.",
+          "sourceFragments": [
+            "Las paredes estaban cubiertas por paisajes de la costa, retratos, esculturas y escenas de pescadores"
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 139\n\nEn Positano, las compras alargan el recorrido. Hermione reconoce los pueblos por sus aromas y recuerda las galerías que visitaron.\nNarración: Hermione descubrió que podía distinguir los pueblos incluso después de abandonarlos.\nNarración: Las galerías aparecieron dentro de todos aquellos recorridos.",
+      "actualPanelCount": 7,
+      "review": "Siete viñetas, dos cartelas completas. Arianna rubia en turquesa en brazos de Blaise, Robin castaño con ropa de ribete en el Zephyr. Montaje de aromas, entrada de galería, faces y blusas continúan. Muñeca izquierda de Pansy y zafiro de Hermione diferenciados.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p139-redibujo12-v2.png",
+      "sha256": "6705ce9c26748931548c293b9b758740d0e5a42ea0c27159565a59c7cebd8650",
+      "masterSha256": "7e96ad3d86bd5923f36ec9f523a435bdd95427038f1f4b8a1d141d15eb27dedb",
+      "ocrMissingCandidates": [],
+      "attempts": [
+        {
+          "selected": false,
+          "prompt": "Una página de cómic narrativo vertical de 1024 × 1536, «Capítulo 13 · 139». Tinta fina, acabado natural mate, textura sutil, poses distintas. Globos claros marfil y tipos españoles en serif legible. Solo los diálogos y cartelas exactos citados. Mantener títulos, acentos y volúmenes.\n\nREFERENCIAS\nImagen 1. Real published sketches of Pansy, Hermione with loose hair and infant Robin from chapter 12. Derive exact profiles, natural eyes, outlines and infant scale. Ignore costumes.\nImagen 2. Original portraits of Daphne, Blaise, Arianna, Astoria, Draco, Scorpius from Chapter 12. Ages and physiognomy are exact.\nImagen 3. Physical scale, Pansy's almond green olive eyes and darker pained bob, portrait and entire visual handling, no pajamas or seasonal background.\nImagen 4. Last travel faces are not the model. Used only for luggage/costume continuity and the beige brass Zephyr, inside a different town now.\nImagen 5. Use adult Hermione's real brown eyes, natural nose and cheek freckles and proportions. Her chestnut curls form her familiar loose arrangement, dress follows today's notes.\n\nENTORNO Y MODELOS\nPositano, calles escalonadas y boutiques de ropa ligera, tiendas de jabón y café. Montaje 4–5 y posterior galería de pequeño tamaño del litoral, con ventana al mar, muros color marfil, piso de piedra, luz tenue de ventana, marco de nogal de cuadro con azul y amarillo. No objetos modernos identificables ni marcas. Hermione lleva blusa clara lila gris perla y pantalón crema, pelo suelto rizado natural del 12-70, zafiro y halo. Pansy camisa azul humo con mangas, marfil, pasador y pulsera. Daphne vestido verde oscuro con ribete oro fino y Astoria lino azul coñac oscuro. Robin ropa crema ribete verde y pantalón olivo, solo en Zephyr beige y real. Seis adultos, tres infantes según encuadres. Pansy bob negro corto de 12-95 con ondulación baja de un lado y mechón fino, ojos oliváceos alargados, una sola pinza fina izquierda y mano lisa con cadena diminuta blanca H/R/P solo en muñeca izquierda. Hermione ojos café oscuros y pecas del 12, cabello castaño ondulado con rizos sueltos alrededor del rostro, zafiro azul pequeño y único anillo halo claro izquierda. Daphne rubia dorada de ojos azules y cara de 12-02, Blaise con pelo negro muy corto de rizo cerca del cuero cabelludo y piel oscura neutral, ojos marrones. Astoria castaña de ojos azules y Draco platino gris azulado, su propia anatomía de rostros. Robin bebé de unos seis meses, castaño rizado y verde, Arianna rubito dorado azul y Scorpius rubio platino gris-azul. Escala humana de bebés y manos. Cada bebé aparece una vez y va completamente apoyado en brazos o cochecito, nunca de pie. Pequeños reflejos y tono natural de piel aun bajo luz cálida. Luz real en entorno, protagonista nunca glossy. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nVIÑETAS\nSiete viñetas, composiciones distintas. 1 ancho calle de Positano, 2–3 medio, 4–5 dos recuerdos contenidos sin subdivisión extra, 6 entrada ancha, 7 cierre detalle. Solo dos cartelas, sin globos.\n1. Calle en cuesta en Positano, boutiques con lino en barras discretas y edificios escalonados al fondo. Primer vistazo desde una esquina. Vestidos y tejidos en sus propias formas. Las de capítulo 12 siguen reconocibles en el nuevo vestuario.\n\n\n2. Pansy de bob y pantalón de lino, Daphne larga rubia y Astoria castaña se detienen frente a una vitrina. Hermione cerca con una mano en el manillar del Zephyr adaptado y su otro lado libre, Robin seguro bajo la capota. No añadir marcas de tiendas modernas.\n\n\n3. Café y jabón natural amarillo en plano corto y vista a tramos de escaleras en sombra. Pansy lleva pulsera fina izquierda y mira tela clara con la otra mano; evitar repetición exacta de la toma anterior.\n\n\n4. Retrato de Hermione recordando, con dos o tres recuadros de fondo suavemente contenidos dentro de la viñeta: café y cáscaras de Amalfi, pan de Atrani, delizia de Minori. Es montaje sensorial, no una tienda que venda los tres.\nCartela exacta «Hermione descubrió que podía distinguir los pueblos incluso después de abandonarlos.»\n\n5. Continuación visual del recuerdo en una viñeta sin diálogo. Cuerda y sal de Cetara, sendero y piedra húmeda de Ravello, cerámica en azules y amarillos de Vietri. Sin hacer varios paneles extra ni cartelas inventadas.\n\n\n6. Entrada a una galería de la costa, tamaño humano, ventana abierta al mar y dos o tres visitantes de la familia entrando. Paredes con obras y una talla aislada; hilo de luz marina. Zephyr beige a la derecha va acompañado, no se deja solo.\nCartela exacta «Las galerías aparecieron dentro de todos aquellos recorridos.»\n\n7. Pared siguiente con cuadros de pescadores, dos pequeños retratos, un paisaje de tonos azules y amarillos visto desde lejos, una escultura en pedestal. Hermione se queda apoyada junto al Zephyr con Pansy al lado, preludio del momento con Robin. No atribuir obras a artista real.\n\n\nLa galería de las últimas viñetas está iluminada por la ventana que cae lateralmente, cuadros a altura normal y tela visible, ningún letrero añadido.\nEntrega una página con lectura completa, sin watermark en la lectura.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-transicion-amalfi.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p095.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p086.webp"
+          ],
+          "generatedMaster": "exec-b6d8e2e0-3710-4f6f-80f2-b6920eb03326.png"
+        },
+        {
+          "selected": true,
+          "prompt": "Purely local color continuity retouch of existing 7-panel 1024×1536 artwork. In the TOP panoramic panel, what Blaise, the very short-coiled black hair man in deep blue, holds with two arms is baby ARIANNA. She has blonde tightly curled hair and BLUE eyes. She wears the exact muted aqua TURQUOISE infant dress with little shoulder sleeve and short light neutral baby socks, as in earlier travel reference. Repaint ONLY HER ALL-CREAM top and green trousers into this outfit. Preserve baby scale and entire position. Do not alter Robin: Robin is the tiny chestnut curly baby's eyes GREEN in his Zephyr, with cream green-ribbed shirt, only in panel 2. No changes to adults or setting. Same original two exact narration boxes, whole drawing, typography, and all faces.",
+          "references": [
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-b6d8e2e0-3710-4f6f-80f2-b6920eb03326.png",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3151fe3a-623f-4956-9382-47dec97874f6.png"
+          ],
+          "generatedMaster": "exec-4ca61b93-70b4-4dc7-b8e5-812e9168cb9b.png"
+        }
+      ]
+    },
+    {
+      "page": 140,
+      "image": "paginas/c13-p140-redibujo12-v1.webp",
+      "sourcePdfPages": [
+        692
+      ],
+      "summary": "Robin vuelve la vista a una pintura de la galería. Hermione piensa que le llaman la atención los colores y Pansy propone comprarla.",
+      "panels": [
+        {
+          "scene": "En la misma galería, Hermione de rizos castaños toma a Robin pequeño del Zephyr y lo sostiene cerca de su pecho con antebrazo bajo la pelvis y mano en espalda. Detalle preciso de dedos, único anillo claro a izquierda y zafiro oval. Zephyr vacío cerca después. Pansy observa.",
+          "sourceFragments": [
+            "Hermione sacó a Robin del Zephyr y lo sostuvo contra su pecho"
+          ]
+        },
+        {
+          "scene": "El único bebé Robin gira aún la cabeza al mismo óleo de la pared. Pintura de pinceladas grandes de azul y amarillo, toques naranja como cielo y barcos insinuados en un panel posterior. Pansy adulta cerca de H abre el turno con globo corto.",
+          "sourceFragments": [
+            "Le gusta"
+          ],
+          "dialogue": [
+            "Pansy: Le gusta."
+          ]
+        },
+        {
+          "scene": "Hermione mira de reojo el mismo cuadro con Robin estable en brazos. Primer plano de su contorno del 12-70 y mejilla pecosa. Su única frase.",
+          "sourceFragments": [
+            "Creo que solo está mirando los colores."
+          ],
+          "dialogue": [
+            "Hermione: Creo que solo está mirando los colores."
+          ]
+        },
+        {
+          "scene": "Pansy mira a Hermione, pinza fina y ojo verde real del 12-95, mano sin anillos. Su frase breve.",
+          "sourceFragments": [
+            "Eso también cuenta."
+          ],
+          "dialogue": [
+            "Pansy: Eso también cuenta."
+          ]
+        },
+        {
+          "scene": "Pansy se aproxima al cuadro, composición oblicua donde se intuyen las embarcaciones bajo un cielo naranja estampado con pinceladas y reflejos azul marino y amarillo. Un globo.",
+          "sourceFragments": [
+            "Podríamos comprarlo para la habitación.",
+            "Representaba varias embarcaciones bajo un cielo naranja"
+          ],
+          "dialogue": [
+            "Pansy: Podríamos comprarlo para la habitación."
+          ]
+        },
+        {
+          "scene": "Hermione mira fijo a Pansy sin perder apoyo de Robin, ajustar expresión a la mordacidad afectuosa del turno. Globo amplio exacto. Mantener la grafía «observo» de la fuente.",
+          "sourceFragments": [
+            "No vamos a comprarle una pintura solo porque la observo durante más de treinta segundos."
+          ],
+          "dialogue": [
+            "Hermione: No vamos a comprarle una pintura solo porque la observo durante más de treinta segundos."
+          ]
+        },
+        {
+          "scene": "Pansy se vuelve, plano combinado de su rostro y el cuadro atrás, globo único. Que la oreja izquierda siga desnuda, brazo izquierdo con cadena.",
+          "sourceFragments": [
+            "Entonces no deberías haberlo traído a una galería."
+          ],
+          "dialogue": [
+            "Pansy: Entonces no deberías haberlo traído a una galería."
+          ]
+        },
+        {
+          "scene": "Cierre sin diálogo. La propia mano pequeña de Robin con cinco dedos y piel humana se extiende hacia el cuadro, su torso y espalda apoyados por Hermione y su cara sigue dirigida al óleo. No duplicar manos o añadir un segundo niño.",
+          "sourceFragments": [
+            "Robin levantó una mano hacia el cuadro."
+          ]
+        }
+      ],
+      "transcript": "Capítulo 13 · 140\n\nRobin vuelve la vista a una pintura de la galería. Hermione piensa que le llaman la atención los colores y Pansy propone comprarla.\nPansy: Le gusta.\nHermione: Creo que solo está mirando los colores.\nPansy: Eso también cuenta.\nPansy: Podríamos comprarlo para la habitación.\nHermione: No vamos a comprarle una pintura solo porque la observo durante más de treinta segundos.\nPansy: Entonces no deberías haberlo traído a una galería.",
+      "actualPanelCount": 8,
+      "review": "Ocho viñetas, seis globos leídos, incluido «la observo» del PDF. Zephyr vacío tras recoger a Robin, sujeto en brazos de Hermione. La misma pintura de barcos en azul, amarillo y naranja. Retoma caras y manos de la secuencia previa con modelos originales de 12.",
+      "workingMaster": ".local/maestros/capitulo-13-continuacion-2026-11-08/c13-p140-redibujo12-v1.png",
+      "sha256": "26b7861656fce227c298d95565d9c12381fa827050f588c17833824fa6a35379",
+      "masterSha256": "ea82c21721f02b3dac30661f12c90101076713e84a0bd0d768175962ddb306bb",
+      "ocrMissingCandidates": [
+        "gusta",
+        "entonces",
+        "deberias",
+        "haberlo",
+        "traido",
+        "galeria"
+      ],
+      "attempts": [
+        {
+          "selected": true,
+          "prompt": "Una página de cómic narrativo vertical de 1024 × 1536, «Capítulo 13 · 140». Tinta fina, acabado natural mate, textura sutil, poses distintas. Globos claros marfil y tipos españoles en serif legible. Solo los diálogos y cartelas exactos citados. Mantener títulos, acentos y volúmenes.\n\nREFERENCIAS\nImagen 1. Real published sketches of Pansy, Hermione with loose hair and infant Robin from chapter 12. Derive exact profiles, natural eyes, outlines and infant scale. Ignore costumes.\nImagen 2. Original portraits of Daphne, Blaise, Arianna, Astoria, Draco, Scorpius from Chapter 12. Ages and physiognomy are exact.\nImagen 3. Physical scale, Pansy's almond green olive eyes and darker pained bob, portrait and entire visual handling, no pajamas or seasonal background.\nImagen 4. Last travel faces are not the model. Used only for luggage/costume continuity and the beige brass Zephyr, inside a different town now.\nImagen 5. Use adult Hermione's real brown eyes, natural nose and cheek freckles and proportions. Her chestnut curls form her familiar loose arrangement, dress follows today's notes.\n\nENTORNO Y MODELOS\nPDF692. Primera galería donde entra Hermione en la 139, muros marfil roca, suelo piedra mate, ventana a mar, old frames rounded wood, luz suave. Cuadro protagonista único con franjas/manchas de azul ultramar, amarillo y naranja de atardecer, embarcaciones solo si se mira desde lejos. Mismos ropajes que inicio de galería: Hermione blusa lino gris perla lila, crema, largo castaño suelto un poco ondulado como 12-70, zafiro y halo. Pansy lino azul humo y pantalón marfil, ojos oliva y corte exacto 12-95, pulsera fina izquierda. Robin de seis meses como 12-03, ropa crema ribete verde y pantalón olivo, en brazos de Hermione desde viñeta uno. Un Zephyr vacío permanece cerca. Solo Pansy, H y Robin exactos. Seis adultos, tres infantes según encuadres. Pansy bob negro corto de 12-95 con ondulación baja de un lado y mechón fino, ojos oliváceos alargados, una sola pinza fina izquierda y mano lisa con cadena diminuta blanca H/R/P solo en muñeca izquierda. Hermione ojos café oscuros y pecas del 12, cabello castaño ondulado con rizos sueltos alrededor del rostro, zafiro azul pequeño y único anillo halo claro izquierda. Daphne rubia dorada de ojos azules y cara de 12-02, Blaise con pelo negro muy corto de rizo cerca del cuero cabelludo y piel oscura neutral, ojos marrones. Astoria castaña de ojos azules y Draco platino gris azulado, su propia anatomía de rostros. Robin bebé de unos seis meses, castaño rizado y verde, Arianna rubito dorado azul y Scorpius rubio platino gris-azul. Escala humana de bebés y manos. Cada bebé aparece una vez y va completamente apoyado en brazos o cochecito, nunca de pie. Pequeños reflejos y tono natural de piel aun bajo luz cálida. Luz real en entorno, protagonista nunca glossy. Replicar el diseño de personas del capítulo 12 en las referencias directas, ilustración digital narrativa con líneas marrón oscuro de grosor fino y sutil, mezcla suave de sombras, grano finísimo y contraste controlado. Paleta natural de piel marfil a melocotón mate, sin dominantes naranjas en piel, sin brillos cosméticos ni pronunciadas máscaras de sombra. Iluminar ropa y mármol con cálido ambiente de lámpara, luz que cae de modo suave. Pansy conserva el óvalo afilado al mentón con frente moderada, pómulo suave y ceja natural en arco; ojos almendrados pequeños alargados, iris oliváceo del capítulo 12, punta fina de nariz NO respingada de muñeca, boca pequeña rosa vino mate y sonrisa muy discreta, pequeños reflejos. Bob negro corto ligeramente ondulado hacia el lado más largo, raya al centro-lateral, mechón enmarcando su mejilla y lado de la pinza dorada izquierda semirrecogido, oreja sin joyas. Pelo compacto y de poco volumen con luces sutiles. Hermione piel clara y mejillas suavemente redondeadas, nariz corta natural y ojos castaño oscuro, ceja castaña, pecas naturales solo sobre puente y mejillas. Moño rizado castaño como 12-86, con rizo desigual, luces tenues, varios rizos sueltos naturales sin gran corona rojiza. Zafiro azul noche borde claro. Ambas adultas, caras proporcionadas respecto a cuellos, hombros y manos. Robin cara humana de bebé (no cabeza grande de muñeco), rizos castaños suaves, ojos verde oscuro de 12-85, boca y mejillas infantiles. Eirena tiene el óvalo adulto alargado y suave, cejas finas, mejillas y boca madura de 12-06, recogido oscuro ondulado con mechón lateral, distinta de sus amigas y claramente madre y abuela. Color de ojos verde apagado de la historia y pendiente de gota azul para la escena actual. Que se reconozcan por forma, expresión y relación de escala independientemente del vestido.\n\nVIÑETAS\nOcho viñetas verticales en cuatro filas de dos. Dos silencios, primero y último. Globos 2 a 7 una intervención cada uno. Conservar consulta «observo» y acentos exactamente.\n1. En la misma galería, Hermione de rizos castaños toma a Robin pequeño del Zephyr y lo sostiene cerca de su pecho con antebrazo bajo la pelvis y mano en espalda. Detalle preciso de dedos, único anillo claro a izquierda y zafiro oval. Zephyr vacío cerca después. Pansy observa.\n\n\n2. El único bebé Robin gira aún la cabeza al mismo óleo de la pared. Pintura de pinceladas grandes de azul y amarillo, toques naranja como cielo y barcos insinuados en un panel posterior. Pansy adulta cerca de H abre el turno con globo corto.\nPansy dice «Le gusta.»\n\n3. Hermione mira de reojo el mismo cuadro con Robin estable en brazos. Primer plano de su contorno del 12-70 y mejilla pecosa. Su única frase.\nHermione dice «Creo que solo está mirando los colores.»\n\n4. Pansy mira a Hermione, pinza fina y ojo verde real del 12-95, mano sin anillos. Su frase breve.\nPansy dice «Eso también cuenta.»\n\n5. Pansy se aproxima al cuadro, composición oblicua donde se intuyen las embarcaciones bajo un cielo naranja estampado con pinceladas y reflejos azul marino y amarillo. Un globo.\nPansy dice «Podríamos comprarlo para la habitación.»\n\n6. Hermione mira fijo a Pansy sin perder apoyo de Robin, ajustar expresión a la mordacidad afectuosa del turno. Globo amplio exacto. Mantener la grafía «observo» de la fuente.\nHermione dice «No vamos a comprarle una pintura solo porque la observo durante más de treinta segundos.»\n\n7. Pansy se vuelve, plano combinado de su rostro y el cuadro atrás, globo único. Que la oreja izquierda siga desnuda, brazo izquierdo con cadena.\nPansy dice «Entonces no deberías haberlo traído a una galería.»\n\n8. Cierre sin diálogo. La propia mano pequeña de Robin con cinco dedos y piel humana se extiende hacia el cuadro, su torso y espalda apoyados por Hermione y su cara sigue dirigida al óleo. No duplicar manos o añadir un segundo niño.\n\n\nEn paneles cercanos, cada gesto pide expresión ligeramente distinta, miradas vivas. No añadir figura de fondo parecida, doble bebé, joya en la otra mano ni leyenda adicional.\nEntrega una página con lectura completa, sin watermark en la lectura.",
+          "references": [
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-transicion-amalfi.png",
+            "F:/Proyectos/dos-parkinson-y-medio/.local/referencias/referencia-directa-c12-rostros/capitulo-12-elenco-viaje.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p095.webp",
+            "C:\\Users\\odcon\\.codex\\generated_images\\01a19aa4-9a27-7a72-95be-575f5e452ca3\\exec-3e4683e5-d0d0-40ae-a93e-d6a8e07700b4.png",
+            "F:/Proyectos/dos-parkinson-y-medio/dist/paginas/c12-p086.webp"
+          ],
+          "generatedMaster": "exec-4f2c3d70-63b2-428e-838a-5872d62d54b4.png"
+        }
+      ]
+    }
+  ]
+}

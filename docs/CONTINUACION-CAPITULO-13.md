@@ -377,3 +377,14 @@ La extensión prevista es de unas **180 ilustraciones**, una estimación provisi
 | 136 | 690–691 | En Minori, Blaise llena la mesa de postres para probarlos. Más tarde, en Cetara, explica la colatura de anchoa junto al puerto y Daphne le recuerda cuánto tiempo pasa en barriles. |
 
 [Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-133-136.json).
+
+## Páginas 137–140
+
+| Página | Fuente PDF | Escena |
+| --- | --- | --- |
+| 137 | 690–691 | Las familias visitan Villa Rufolo y Villa Cimbrone, en Ravello. Hermione mira desde la Terraza del Infinito y reconoce la distancia que han recorrido. |
+| 138 | 691 | Astoria recorre las tiendas de cerámica de Vietri sul Mare. Draco termina con las cajas mientras Pansy le da un consejo. |
+| 139 | 691 | En Positano, las compras alargan el recorrido. Hermione reconoce los pueblos por sus aromas y recuerda las galerías que visitaron. |
+| 140 | 692 | Robin vuelve la vista a una pintura de la galería. Hermione piensa que le llaman la atención los colores y Pansy propone comprarla. |
+
+[Guiones, prompts, revisión y maestros](prompts-capitulo-13-paginas-137-140.json).
